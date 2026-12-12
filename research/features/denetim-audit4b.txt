@@ -1,0 +1,37 @@
+==============================================================================================
+DENETIM 4B: hucre basina SEMBOL CESITLILIGI (duzeltilmis)
+==============================================================================================
+Soru: bir hucredeki olaylar tek hissede mi toplanmis? (yogunlasma = hayalet bulgu)
+
+RSI bandi   teknik               n  sembol  en buyuk pay  durum
+--------------------------------------------------------------------------------
+   0- 30     engulf_bull        121      55            6%  
+   0- 30     engulf_bear        243      86            3%  
+   0- 30     three_crows        745      97            2%  
+   0- 30     double_top         170      70            5%  
+   0- 30     pin_upper          381      85            3%  
+   0- 30     compress_break_up    11       9           27%  ORNEK YETERSIZ
+  30- 50     engulf_bull       1204     100            2%  
+  30- 50     engulf_bear       1432     100            2%  
+  30- 50     three_crows       2070     100            2%  
+  30- 50     double_top        1786     100            2%  
+  30- 50     pin_upper         2240     100            2%  
+  30- 50     compress_break_up   287      93            2%  
+  50- 70     engulf_bull       1439     100            2%  
+  50- 70     engulf_bear        951     100            2%  
+  50- 70     three_crows        548      98            2%  
+  50- 70     double_top        1409     100            2%  
+  50- 70     pin_upper         1904     100            2%  
+  50- 70     compress_break_up  1633     100            2%  
+  70- 80     engulf_bull        176      77            5%  
+  70- 80     engulf_bear         56      38            5%  
+  70- 80     three_crows         13      12           15%  ORNEK YETERSIZ
+  70- 80     double_top          47      35            6%  
+  70- 80     pin_upper          204      81            4%  
+  70- 80     compress_break_up   401      92            3%  
+  80-101     engulf_bull         37      26            8%  
+  80-101     engulf_bear          2       2           50%  ORNEK YETERSIZ
+  80-101     three_crows          1       1          100%  ORNEK YETERSIZ
+  80-101     double_top           2       2           50%  ORNEK YETERSIZ
+  80-101     pin_upper           47      28           15%  
+  80-101     compress_break_up    65      38            6%  

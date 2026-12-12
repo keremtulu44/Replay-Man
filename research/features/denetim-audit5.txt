@@ -1,0 +1,23 @@
+==============================================================================================
+DENETIM 5: PIYASA ARTEFAKTI — 'sinyal' aslinda piyasa yonu mu?
+==============================================================================================
+
+[4h]
+  train       ortalama XU100 60-bar getirisi: %+6.10
+  validation  ortalama XU100 60-bar getirisi: %-0.50
+  test        ortalama XU100 60-bar getirisi: %-13.97
+  yon simetrisi (fwd_excess_60 medyani, %)
+    engulf   train bull= -3.76  bear= -3.52   |    engulf   test  bull= +3.42  bear= +3.45
+    harami   train bull= -3.56  bear= -3.80   |    harami   test  bull= +4.10  bear= +4.81
+    3-mum    train bull= -3.07  bear= -3.99   |    3-mum    test  bull= +6.21  bear= +2.45
+    pin      train bull= -3.39  bear= -3.99   |    pin      test  bull= +3.40  bear= +4.07
+
+[1d]
+  train       ortalama XU100 60-bar getirisi: %+8.67
+  validation  ortalama XU100 60-bar getirisi: %-7.45
+  test        ortalama XU100 60-bar getirisi: %-18.54
+  yon simetrisi (fwd_excess_60 medyani, %)
+    engulf   train bull= -5.87  bear= -6.12   |    engulf   test  bull= +0.92  bear= +5.18
+    harami   train bull= -6.75  bear= -5.21   |    harami   test  bull= +3.19  bear= +2.80
+    3-mum    train bull= -5.91  bear= -6.55   |    3-mum    test  bull= +4.76  bear= +4.85
+    pin      train bull= -5.77  bear= -6.87   |    pin      test  bull= +4.69  bear= +0.73

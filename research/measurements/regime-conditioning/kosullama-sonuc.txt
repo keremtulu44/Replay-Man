@@ -1,0 +1,50 @@
+XU100 4h bar: 746  2025-11-14T06:30:00Z -> 2026-11-13T14:30:00Z
+XU100 ilk kapanis 10539  son kapanis 11844  toplam getiri %+12.4
+
+4h eslesen olay: 9543
+
+==============================================================================
+SONUC 1: OLAY TIPI x PIYASA YONU  (60 bar XU100-asiri medyan)
+==============================================================================
+
+--- new_extreme_success ---
+  XU100 YUKARI : n= 1507  medyan=% -0.66  pozitif=% 46.9
+  XU100 YATAY  : n= 1790  medyan=% -0.28  pozitif=% 48.5
+  XU100 ASAGI  : n= 1102  medyan=% +1.04  pozitif=% 53.9
+
+--- new_extreme_failure ---
+  XU100 YUKARI : n= 1747  medyan=% -0.12  pozitif=% 48.8
+  XU100 YATAY  : n= 2240  medyan=% +0.13  pozitif=% 50.5
+  XU100 ASAGI  : n= 1157  medyan=% +0.04  pozitif=% 50.1
+
+==============================================================================
+SONUC 2: KOSULLAMA KARARSIZLIGI COZER MI?  (train vs test)
+==============================================================================
+
+### new_extreme_success  (tez yonu: up)
+  kosul                                   TRAIN                   TEST   kararli?
+  REJIMSIZ (hepsi)       n= 1625 % -2.85   n=  181 % +1.44   HAYIR
+    + XU100 YUKARI       n=  961 % -2.01   n=   44 % +2.46   HAYIR
+    + XU100 YATAY        n=  535 % -4.02   n=   66 % +1.67   HAYIR
+    + XU100 ASAGI        n=  129 % -7.10   n=   71 % +0.84   HAYIR
+
+### new_extreme_success  (tez yonu: down)
+  kosul                                   TRAIN                   TEST   kararli?
+  REJIMSIZ (hepsi)       n= 1319 % +3.38   n=  240 % +0.00   HAYIR
+    + XU100 YUKARI       n=  200 % +3.57   n=   20 % +0.51   EVET
+    + XU100 YATAY        n=  665 % +3.11   n=   10 % -4.34   HAYIR
+    + XU100 ASAGI        n=  454 % +3.96   n=  210 % +0.02   EVET
+
+### new_extreme_failure  (tez yonu: up)
+  kosul                                   TRAIN                   TEST   kararli?
+  REJIMSIZ (hepsi)       n= 1776 % -2.49   n=  218 % +1.35   HAYIR
+    + XU100 YUKARI       n=  768 % -1.79   n=   73 % +1.09   HAYIR
+    + XU100 YATAY        n=  785 % -3.01   n=   36 % +0.22   HAYIR
+    + XU100 ASAGI        n=  223 % -3.67   n=  109 % +1.57   HAYIR
+
+### new_extreme_failure  (tez yonu: down)
+  kosul                                   TRAIN                   TEST   kararli?
+  REJIMSIZ (hepsi)       n= 1628 % +3.21   n=  288 % -0.04   HAYIR
+    + XU100 YUKARI       n=  470 % +2.07   n=   50 % +1.70   EVET
+    + XU100 YATAY        n=  784 % +3.53   n=   47 % +0.88   EVET
+    + XU100 ASAGI        n=  374 % +3.49   n=  191 % -1.14   HAYIR

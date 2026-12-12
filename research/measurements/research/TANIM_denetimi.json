@@ -1,0 +1,530 @@
+[
+  {
+    "periyot": "1h",
+    "ufuk": 5,
+    "teknik": "t_bull_continuation",
+    "T1_close_loc_teknik": 0.75,
+    "T1_close_loc_taban": 0.476,
+    "T1_asan": true,
+    "T2_dilim": [
+      {
+        "dilim": "0-.2",
+        "n_var": 59,
+        "n_yok": 10540,
+        "p_var": 45.8,
+        "p_yok": 49.7,
+        "fark_pp": -3.91,
+        "p": 0.5487
+      },
+      {
+        "dilim": ".2-.4",
+        "n_var": 307,
+        "n_yok": 9083,
+        "p_var": 49.8,
+        "p_yok": 47.9,
+        "fark_pp": 1.93,
+        "p": 0.5046
+      },
+      {
+        "dilim": ".4-.6",
+        "n_var": 674,
+        "n_yok": 7927,
+        "p_var": 52.8,
+        "p_yok": 47.9,
+        "fark_pp": 4.92,
+        "p": 0.0141
+      },
+      {
+        "dilim": ".6-.8",
+        "n_var": 1022,
+        "n_yok": 6576,
+        "p_var": 55.5,
+        "p_yok": 49.8,
+        "fark_pp": 5.71,
+        "p": 0.0007
+      },
+      {
+        "dilim": ".8-1",
+        "n_var": 1354,
+        "n_yok": 7653,
+        "p_var": 50.3,
+        "p_yok": 49.0,
+        "fark_pp": 1.32,
+        "p": 0.3701
+      }
+    ],
+    "T2_dilim_sayisi": 5,
+    "T2_ayni_yon_dilim": 4,
+    "T2_ort_fark": 1.99,
+    "T2_gt0_dilim": 4,
+    "T3_momentum_p": 0.1101,
+    "T3_fark_pp": 1.5,
+    "T3_mum_ekliyor": false,
+    "T3_kontrol": "ret3>0",
+    "T3_n_kontrol": 16572,
+    "K2_fark_pp": 4.79,
+    "K2_p": 0.0,
+    "K2_gecer": true
+  },
+  {
+    "periyot": "1h",
+    "ufuk": 20,
+    "teknik": "t_bull_continuation",
+    "T1_close_loc_teknik": 0.75,
+    "T1_close_loc_taban": 0.474,
+    "T1_asan": true,
+    "T2_dilim": [
+      {
+        "dilim": "0-.2",
+        "n_var": 59,
+        "n_yok": 10263,
+        "p_var": 47.5,
+        "p_yok": 50.5,
+        "fark_pp": -3.01,
+        "p": 0.6442
+      },
+      {
+        "dilim": ".2-.4",
+        "n_var": 300,
+        "n_yok": 8779,
+        "p_var": 55.0,
+        "p_yok": 50.3,
+        "fark_pp": 4.73,
+        "p": 0.1069
+      },
+      {
+        "dilim": ".4-.6",
+        "n_var": 654,
+        "n_yok": 7641,
+        "p_var": 53.1,
+        "p_yok": 49.5,
+        "fark_pp": 3.55,
+        "p": 0.0815
+      },
+      {
+        "dilim": ".6-.8",
+        "n_var": 986,
+        "n_yok": 6356,
+        "p_var": 49.7,
+        "p_yok": 51.3,
+        "fark_pp": -1.63,
+        "p": 0.342
+      },
+      {
+        "dilim": ".8-1",
+        "n_var": 1313,
+        "n_yok": 7366,
+        "p_var": 52.4,
+        "p_yok": 51.7,
+        "fark_pp": 0.69,
+        "p": 0.6455
+      }
+    ],
+    "T2_dilim_sayisi": 5,
+    "T2_ayni_yon_dilim": 3,
+    "T2_ort_fark": 0.87,
+    "T2_gt0_dilim": 3,
+    "T3_momentum_p": 0.6241,
+    "T3_fark_pp": 0.47,
+    "T3_mum_ekliyor": false,
+    "T3_kontrol": "ret3>0",
+    "T3_n_kontrol": 15917,
+    "K2_fark_pp": 3.54,
+    "K2_p": 0.0005,
+    "K2_gecer": true
+  },
+  {
+    "periyot": "1h",
+    "ufuk": 60,
+    "teknik": "t_bull_continuation",
+    "T1_close_loc_teknik": 0.75,
+    "T1_close_loc_taban": 0.464,
+    "T1_asan": true,
+    "T2_dilim": [
+      {
+        "dilim": "0-.2",
+        "n_var": 52,
+        "n_yok": 9438,
+        "p_var": 55.8,
+        "p_yok": 54.3,
+        "fark_pp": 1.5,
+        "p": 0.8287
+      },
+      {
+        "dilim": ".2-.4",
+        "n_var": 253,
+        "n_yok": 8058,
+        "p_var": 60.1,
+        "p_yok": 53.5,
+        "fark_pp": 6.57,
+        "p": 0.0391
+      },
+      {
+        "dilim": ".4-.6",
+        "n_var": 594,
+        "n_yok": 6935,
+        "p_var": 55.6,
+        "p_yok": 52.6,
+        "fark_pp": 2.94,
+        "p": 0.1686
+      },
+      {
+        "dilim": ".6-.8",
+        "n_var": 864,
+        "n_yok": 5671,
+        "p_var": 55.4,
+        "p_yok": 54.3,
+        "fark_pp": 1.16,
+        "p": 0.5223
+      },
+      {
+        "dilim": ".8-1",
+        "n_var": 1175,
+        "n_yok": 6696,
+        "p_var": 51.8,
+        "p_yok": 52.7,
+        "fark_pp": -0.89,
+        "p": 0.5738
+      }
+    ],
+    "T2_dilim_sayisi": 5,
+    "T2_ayni_yon_dilim": 4,
+    "T2_ort_fark": 2.26,
+    "T2_gt0_dilim": 4,
+    "T3_momentum_p": 0.6703,
+    "T3_fark_pp": 0.43,
+    "T3_mum_ekliyor": false,
+    "T3_kontrol": "ret3>0",
+    "T3_n_kontrol": 14355,
+    "K2_fark_pp": 2.79,
+    "K2_p": 0.0089,
+    "K2_gecer": true
+  },
+  {
+    "periyot": "2h",
+    "ufuk": 5,
+    "teknik": "t_bull_continuation",
+    "T1_close_loc_teknik": 0.75,
+    "T1_close_loc_taban": 0.459,
+    "T1_asan": true,
+    "T2_dilim": [
+      {
+        "dilim": ".2-.4",
+        "n_var": 151,
+        "n_yok": 4020,
+        "p_var": 55.0,
+        "p_yok": 48.9,
+        "fark_pp": 6.11,
+        "p": 0.1403
+      },
+      {
+        "dilim": ".4-.6",
+        "n_var": 384,
+        "n_yok": 3241,
+        "p_var": 54.9,
+        "p_yok": 49.5,
+        "fark_pp": 5.46,
+        "p": 0.0431
+      },
+      {
+        "dilim": ".6-.8",
+        "n_var": 607,
+        "n_yok": 2967,
+        "p_var": 55.5,
+        "p_yok": 52.4,
+        "fark_pp": 3.08,
+        "p": 0.1666
+      },
+      {
+        "dilim": ".8-1",
+        "n_var": 744,
+        "n_yok": 2937,
+        "p_var": 53.0,
+        "p_yok": 49.3,
+        "fark_pp": 3.69,
+        "p": 0.0722
+      }
+    ],
+    "T2_dilim_sayisi": 4,
+    "T2_ayni_yon_dilim": 4,
+    "T2_ort_fark": 4.58,
+    "T2_gt0_dilim": 4,
+    "T3_momentum_p": 0.0058,
+    "T3_fark_pp": 3.57,
+    "T3_mum_ekliyor": true,
+    "T3_kontrol": "ret3>0",
+    "T3_n_kontrol": 6844,
+    "K2_fark_pp": 8.59,
+    "K2_p": 0.0,
+    "K2_gecer": true
+  },
+  {
+    "periyot": "2h",
+    "ufuk": 60,
+    "teknik": "t_bull_continuation",
+    "T1_close_loc_teknik": 0.714,
+    "T1_close_loc_taban": 0.444,
+    "T1_asan": true,
+    "T2_dilim": [
+      {
+        "dilim": ".2-.4",
+        "n_var": 117,
+        "n_yok": 3027,
+        "p_var": 59.8,
+        "p_yok": 53.0,
+        "fark_pp": 6.81,
+        "p": 0.1477
+      },
+      {
+        "dilim": ".4-.6",
+        "n_var": 269,
+        "n_yok": 2365,
+        "p_var": 58.0,
+        "p_yok": 53.5,
+        "fark_pp": 4.5,
+        "p": 0.1602
+      },
+      {
+        "dilim": ".6-.8",
+        "n_var": 375,
+        "n_yok": 2152,
+        "p_var": 60.5,
+        "p_yok": 55.6,
+        "fark_pp": 4.96,
+        "p": 0.0741
+      },
+      {
+        "dilim": ".8-1",
+        "n_var": 438,
+        "n_yok": 2117,
+        "p_var": 52.1,
+        "p_yok": 52.7,
+        "fark_pp": -0.66,
+        "p": 0.8008
+      }
+    ],
+    "T2_dilim_sayisi": 4,
+    "T2_ayni_yon_dilim": 3,
+    "T2_ort_fark": 3.9,
+    "T2_gt0_dilim": 3,
+    "T3_momentum_p": 0.5178,
+    "T3_fark_pp": 1.03,
+    "T3_mum_ekliyor": false,
+    "T3_kontrol": "ret3>0",
+    "T3_n_kontrol": 4788,
+    "K2_fark_pp": 7.11,
+    "K2_p": 0.0,
+    "K2_gecer": true
+  },
+  {
+    "periyot": "1h",
+    "ufuk": 5,
+    "teknik": "t_bear_continuation",
+    "T1_close_loc_teknik": 0.286,
+    "T1_close_loc_taban": 0.476,
+    "T1_asan": true,
+    "T2_dilim": [
+      {
+        "dilim": "0-.2",
+        "n_var": 3467,
+        "n_yok": 7132,
+        "p_var": 48.5,
+        "p_yok": 50.2,
+        "fark_pp": -1.74,
+        "p": 0.093
+      },
+      {
+        "dilim": ".2-.4",
+        "n_var": 2698,
+        "n_yok": 6692,
+        "p_var": 46.8,
+        "p_yok": 48.4,
+        "fark_pp": -1.62,
+        "p": 0.1554
+      },
+      {
+        "dilim": ".4-.6",
+        "n_var": 1768,
+        "n_yok": 6833,
+        "p_var": 46.2,
+        "p_yok": 48.8,
+        "fark_pp": -2.61,
+        "p": 0.0502
+      },
+      {
+        "dilim": ".6-.8",
+        "n_var": 748,
+        "n_yok": 6850,
+        "p_var": 49.9,
+        "p_yok": 50.6,
+        "fark_pp": -0.75,
+        "p": 0.6981
+      },
+      {
+        "dilim": ".8-1",
+        "n_var": 438,
+        "n_yok": 8569,
+        "p_var": 40.0,
+        "p_yok": 49.6,
+        "fark_pp": -9.69,
+        "p": 0.0001
+      }
+    ],
+    "T2_dilim_sayisi": 5,
+    "T2_ayni_yon_dilim": 0,
+    "T2_ort_fark": -3.28,
+    "T2_gt0_dilim": 0,
+    "T3_momentum_p": 0.6283,
+    "T3_fark_pp": -0.32,
+    "T3_mum_ekliyor": false,
+    "T3_kontrol": "ret3<0",
+    "T3_n_kontrol": 14637,
+    "K2_fark_pp": -4.79,
+    "K2_p": 0.0,
+    "K2_gecer": false
+  },
+  {
+    "periyot": "1h",
+    "ufuk": 60,
+    "teknik": "t_marubozu_bull",
+    "T1_close_loc_teknik": 1.0,
+    "T1_close_loc_taban": 0.464,
+    "T1_asan": true,
+    "T2_dilim": [
+      {
+        "dilim": ".8-1",
+        "n_var": 835,
+        "n_yok": 7036,
+        "p_var": 45.7,
+        "p_yok": 53.4,
+        "fark_pp": -7.65,
+        "p": 0.0
+      }
+    ],
+    "T2_dilim_sayisi": 1,
+    "T2_ayni_yon_dilim": 0,
+    "T2_ort_fark": -7.65,
+    "T2_gt0_dilim": 0,
+    "T3_momentum_p": 0.0,
+    "T3_fark_pp": -8.64,
+    "T3_mum_ekliyor": true,
+    "T3_kontrol": "ret3>0",
+    "T3_n_kontrol": 16556,
+    "K2_fark_pp": -5.88,
+    "K2_p": 0.0108,
+    "K2_gecer": false
+  },
+  {
+    "periyot": "4h",
+    "ufuk": 60,
+    "teknik": "t_three_soldiers",
+    "T1_close_loc_teknik": 0.768,
+    "T1_close_loc_taban": 0.429,
+    "T1_asan": true,
+    "T2_dilim": [
+      {
+        "dilim": ".4-.6",
+        "n_var": 38,
+        "n_yok": 1397,
+        "p_var": 60.5,
+        "p_yok": 60.2,
+        "fark_pp": 0.33,
+        "p": 0.9677
+      },
+      {
+        "dilim": ".6-.8",
+        "n_var": 99,
+        "n_yok": 1198,
+        "p_var": 66.7,
+        "p_yok": 61.9,
+        "fark_pp": 4.73,
+        "p": 0.3507
+      },
+      {
+        "dilim": ".8-1",
+        "n_var": 119,
+        "n_yok": 1048,
+        "p_var": 73.1,
+        "p_yok": 60.7,
+        "fark_pp": 12.42,
+        "p": 0.0082
+      }
+    ],
+    "T2_dilim_sayisi": 3,
+    "T2_ayni_yon_dilim": 3,
+    "T2_ort_fark": 5.83,
+    "T2_gt0_dilim": 3,
+    "T3_momentum_p": 0.0585,
+    "T3_fark_pp": 5.75,
+    "T3_mum_ekliyor": false,
+    "T3_kontrol": "ret3>0",
+    "T3_n_kontrol": 2909,
+    "K2_fark_pp": 11.79,
+    "K2_p": 0.0009,
+    "K2_gecer": true
+  },
+  {
+    "periyot": "1h",
+    "ufuk": 40,
+    "teknik": "t_doji",
+    "T1_close_loc_teknik": 0.5,
+    "T1_close_loc_taban": 0.475,
+    "T1_asan": false,
+    "T2_dilim": [
+      {
+        "dilim": "0-.2",
+        "n_var": 698,
+        "n_yok": 9137,
+        "p_var": 51.1,
+        "p_yok": 52.2,
+        "fark_pp": -1.09,
+        "p": 0.5777
+      },
+      {
+        "dilim": ".2-.4",
+        "n_var": 1204,
+        "n_yok": 7424,
+        "p_var": 51.5,
+        "p_yok": 51.2,
+        "fark_pp": 0.27,
+        "p": 0.8623
+      },
+      {
+        "dilim": ".4-.6",
+        "n_var": 1527,
+        "n_yok": 6372,
+        "p_var": 49.2,
+        "p_yok": 51.6,
+        "fark_pp": -2.42,
+        "p": 0.0894
+      },
+      {
+        "dilim": ".6-.8",
+        "n_var": 945,
+        "n_yok": 6059,
+        "p_var": 49.2,
+        "p_yok": 52.9,
+        "fark_pp": -3.66,
+        "p": 0.0363
+      },
+      {
+        "dilim": ".8-1",
+        "n_var": 967,
+        "n_yok": 7400,
+        "p_var": 46.7,
+        "p_yok": 52.8,
+        "fark_pp": -6.1,
+        "p": 0.0004
+      }
+    ],
+    "T2_dilim_sayisi": 5,
+    "T2_ayni_yon_dilim": 1,
+    "T2_ort_fark": -2.6,
+    "T2_gt0_dilim": 1,
+    "T3_momentum_p": 0.0049,
+    "T3_fark_pp": -2.18,
+    "T3_mum_ekliyor": true,
+    "T3_kontrol": "ret3<0",
+    "T3_n_kontrol": 18909
+  }
+]

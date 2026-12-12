@@ -12,3 +12,7 @@ data/reports/
 logs/
 *.log
 .env
+
+# --- Replay-Man feature matrisi (yeniden üretilebilir; ~460 MB) ---
+research/features/**/*.parquet
+research/features/**/*.csv.gz

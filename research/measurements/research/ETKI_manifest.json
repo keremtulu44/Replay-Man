@@ -1,0 +1,50 @@
+{
+  "1h": {
+    "interval": "1h",
+    "horizon": 60,
+    "bars": 217993,
+    "assets": 100,
+    "splits": {
+      "train": 131892,
+      "validation": 45864,
+      "test": 40237
+    },
+    "cells": 6437
+  },
+  "2h": {
+    "interval": "2h",
+    "horizon": 60,
+    "bars": 93608,
+    "assets": 100,
+    "splits": {
+      "train": 58652,
+      "validation": 20384,
+      "test": 14572
+    },
+    "cells": 6376
+  },
+  "4h": {
+    "interval": "4h",
+    "horizon": 60,
+    "bars": 43754,
+    "assets": 100,
+    "splits": {
+      "train": 27068,
+      "validation": 9301,
+      "test": 7385
+    },
+    "cells": 6140
+  },
+  "1d": {
+    "interval": "1d",
+    "horizon": 40,
+    "bars": 21095,
+    "assets": 100,
+    "splits": {
+      "train": 13295,
+      "validation": 4400,
+      "test": 3400
+    },
+    "cells": 5646
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "fdr": {
+    "cells_tested": 1732,
+    "p05_raw": 192,
+    "q05": 5,
+    "q10": 5,
+    "survivors": [
+      {
+        "periyot": "1h",
+        "indicator": "rvol",
+        "band": "0-0.8",
+        "technique": "t_marubozu_bull",
+        "n": 342,
+        "lift_pp": -12.14,
+        "q": 0.0059
+      },
+      {
+        "periyot": "1h",
+        "indicator": "rsi",
+        "band": "30-50",
+        "technique": "t_marubozu_bull",
+        "n": 329,
+        "lift_pp": -11.1,
+        "q": 0.0236
+      },
+      {
+        "periyot": "1h",
+        "indicator": "hv_percentile",
+        "band": "0.66-1.01",
+        "technique": "t_marubozu_bull",
+        "n": 486,
+        "lift_pp": -9.62,
+        "q": 0.0107
+      },
+      {
+        "periyot": "1h",
+        "indicator": "dist_ma50",
+        "band": "-0.03-0.03",
+        "technique": "t_bear_continuation",
+        "n": 4036,
+        "lift_pp": -3.82,
+        "q": 0.0019
+      },
+      {
+        "periyot": "1h",
+        "indicator": "rsi",
+        "band": "30-50",
+        "technique": "t_bear_continuation",
+        "n": 4374,
+        "lift_pp": -2.87,
+        "q": 0.0492
+      }
+    ]
+  },
+  "null_simulation": {
+    "cells": 553,
+    "bars": 40237,
+    "observed_p05": 96,
+    "observed_q05": 6,
+    "null_q05_median": 0.0,
+    "null_q05_max": 1,
+    "null_p05_median": 27.5,
+    "null_p05_max": 44,
+    "signal_detected": true,
+    "iterations": 20
+  },
+  "cluster_asset": {
+    "t_marubozu_bull": {
+      "kume": 84,
+      "ort_lift_pp": -5.62,
+      "sd_pp": 17.51,
+      "p": 0.0033,
+      "pozitif_kume": 29
+    },
+    "t_marubozu_bear": {
+      "kume": 88,
+      "ort_lift_pp": 2.0,
+      "sd_pp": 15.08,
+      "p": 0.2136,
+      "pozitif_kume": 54
+    },
+    "t_bear_continuation": {
+      "kume": 100,
+      "ort_lift_pp": 1.68,
+      "sd_pp": 6.47,
+      "p": 0.0094,
+      "pozitif_kume": 59
+    },
+    "t_bull_continuation": {
+      "kume": 99,
+      "ort_lift_pp": -1.74,
+      "sd_pp": 13.73,
+      "p": 0.2085,
+      "pozitif_kume": 47
+    }
+  },
+  "cluster_week": {
+    "t_marubozu_bull": {
+      "hafta": 10,
+      "ort_lift_pp": -6.59,
+      "sd_pp": 7.53,
+      "p": 0.0056,
+      "negatif_hafta": 6,
+      "degerler": [
+        -14.0,
+        -14.5,
+        -10.0,
+        0.0,
+        3.8,
+        -12.4,
+        3.0,
+        -12.0,
+        1.0,
+        -10.9
+      ]
+    },
+    "t_marubozu_bear": {
+      "hafta": 10,
+      "ort_lift_pp": -3.12,
+      "sd_pp": 7.47,
+      "p": 0.1865,
+      "negatif_hafta": 6,
+      "degerler": [
+        -13.1,
+        -9.8,
+        -5.8,
+        -4.5,
+        6.8,
+        4.5,
+        -13.8,
+        -0.0,
+        4.3,
+        0.3
+      ]
+    }
+  },
+  "power": {
+    "1h": {
+      "median_base": 0.5346,
+      "median_n": 762,
+      "mde_pp": 5.06
+    },
+    "4h": {
+      "median_base": 0.6325,
+      "median_n": 194,
+      "mde_pp": 9.7
+    },
+    "1d": {
+      "median_base": 0.6336,
+      "median_n": 135,
+      "mde_pp": 11.62
+    }
+  }
+}

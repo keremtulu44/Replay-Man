@@ -1,0 +1,74 @@
+[
+  {
+    "interval": "2h",
+    "horizon": 60,
+    "technique": "t_marubozu_bull",
+    "n": 208,
+    "lift_pp": -11.78,
+    "q": 0.0151,
+    "kume": null,
+    "kume_p": null,
+    "kume_pz": null,
+    "perm_p": 0.06
+  },
+  {
+    "interval": "2h",
+    "horizon": 40,
+    "technique": "t_marubozu_bull",
+    "n": 226,
+    "lift_pp": -11.49,
+    "q": 0.0151,
+    "kume": null,
+    "kume_p": null,
+    "kume_pz": null,
+    "perm_p": 0.0
+  },
+  {
+    "interval": "4h",
+    "horizon": 40,
+    "technique": "t_compress_break_up",
+    "n": 426,
+    "lift_pp": 10.44,
+    "q": 0.0009,
+    "kume": 45,
+    "kume_p": 0.4025,
+    "kume_pz": 21,
+    "perm_p": 0.12
+  },
+  {
+    "interval": "2h",
+    "horizon": 20,
+    "technique": "t_marubozu_bull",
+    "n": 305,
+    "lift_pp": -9.72,
+    "q": 0.0151,
+    "kume": null,
+    "kume_p": null,
+    "kume_pz": null,
+    "perm_p": 0.015
+  },
+  {
+    "interval": "4h",
+    "horizon": 60,
+    "technique": "t_compress_break_up",
+    "n": 356,
+    "lift_pp": 9.7,
+    "q": 0.0069,
+    "kume": 29,
+    "kume_p": 0.0184,
+    "kume_pz": 14,
+    "perm_p": 0.415
+  },
+  {
+    "interval": "4h",
+    "horizon": 60,
+    "technique": "t_three_soldiers",
+    "n": 270,
+    "lift_pp": 8.63,
+    "q": 0.0452,
+    "kume": 20,
+    "kume_p": 0.001,
+    "kume_pz": 13,
+    "perm_p": 0.04
+  }
+]

@@ -1,0 +1,4 @@
+==========================================================================================
+DENETIM 1: SIZINTI AVI — gelecek barlari boz, gecmis feature degisiyor mu?
+==========================================================================================
+  OK: hicbir feature gelecek bar degisince degismedi

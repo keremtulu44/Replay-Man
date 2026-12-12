@@ -1,0 +1,77 @@
+periyot,teknik,ad,tur,en_iyi_ufuk,en_iyi_fark,en_iyi_pct,isaret_tutarli,ufuk_sayisi,ort_fark
+1d,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,40,-1.051,-14.871,False,3,-0.512
+1d,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,20,1.44,-4.959,False,3,0.635
+1d,t_doji,Doji (kararsızlık),kararsızlık,20,-0.897,-7.296,True,3,-0.658
+1d,t_double_bottom,İkili dip,dönüş formasyonu,5,-1.645,-2.369,False,3,-0.527
+1d,t_double_top,İkili tepe,dönüş formasyonu,5,1.609,0.884,True,3,0.832
+1d,t_engulf_bear,Yutan ayı,dönüş formasyonu,40,0.485,-13.335,True,3,0.314
+1d,t_engulf_bull,Yutan boğa,dönüş formasyonu,20,1.008,-5.392,True,3,0.678
+1d,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,5,-0.461,-1.185,False,3,-0.244
+1d,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,40,0.445,-13.375,False,3,0.17
+1d,t_inside,İç bar,sıkışma,40,0.613,-13.207,True,3,0.339
+1d,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,40,-0.984,-14.804,True,3,-0.431
+1d,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,20,-1.584,-7.984,True,2,-1.113
+1d,t_outside,Dış bar,genişleme,20,0.794,-5.606,True,3,0.5
+1d,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,40,1.458,-12.363,False,3,0.595
+1d,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,40,-2.904,-16.725,True,3,-2.209
+1d,t_star_evening,Akşam yıldızı,dönüş formasyonu,5,0.443,-0.281,False,3,-0.007
+1d,t_star_morning,Sabah yıldızı,dönüş formasyonu,40,-2.959,-16.779,True,3,-1.765
+1d,t_three_crows,Üç siyah karga,devam formasyonu,5,1.045,0.32,False,3,0.317
+1d,t_three_soldiers,Üç beyaz asker,devam formasyonu,40,2.61,-11.21,False,3,1.454
+1h,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,40,-0.436,-1.887,True,4,-0.273
+1h,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,40,0.791,-0.66,True,4,0.64
+1h,t_doji,Doji (kararsızlık),kararsızlık,60,-0.424,-2.97,True,4,-0.207
+1h,t_double_bottom,İkili dip,dönüş formasyonu,60,-0.206,-2.752,False,4,-0.045
+1h,t_double_top,İkili tepe,dönüş formasyonu,60,-0.28,-2.825,False,4,-0.122
+1h,t_engulf_bear,Yutan ayı,dönüş formasyonu,40,-0.247,-1.698,False,4,-0.091
+1h,t_engulf_bull,Yutan boğa,dönüş formasyonu,60,-0.385,-2.93,False,4,-0.069
+1h,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,5,0.165,0.007,False,4,0.086
+1h,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,60,0.235,-2.311,True,4,0.103
+1h,t_inside,İç bar,sıkışma,60,0.067,-2.478,False,4,0.019
+1h,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,60,0.195,-2.351,False,4,-0.053
+1h,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,60,-1.611,-4.156,True,4,-0.762
+1h,t_outside,Dış bar,genişleme,40,-0.292,-1.744,True,4,-0.125
+1h,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,40,0.39,-1.061,False,4,0.161
+1h,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,40,-0.099,-1.55,False,4,0.011
+1h,t_star_evening,Akşam yıldızı,dönüş formasyonu,60,0.376,-2.169,False,4,0.044
+1h,t_star_morning,Sabah yıldızı,dönüş formasyonu,40,0.48,-0.971,True,4,0.298
+1h,t_three_crows,Üç siyah karga,devam formasyonu,60,0.703,-1.843,False,4,0.066
+1h,t_three_soldiers,Üç beyaz asker,devam formasyonu,40,0.798,-0.653,True,4,0.616
+2h,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,40,0.606,-4.07,False,4,0.064
+2h,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,20,1.188,-0.481,False,4,0.144
+2h,t_doji,Doji (kararsızlık),kararsızlık,60,-0.622,-8.302,True,4,-0.412
+2h,t_double_bottom,İkili dip,dönüş formasyonu,20,0.603,-1.067,True,4,0.277
+2h,t_double_top,İkili tepe,dönüş formasyonu,20,-0.574,-2.244,False,4,-0.199
+2h,t_engulf_bear,Yutan ayı,dönüş formasyonu,40,0.725,-3.951,False,4,0.319
+2h,t_engulf_bull,Yutan boğa,dönüş formasyonu,20,-0.385,-2.055,True,4,-0.27
+2h,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,20,-0.195,-1.865,True,4,-0.109
+2h,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,40,0.271,-4.406,False,4,0.162
+2h,t_inside,İç bar,sıkışma,60,0.606,-7.074,True,4,0.257
+2h,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,40,1.148,-3.528,False,4,0.209
+2h,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,40,-3.152,-7.829,True,4,-1.325
+2h,t_outside,Dış bar,genişleme,20,-0.555,-2.225,False,4,-0.192
+2h,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,40,-0.66,-5.336,False,4,-0.036
+2h,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,60,-0.443,-8.123,True,4,-0.257
+2h,t_star_evening,Akşam yıldızı,dönüş formasyonu,60,0.594,-7.086,False,4,0.045
+2h,t_star_morning,Sabah yıldızı,dönüş formasyonu,40,-1.578,-6.254,False,4,-0.812
+2h,t_three_crows,Üç siyah karga,devam formasyonu,60,1.029,-6.652,False,4,0.454
+2h,t_three_soldiers,Üç beyaz asker,devam formasyonu,60,-1.377,-9.057,False,4,-0.158
+4h,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,60,-0.466,-12.567,False,4,-0.157
+4h,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,60,0.808,-11.293,False,4,0.133
+4h,t_doji,Doji (kararsızlık),kararsızlık,60,0.64,-11.461,True,4,0.354
+4h,t_double_bottom,İkili dip,dönüş formasyonu,60,0.897,-11.204,True,4,0.453
+4h,t_double_top,İkili tepe,dönüş formasyonu,5,-0.823,-1.644,False,4,-0.256
+4h,t_engulf_bear,Yutan ayı,dönüş formasyonu,60,-0.627,-12.728,True,4,-0.398
+4h,t_engulf_bull,Yutan boğa,dönüş formasyonu,60,-0.904,-13.005,False,4,-0.435
+4h,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,60,1.092,-11.009,True,4,0.611
+4h,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,60,1.143,-10.958,False,4,0.388
+4h,t_inside,İç bar,sıkışma,40,0.578,-7.653,False,4,0.231
+4h,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,60,-1.593,-13.694,False,4,-0.549
+4h,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,5,1.863,1.042,False,4,-0.223
+4h,t_outside,Dış bar,genişleme,60,0.69,-11.411,False,4,0.154
+4h,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,40,1.357,-6.873,False,4,0.474
+4h,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,5,-0.427,-1.248,True,4,-0.349
+4h,t_star_evening,Akşam yıldızı,dönüş formasyonu,40,-1.247,-9.478,True,4,-0.814
+4h,t_star_morning,Sabah yıldızı,dönüş formasyonu,40,0.803,-7.428,True,4,0.525
+4h,t_three_crows,Üç siyah karga,devam formasyonu,60,-0.342,-12.443,False,4,-0.038
+4h,t_three_soldiers,Üç beyaz asker,devam formasyonu,60,2.308,-9.793,True,4,1.179

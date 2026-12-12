@@ -1,0 +1,46 @@
+[
+  {
+    "interval": "1h",
+    "cells": 1599,
+    "observed_p05": 446,
+    "observed_q05": 253,
+    "null_p05_median": 116.0,
+    "null_q05_median": 0.0,
+    "null_q05_max": 5,
+    "signal_detected": true,
+    "iterations": 15
+  },
+  {
+    "interval": "2h",
+    "cells": 1597,
+    "observed_p05": 337,
+    "observed_q05": 139,
+    "null_p05_median": 99.0,
+    "null_q05_median": 0.0,
+    "null_q05_max": 6,
+    "signal_detected": true,
+    "iterations": 15
+  },
+  {
+    "interval": "4h",
+    "cells": 1561,
+    "observed_p05": 121,
+    "observed_q05": 3,
+    "null_p05_median": 79.0,
+    "null_q05_median": 0.0,
+    "null_q05_max": 0,
+    "signal_detected": true,
+    "iterations": 15
+  },
+  {
+    "interval": "1d",
+    "cells": 1444,
+    "observed_p05": 169,
+    "observed_q05": 1,
+    "null_p05_median": 82.0,
+    "null_q05_median": 0.0,
+    "null_q05_max": 2,
+    "signal_detected": false,
+    "iterations": 15
+  }
+]

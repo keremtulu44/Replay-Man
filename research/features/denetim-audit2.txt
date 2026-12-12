@@ -1,0 +1,12 @@
+==============================================================================================
+DENETIM 2: ISTATISTIKSEL SACMALIK — anlamsiz oranlar, hayalet sonuclar
+==============================================================================================
+
+[4h] toplam bar: 49,754
+  1) fwd_excess_60 dolu: 43,754 / 49,754  (%87.9)
+  2) 60 barda |getiri|>%100 olan bar: 0  OK
+  3) MAE>0 veya MFE<0 olan bar: 1019  <-- HATA
+  4) fwd_ret, [mae,mfe] araliginda degil: 0  OK
+  5) sonsuz (inf) deger iceren hucre: 0  OK
+  6) sabit / tek degerli kolon: 1  ['volume_available']
+  7) n<100 teknik: yok

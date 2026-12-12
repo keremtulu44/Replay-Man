@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "generated_by": "tools/measure_research.py",
+  "intervals": [
+    "1d",
+    "4h",
+    "1h"
+  ],
+  "horizons": {
+    "1d": 40,
+    "4h": 60,
+    "1h": 60
+  },
+  "methods": [
+    "Y1",
+    "Y2",
+    "Y3",
+    "Y5",
+    "Y6"
+  ],
+  "rules_applied": [
+    "K1: 1d'de 60-bar ufku raporlanmaz (20/40)",
+    "K2: yön simetrisi her tabloda",
+    "K3: dönem XU100 getirisi",
+    "K4: unlabeled hariç",
+    "K5: n<30 ornek_yetersiz, n<100 ipucu"
+  ],
+  "outputs": [
+    {
+      "interval": "1d",
+      "report": "K2_yon_simetrisi_1d.csv",
+      "rows": 24
+    },
+    {
+      "interval": "1d",
+      "report": "Y3_kosullu_olusum_1d.csv",
+      "rows": 594
+    },
+    {
+      "interval": "1d",
+      "report": "Y5_profil_karsilastirma_1d.csv",
+      "rows": 51
+    },
+    {
+      "interval": "1d",
+      "report": "Y2_olay_profili_1d.csv",
+      "rows": 81
+    },
+    {
+      "interval": "1d",
+      "report": "Y1_bant_teknik_1d.csv",
+      "rows": 1706
+    },
+    {
+      "interval": "1d",
+      "report": "Y6_baglam_teknik_1d.csv",
+      "rows": 966
+    },
+    {
+      "interval": "4h",
+      "report": "K2_yon_simetrisi_4h.csv",
+      "rows": 24
+    },
+    {
+      "interval": "4h",
+      "report": "Y3_kosullu_olusum_4h.csv",
+      "rows": 594
+    },
+    {
+      "interval": "4h",
+      "report": "Y5_profil_karsilastirma_4h.csv",
+      "rows": 51
+    },
+    {
+      "interval": "4h",
+      "report": "Y2_olay_profili_4h.csv",
+      "rows": 81
+    },
+    {
+      "interval": "4h",
+      "report": "Y1_bant_teknik_4h.csv",
+      "rows": 1752
+    },
+    {
+      "interval": "4h",
+      "report": "Y6_baglam_teknik_4h.csv",
+      "rows": 971
+    },
+    {
+      "interval": "1h",
+      "report": "K2_yon_simetrisi_1h.csv",
+      "rows": 24
+    },
+    {
+      "interval": "1h",
+      "report": "Y3_kosullu_olusum_1h.csv",
+      "rows": 594
+    },
+    {
+      "interval": "1h",
+      "report": "Y5_profil_karsilastirma_1h.csv",
+      "rows": 51
+    },
+    {
+      "interval": "1h",
+      "report": "Y2_olay_profili_1h.csv",
+      "rows": 81
+    },
+    {
+      "interval": "1h",
+      "report": "Y1_bant_teknik_1h.csv",
+      "rows": 1774
+    },
+    {
+      "interval": "1h",
+      "report": "Y6_baglam_teknik_1h.csv",
+      "rows": 972
+    }
+  ],
+  "note": "Hiçbir kural doğrulanmış ilan edilmedi; tablolar betimleyicidir."
+}

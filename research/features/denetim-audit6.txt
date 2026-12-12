@@ -1,0 +1,14 @@
+==============================================================================================
+DENETIM 6: HORIZON vs DONEM BOYU — olumcul tasarim hatasi
+==============================================================================================
+Soru: test donemi, 60-bar ufku kadar uzun mu?
+
+periyot   test bar  fwd_60 dolu   kayip  karar
+----------------------------------------------------------------------
+  1d           900          280 %    69  ZAYIF
+  4h          1940         1480 %    24  OK
+  2h          4120         2920 %    29  OK
+  1h          9260         8060 %    13  OK
+
+SONUC: 60-bar ufku, 1d'de test doneminin TAMAMINI yiyor (52 bar < 60 bar).
+       1d icin ya ufuk kucultulmeli ya test donemi uzatilmali.

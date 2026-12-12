@@ -1,0 +1,485 @@
+{
+  "aile_ozet": [
+    {
+      "aile": "Volatilite",
+      "hucre": 2035,
+      "fdr": 24,
+      "fdr_oran": 1.2,
+      "ort_abs_delta": 4.15,
+      "medyan_abs": 3.22,
+      "en_buyuk": 26.77
+    },
+    {
+      "aile": "Konum",
+      "hucre": 1952,
+      "fdr": 18,
+      "fdr_oran": 0.9,
+      "ort_abs_delta": 4.25,
+      "medyan_abs": 3.29,
+      "en_buyuk": 23.17
+    },
+    {
+      "aile": "Momentum",
+      "hucre": 1411,
+      "fdr": 17,
+      "fdr_oran": 1.2,
+      "ort_abs_delta": 4.25,
+      "medyan_abs": 3.12,
+      "en_buyuk": 24.54
+    },
+    {
+      "aile": "Trend gücü",
+      "hucre": 2008,
+      "fdr": 17,
+      "fdr_oran": 0.8,
+      "ort_abs_delta": 4.37,
+      "medyan_abs": 3.17,
+      "en_buyuk": 28.01
+    },
+    {
+      "aile": "Hacim",
+      "hucre": 498,
+      "fdr": 3,
+      "fdr_oran": 0.6,
+      "ort_abs_delta": 4.28,
+      "medyan_abs": 3.07,
+      "en_buyuk": 22.52
+    }
+  ],
+  "aile_x_teknik": [
+    {
+      "technique": "t_bear_continuation",
+      "Hacim": 5.79,
+      "Konum": 5.02,
+      "Momentum": 5.02,
+      "Trend gücü": 5.18,
+      "Volatilite": 4.53
+    },
+    {
+      "technique": "t_bull_continuation",
+      "Hacim": 4.42,
+      "Konum": 4.47,
+      "Momentum": 5.07,
+      "Trend gücü": 4.92,
+      "Volatilite": 4.91
+    },
+    {
+      "technique": "t_compress_break_down",
+      "Hacim": 4.7,
+      "Konum": 3.89,
+      "Momentum": 4.66,
+      "Trend gücü": 4.13,
+      "Volatilite": 4.57
+    },
+    {
+      "technique": "t_compress_break_up",
+      "Hacim": 5.76,
+      "Konum": 5.9,
+      "Momentum": 5.18,
+      "Trend gücü": 5.72,
+      "Volatilite": 5.27
+    },
+    {
+      "technique": "t_doji",
+      "Hacim": 2.85,
+      "Konum": 3.69,
+      "Momentum": 3.81,
+      "Trend gücü": 3.73,
+      "Volatilite": 3.14
+    },
+    {
+      "technique": "t_double_bottom",
+      "Hacim": 2.85,
+      "Konum": 3.26,
+      "Momentum": 2.73,
+      "Trend gücü": 3.01,
+      "Volatilite": 2.83
+    },
+    {
+      "technique": "t_double_top",
+      "Hacim": 3.62,
+      "Konum": 3.63,
+      "Momentum": 3.02,
+      "Trend gücü": 3.64,
+      "Volatilite": 4.1
+    },
+    {
+      "technique": "t_engulf_bear",
+      "Hacim": 3.8,
+      "Konum": 3.7,
+      "Momentum": 4.24,
+      "Trend gücü": 4.38,
+      "Volatilite": 3.81
+    },
+    {
+      "technique": "t_engulf_bull",
+      "Hacim": 3.53,
+      "Konum": 4.19,
+      "Momentum": 3.77,
+      "Trend gücü": 3.97,
+      "Volatilite": 3.13
+    },
+    {
+      "technique": "t_harami_bear",
+      "Hacim": 3.02,
+      "Konum": 3.37,
+      "Momentum": 3.09,
+      "Trend gücü": 3.26,
+      "Volatilite": 3.28
+    },
+    {
+      "technique": "t_harami_bull",
+      "Hacim": 3.41,
+      "Konum": 3.01,
+      "Momentum": 3.56,
+      "Trend gücü": 3.57,
+      "Volatilite": 3.22
+    },
+    {
+      "technique": "t_inside",
+      "Hacim": 4.57,
+      "Konum": 3.4,
+      "Momentum": 3.66,
+      "Trend gücü": 3.71,
+      "Volatilite": 3.63
+    },
+    {
+      "technique": "t_long_bear",
+      "Hacim": 3.26,
+      "Konum": 3.41,
+      "Momentum": 3.65,
+      "Trend gücü": 3.45,
+      "Volatilite": 3.24
+    },
+    {
+      "technique": "t_long_bull",
+      "Hacim": 4.76,
+      "Konum": 5.78,
+      "Momentum": 6.36,
+      "Trend gücü": 5.78,
+      "Volatilite": 5.84
+    },
+    {
+      "technique": "t_marubozu_bear",
+      "Hacim": 4.84,
+      "Konum": 5.41,
+      "Momentum": 5.2,
+      "Trend gücü": 4.93,
+      "Volatilite": 4.78
+    },
+    {
+      "technique": "t_marubozu_bull",
+      "Hacim": 7.44,
+      "Konum": 10.16,
+      "Momentum": 10.46,
+      "Trend gücü": 9.85,
+      "Volatilite": 9.39
+    },
+    {
+      "technique": "t_outside",
+      "Hacim": 3.52,
+      "Konum": 2.94,
+      "Momentum": 2.95,
+      "Trend gücü": 3.01,
+      "Volatilite": 3.36
+    },
+    {
+      "technique": "t_pin_lower",
+      "Hacim": 5.19,
+      "Konum": 4.91,
+      "Momentum": 4.9,
+      "Trend gücü": 4.62,
+      "Volatilite": 4.72
+    },
+    {
+      "technique": "t_pin_upper",
+      "Hacim": 3.49,
+      "Konum": 3.19,
+      "Momentum": 3.85,
+      "Trend gücü": 3.65,
+      "Volatilite": 3.48
+    },
+    {
+      "technique": "t_probe_reject_down",
+      "Hacim": 4.68,
+      "Konum": 4.33,
+      "Momentum": 4.85,
+      "Trend gücü": 5.42,
+      "Volatilite": 4.0
+    },
+    {
+      "technique": "t_probe_reject_up",
+      "Hacim": 6.92,
+      "Konum": 5.6,
+      "Momentum": 5.47,
+      "Trend gücü": 6.07,
+      "Volatilite": 6.54
+    },
+    {
+      "technique": "t_reclaim_bear",
+      "Hacim": 3.17,
+      "Konum": 3.31,
+      "Momentum": 3.8,
+      "Trend gücü": 3.69,
+      "Volatilite": 3.21
+    },
+    {
+      "technique": "t_reclaim_bull",
+      "Hacim": 3.16,
+      "Konum": 3.01,
+      "Momentum": 2.5,
+      "Trend gücü": 2.9,
+      "Volatilite": 2.23
+    },
+    {
+      "technique": "t_star_evening",
+      "Hacim": 4.16,
+      "Konum": 3.89,
+      "Momentum": 4.04,
+      "Trend gücü": 3.74,
+      "Volatilite": 4.15
+    },
+    {
+      "technique": "t_star_morning",
+      "Hacim": 4.14,
+      "Konum": 5.08,
+      "Momentum": 3.83,
+      "Trend gücü": 3.59,
+      "Volatilite": 3.71
+    },
+    {
+      "technique": "t_three_crows",
+      "Hacim": 5.7,
+      "Konum": 4.6,
+      "Momentum": 4.18,
+      "Trend gücü": 5.18,
+      "Volatilite": 4.46
+    },
+    {
+      "technique": "t_three_soldiers",
+      "Hacim": 4.65,
+      "Konum": 5.55,
+      "Momentum": 4.97,
+      "Trend gücü": 6.06,
+      "Volatilite": 5.68
+    }
+  ],
+  "fdr_teknik_aile": [
+    {
+      "technique": "t_bear_continuation",
+      "Hacim": 1,
+      "Konum": 8,
+      "Momentum": 9,
+      "Trend gücü": 8,
+      "Volatilite": 7
+    },
+    {
+      "technique": "t_bull_continuation",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 1,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_compress_break_down",
+      "Hacim": 0,
+      "Konum": 1,
+      "Momentum": 0,
+      "Trend gücü": 2,
+      "Volatilite": 3
+    },
+    {
+      "technique": "t_compress_break_up",
+      "Hacim": 0,
+      "Konum": 1,
+      "Momentum": 0,
+      "Trend gücü": 1,
+      "Volatilite": 1
+    },
+    {
+      "technique": "t_doji",
+      "Hacim": 0,
+      "Konum": 1,
+      "Momentum": 2,
+      "Trend gücü": 1,
+      "Volatilite": 2
+    },
+    {
+      "technique": "t_double_bottom",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_double_top",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_engulf_bear",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_engulf_bull",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_harami_bear",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_harami_bull",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_inside",
+      "Hacim": 1,
+      "Konum": 0,
+      "Momentum": 1,
+      "Trend gücü": 1,
+      "Volatilite": 2
+    },
+    {
+      "technique": "t_long_bear",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_long_bull",
+      "Hacim": 0,
+      "Konum": 2,
+      "Momentum": 0,
+      "Trend gücü": 1,
+      "Volatilite": 3
+    },
+    {
+      "technique": "t_marubozu_bear",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_marubozu_bull",
+      "Hacim": 1,
+      "Konum": 3,
+      "Momentum": 1,
+      "Trend gücü": 3,
+      "Volatilite": 3
+    },
+    {
+      "technique": "t_outside",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_pin_lower",
+      "Hacim": 0,
+      "Konum": 2,
+      "Momentum": 1,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_pin_upper",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_probe_reject_down",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_probe_reject_up",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 1,
+      "Trend gücü": 0,
+      "Volatilite": 2
+    },
+    {
+      "technique": "t_reclaim_bear",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_reclaim_bull",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_star_evening",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 1,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_star_morning",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    },
+    {
+      "technique": "t_three_crows",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 1
+    },
+    {
+      "technique": "t_three_soldiers",
+      "Hacim": 0,
+      "Konum": 0,
+      "Momentum": 0,
+      "Trend gücü": 0,
+      "Volatilite": 0
+    }
+  ]
+}

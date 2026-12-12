@@ -1,0 +1,30 @@
+{
+  "1h": {
+    "interval": "1h",
+    "bars": 217993,
+    "contexts": 60,
+    "cells": 1599,
+    "assets": 100
+  },
+  "2h": {
+    "interval": "2h",
+    "bars": 93608,
+    "contexts": 60,
+    "cells": 1597,
+    "assets": 100
+  },
+  "4h": {
+    "interval": "4h",
+    "bars": 43754,
+    "contexts": 60,
+    "cells": 1561,
+    "assets": 100
+  },
+  "1d": {
+    "interval": "1d",
+    "bars": 21095,
+    "contexts": 60,
+    "cells": 1444,
+    "assets": 100
+  }
+}

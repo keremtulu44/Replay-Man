@@ -1,6 +1,11 @@
 # Genel piyasa ve hisse bağlam sistemi — taslak plan
 
-**Durum: Hacim hariç plan kullanıcı tarafından uygun bulundu; endeks ve kur ilk ölçümü tamamlandı, diğer aşamalar sürüyor.** Bu belge henüz yapılmamış ölçümlerin veya ekranın tamamlandığını iddia etmez.
+**Durum: Plan kullanıcı tarafından uygun bulundu; endeks ve kur ilk ölçümü tamamlandı, diğer aşamalar sürüyor.**
+
+> **12 Aralık 2026 politika değişikliği:** Hacim artık araştırmaya **dahildir** (kullanıcı kararı).
+> Aşağıdaki "hacim kullanılmaz" ifadeleri bu kararla geçersizdir; hacim yalnız merkezi hacmi
+> olan 107 varlıkta kullanılır, endeks/FX'te `data_unsuitable` olarak dışlanır.
+> Bkz. [`../specs/indicator-technique-inventory.md`](../specs/indicator-technique-inventory.md) bölüm 7. Bu belge henüz yapılmamış ölçümlerin veya ekranın tamamlandığını iddia etmez.
 
 ## 1. Amaç
 
@@ -31,7 +36,8 @@ Kullanıcı bir hisseyi incelerken piyasa, endeks, döviz, emtia ve hisse içi v
 
 - Fiyat yapısı: son hareket yönü, yakın tepe/dip ve teyitli seviye bağlamı.
 - Trend/oynaklık: örneğin ortalamalara göre konum ve ATR gibi, hesaplama yöntemi açık gösterilen ölçüler.
-- Kullanıcı tercihi: hacim hiçbir bağlam katmanında, koşulda veya değerlendirmede kullanılmaz.
+- ~~Kullanıcı tercihi: hacim hiçbir bağlam katmanında, koşulda veya değerlendirmede kullanılmaz.~~
+  **Değişti (12 Aralık 2026): hacim dahil, yalnız hacimli 107 varlıkta.**
 - Bu bilgiler makro oranlarla otomatik toplanmaz ve bir stratejinin başarılı olduğu iddia edilmez. Teknik göstergelerin geçmiş davranışına yönelik yeni ölçümler ayrı etiketlenir; önceki araştırmalardaki kararsız ve olumsuz bulgular da korunur.
 
 ## 4. Tek ve tutarlı ölçüm sözleşmesi
@@ -82,4 +88,5 @@ Her aşamada yöntem, veri kapsamı ve kısıtları içeren Türkçe rapor; ham 
 
 - Yukarıdaki kapsam ve sıralamaya göre önce **endeks + döviz ilişkileri**, sonra hisse bağlamı ve ekran çalışılması önerilir.
 - Yalnız uzun işlem değerlendirme amacına hizmet eden bir **bağlam/uyarı sistemi** yapılacaktır; emir, otomatik veto veya kârlılık vaadi yoktur.
-- Hacim kullanıcı isteğiyle kapsam dışıdır. Eşikler, kaynak kapsamı ve görünüm ölçüm sözleşmesinde açıkça kaydedilecektir.
+- ~~Hacim kullanıcı isteğiyle kapsam dışıdır.~~ **Değişti (12 Aralık 2026): hacim kapsam içi.**
+  Eşikler, kaynak kapsamı ve görünüm ölçüm sözleşmesinde açıkça kaydedilecektir.

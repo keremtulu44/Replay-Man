@@ -1,0 +1,38 @@
+[
+  {
+    "interval": "1h",
+    "cells": 2139,
+    "observed_q05": 42,
+    "null_median": 0.5,
+    "null_max": 1,
+    "iterations": 10,
+    "signal_detected": true
+  },
+  {
+    "interval": "2h",
+    "cells": 2108,
+    "observed_q05": 42,
+    "null_median": 0.0,
+    "null_max": 2,
+    "iterations": 10,
+    "signal_detected": true
+  },
+  {
+    "interval": "4h",
+    "cells": 1971,
+    "observed_q05": 2,
+    "null_median": 0.0,
+    "null_max": 2,
+    "iterations": 10,
+    "signal_detected": false
+  },
+  {
+    "interval": "1d",
+    "cells": 1686,
+    "observed_q05": 0,
+    "null_median": 0.0,
+    "null_max": 0,
+    "iterations": 10,
+    "signal_detected": false
+  }
+]

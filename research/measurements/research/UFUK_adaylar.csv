@@ -1,0 +1,7 @@
+interval,horizon,technique,n,lift_pp,q,kume,kume_p,kume_pz,perm_p
+2h,60,t_marubozu_bull,208,-11.78,0.0151,,,,0.06
+2h,40,t_marubozu_bull,226,-11.49,0.0151,,,,0.0
+4h,40,t_compress_break_up,426,10.44,0.0009,45.0,0.4025,21.0,0.12
+2h,20,t_marubozu_bull,305,-9.72,0.0151,,,,0.015
+4h,60,t_compress_break_up,356,9.7,0.0069,29.0,0.0184,14.0,0.415
+4h,60,t_three_soldiers,270,8.63,0.0452,20.0,0.001,13.0,0.04

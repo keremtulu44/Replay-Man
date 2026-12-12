@@ -1,0 +1,285 @@
+periyot,ufuk,teknik,ad,tur,n,baz_pct,taktik_pct,fark_pct
+1h,5,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,3416,-0.158,0.132,0.29
+1h,5,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,9501,-0.158,-0.402,-0.244
+1h,5,t_three_soldiers,Üç beyaz asker,devam formasyonu,1444,-0.158,0.125,0.283
+1h,5,t_three_crows,Üç siyah karga,devam formasyonu,3320,-0.158,-0.437,-0.279
+1h,5,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,1005,-0.158,-0.37,-0.212
+1h,5,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,1213,-0.158,-0.275,-0.117
+1h,5,t_engulf_bull,Yutan boğa,dönüş formasyonu,3983,-0.158,-0.126,0.033
+1h,5,t_engulf_bear,Yutan ayı,dönüş formasyonu,2779,-0.158,-0.189,-0.031
+1h,5,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,4418,-0.158,-0.133,0.025
+1h,5,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,4606,-0.158,0.007,0.165
+1h,5,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,3817,-0.158,-0.183,-0.025
+1h,5,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,4114,-0.158,-0.111,0.047
+1h,5,t_star_morning,Sabah yıldızı,dönüş formasyonu,1585,-0.158,0.072,0.23
+1h,5,t_star_evening,Akşam yıldızı,dönüş formasyonu,1540,-0.158,-0.208,-0.05
+1h,5,t_doji,Doji (kararsızlık),kararsızlık,5770,-0.158,-0.196,-0.038
+1h,5,t_inside,İç bar,sıkışma,6106,-0.158,-0.11,0.048
+1h,5,t_outside,Dış bar,genişleme,3931,-0.158,-0.267,-0.108
+1h,5,t_double_top,İkili tepe,dönüş formasyonu,3206,-0.158,-0.142,0.016
+1h,5,t_double_bottom,İkili dip,dönüş formasyonu,3230,-0.158,-0.147,0.011
+1h,20,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,3312,-0.667,0.094,0.761
+1h,20,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,9276,-0.667,-1.007,-0.34
+1h,20,t_three_soldiers,Üç beyaz asker,devam formasyonu,1397,-0.667,0.051,0.718
+1h,20,t_three_crows,Üç siyah karga,devam formasyonu,3242,-0.667,-0.776,-0.109
+1h,20,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,947,-0.667,-1.168,-0.501
+1h,20,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,1187,-0.667,-0.81,-0.143
+1h,20,t_engulf_bull,Yutan boğa,dönüş formasyonu,3821,-0.667,-0.58,0.087
+1h,20,t_engulf_bear,Yutan ayı,dönüş formasyonu,2680,-0.667,-0.755,-0.088
+1h,20,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,4273,-0.667,-0.563,0.104
+1h,20,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,4410,-0.667,-0.554,0.113
+1h,20,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,3700,-0.667,-0.468,0.199
+1h,20,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,4006,-0.667,-0.62,0.048
+1h,20,t_star_morning,Sabah yıldızı,dönüş formasyonu,1515,-0.667,-0.287,0.38
+1h,20,t_star_evening,Akşam yıldızı,dönüş formasyonu,1490,-0.667,-0.646,0.021
+1h,20,t_doji,Doji (kararsızlık),kararsızlık,5603,-0.667,-0.804,-0.137
+1h,20,t_inside,İç bar,sıkışma,5864,-0.667,-0.714,-0.047
+1h,20,t_outside,Dış bar,genişleme,3787,-0.667,-0.677,-0.01
+1h,20,t_double_top,İkili tepe,dönüş formasyonu,3084,-0.667,-0.711,-0.044
+1h,20,t_double_bottom,İkili dip,dönüş formasyonu,3109,-0.667,-0.665,0.002
+1h,40,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,3184,-1.451,-0.66,0.791
+1h,40,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,8833,-1.451,-1.887,-0.436
+1h,40,t_three_soldiers,Üç beyaz asker,devam formasyonu,1341,-1.451,-0.653,0.798
+1h,40,t_three_crows,Üç siyah karga,devam formasyonu,3078,-1.451,-1.503,-0.052
+1h,40,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,893,-1.451,-2.173,-0.722
+1h,40,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,1112,-1.451,-1.598,-0.147
+1h,40,t_engulf_bull,Yutan boğa,dönüş formasyonu,3669,-1.451,-1.461,-0.01
+1h,40,t_engulf_bear,Yutan ayı,dönüş formasyonu,2555,-1.451,-1.698,-0.247
+1h,40,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,4086,-1.451,-1.401,0.05
+1h,40,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,4194,-1.451,-1.297,0.154
+1h,40,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,3538,-1.451,-1.061,0.39
+1h,40,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,3829,-1.451,-1.55,-0.099
+1h,40,t_star_morning,Sabah yıldızı,dönüş formasyonu,1459,-1.451,-0.971,0.48
+1h,40,t_star_evening,Akşam yıldızı,dönüş formasyonu,1416,-1.451,-1.622,-0.17
+1h,40,t_doji,Doji (kararsızlık),kararsızlık,5341,-1.451,-1.681,-0.23
+1h,40,t_inside,İç bar,sıkışma,5580,-1.451,-1.442,0.009
+1h,40,t_outside,Dış bar,genişleme,3629,-1.451,-1.744,-0.292
+1h,40,t_double_top,İkili tepe,dönüş formasyonu,2923,-1.451,-1.633,-0.182
+1h,40,t_double_bottom,İkili dip,dönüş formasyonu,2969,-1.451,-1.439,0.012
+1h,60,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,2938,-2.546,-1.828,0.717
+1h,60,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,8659,-2.546,-2.618,-0.073
+1h,60,t_three_soldiers,Üç beyaz asker,devam formasyonu,1232,-2.546,-1.879,0.666
+1h,60,t_three_crows,Üç siyah karga,devam formasyonu,3033,-2.546,-1.843,0.703
+1h,60,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,835,-2.546,-4.156,-1.611
+1h,60,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,1077,-2.546,-2.351,0.195
+1h,60,t_engulf_bull,Yutan boğa,dönüş formasyonu,3435,-2.546,-2.93,-0.385
+1h,60,t_engulf_bear,Yutan ayı,dönüş formasyonu,2443,-2.546,-2.546,0.0
+1h,60,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,3873,-2.546,-2.311,0.235
+1h,60,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,4000,-2.546,-2.635,-0.089
+1h,60,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,3375,-2.546,-2.465,0.081
+1h,60,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,3662,-2.546,-2.495,0.05
+1h,60,t_star_morning,Sabah yıldızı,dönüş formasyonu,1370,-2.546,-2.444,0.101
+1h,60,t_star_evening,Akşam yıldızı,dönüş formasyonu,1384,-2.546,-2.169,0.376
+1h,60,t_doji,Doji (kararsızlık),kararsızlık,5097,-2.546,-2.97,-0.424
+1h,60,t_inside,İç bar,sıkışma,5337,-2.546,-2.478,0.067
+1h,60,t_outside,Dış bar,genişleme,3507,-2.546,-2.635,-0.09
+1h,60,t_double_top,İkili tepe,dönüş formasyonu,2773,-2.546,-2.825,-0.28
+1h,60,t_double_bottom,İkili dip,dönüş formasyonu,2827,-2.546,-2.752,-0.206
+2h,5,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,1911,-0.368,0.699,1.067
+2h,5,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,4032,-0.368,-0.63,-0.262
+2h,5,t_three_soldiers,Üç beyaz asker,devam formasyonu,818,-0.368,0.488,0.856
+2h,5,t_three_crows,Üç siyah karga,devam formasyonu,1548,-0.368,-0.674,-0.306
+2h,5,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,331,-0.368,-0.656,-0.287
+2h,5,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,471,-0.368,-0.841,-0.473
+2h,5,t_engulf_bull,Yutan boğa,dönüş formasyonu,1710,-0.368,-0.534,-0.166
+2h,5,t_engulf_bear,Yutan ayı,dönüş formasyonu,1088,-0.368,-0.471,-0.103
+2h,5,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,1843,-0.368,-0.43,-0.062
+2h,5,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,2112,-0.368,-0.407,-0.039
+2h,5,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,1440,-0.368,0.015,0.383
+2h,5,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,1852,-0.368,-0.446,-0.078
+2h,5,t_star_morning,Sabah yıldızı,dönüş formasyonu,647,-0.368,-0.289,0.079
+2h,5,t_star_evening,Akşam yıldızı,dönüş formasyonu,682,-0.368,-0.432,-0.064
+2h,5,t_doji,Doji (kararsızlık),kararsızlık,2365,-0.368,-0.503,-0.134
+2h,5,t_inside,İç bar,sıkışma,3001,-0.368,-0.287,0.081
+2h,5,t_outside,Dış bar,genişleme,1989,-0.368,-0.536,-0.168
+2h,5,t_double_top,İkili tepe,dönüş formasyonu,1359,-0.368,-0.582,-0.213
+2h,5,t_double_bottom,İkili dip,dönüş formasyonu,1373,-0.368,-0.071,0.298
+2h,20,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,1769,-1.67,-0.481,1.188
+2h,20,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,3781,-1.67,-1.901,-0.232
+2h,20,t_three_soldiers,Üç beyaz asker,devam formasyonu,762,-1.67,-0.739,0.93
+2h,20,t_three_crows,Üç siyah karga,devam formasyonu,1458,-1.67,-1.572,0.098
+2h,20,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,305,-1.67,-2.348,-0.678
+2h,20,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,443,-1.67,-2.222,-0.552
+2h,20,t_engulf_bull,Yutan boğa,dönüş formasyonu,1589,-1.67,-2.055,-0.385
+2h,20,t_engulf_bear,Yutan ayı,dönüş formasyonu,1016,-1.67,-1.71,-0.04
+2h,20,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,1699,-1.67,-1.423,0.247
+2h,20,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,1926,-1.67,-1.865,-0.195
+2h,20,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,1349,-1.67,-1.262,0.408
+2h,20,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,1737,-1.67,-2.025,-0.355
+2h,20,t_star_morning,Sabah yıldızı,dönüş formasyonu,580,-1.67,-2.038,-0.368
+2h,20,t_star_evening,Akşam yıldızı,dönüş formasyonu,640,-1.67,-1.817,-0.148
+2h,20,t_doji,Doji (kararsızlık),kararsızlık,2223,-1.67,-1.983,-0.314
+2h,20,t_inside,İç bar,sıkışma,2753,-1.67,-1.419,0.251
+2h,20,t_outside,Dış bar,genişleme,1848,-1.67,-2.225,-0.555
+2h,20,t_double_top,İkili tepe,dönüş formasyonu,1241,-1.67,-2.244,-0.574
+2h,20,t_double_bottom,İkili dip,dönüş formasyonu,1232,-1.67,-1.067,0.603
+2h,40,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,1314,-4.676,-5.646,-0.969
+2h,40,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,3625,-4.676,-4.07,0.606
+2h,40,t_three_soldiers,Üç beyaz asker,devam formasyonu,586,-4.676,-5.717,-1.041
+2h,40,t_three_crows,Üç siyah karga,devam formasyonu,1391,-4.676,-3.68,0.996
+2h,40,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,226,-4.676,-7.829,-3.152
+2h,40,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,417,-4.676,-3.528,1.148
+2h,40,t_engulf_bull,Yutan boğa,dönüş formasyonu,1432,-4.676,-5.011,-0.334
+2h,40,t_engulf_bear,Yutan ayı,dönüş formasyonu,937,-4.676,-3.951,0.725
+2h,40,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,1554,-4.676,-4.406,0.271
+2h,40,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,1697,-4.676,-4.69,-0.013
+2h,40,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,1172,-4.676,-5.336,-0.66
+2h,40,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,1579,-4.676,-4.826,-0.15
+2h,40,t_star_morning,Sabah yıldızı,dönüş formasyonu,482,-4.676,-6.254,-1.578
+2h,40,t_star_evening,Akşam yıldızı,dönüş formasyonu,602,-4.676,-4.879,-0.203
+2h,40,t_doji,Doji (kararsızlık),kararsızlık,1981,-4.676,-5.257,-0.58
+2h,40,t_inside,İç bar,sıkışma,2478,-4.676,-4.589,0.088
+2h,40,t_outside,Dış bar,genişleme,1702,-4.676,-4.916,-0.239
+2h,40,t_double_top,İkili tepe,dönüş formasyonu,1115,-4.676,-4.969,-0.292
+2h,40,t_double_bottom,İkili dip,dönüş formasyonu,1111,-4.676,-4.639,0.037
+2h,60,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,1214,-7.68,-8.391,-0.711
+2h,60,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,3056,-7.68,-7.535,0.145
+2h,60,t_three_soldiers,Üç beyaz asker,devam formasyonu,538,-7.68,-9.057,-1.377
+2h,60,t_three_crows,Üç siyah karga,devam formasyonu,1156,-7.68,-6.652,1.029
+2h,60,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,208,-7.68,-8.865,-1.185
+2h,60,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,338,-7.68,-6.965,0.715
+2h,60,t_engulf_bull,Yutan boğa,dönüş formasyonu,1275,-7.68,-7.874,-0.193
+2h,60,t_engulf_bear,Yutan ayı,dönüş formasyonu,808,-7.68,-6.985,0.695
+2h,60,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,1369,-7.68,-7.488,0.192
+2h,60,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,1501,-7.68,-7.869,-0.189
+2h,60,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,1053,-7.68,-7.953,-0.273
+2h,60,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,1399,-7.68,-8.123,-0.443
+2h,60,t_star_morning,Sabah yıldızı,dönüş formasyonu,451,-7.68,-9.063,-1.383
+2h,60,t_star_evening,Akşam yıldızı,dönüş formasyonu,538,-7.68,-7.086,0.594
+2h,60,t_doji,Doji (kararsızlık),kararsızlık,1758,-7.68,-8.302,-0.622
+2h,60,t_inside,İç bar,sıkışma,2227,-7.68,-7.074,0.606
+2h,60,t_outside,Dış bar,genişleme,1490,-7.68,-7.487,0.193
+2h,60,t_double_top,İkili tepe,dönüş formasyonu,1006,-7.68,-7.397,0.283
+2h,60,t_double_bottom,İkili dip,dönüş formasyonu,985,-7.68,-7.51,0.17
+4h,5,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,829,-0.821,-0.712,0.11
+4h,5,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,1797,-0.821,-1.063,-0.242
+4h,5,t_three_soldiers,Üç beyaz asker,devam formasyonu,357,-0.821,-0.234,0.588
+4h,5,t_three_crows,Üç siyah karga,devam formasyonu,773,-0.821,-0.88,-0.059
+4h,5,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,138,-0.821,1.042,1.863
+4h,5,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,187,-0.821,-1.023,-0.201
+4h,5,t_engulf_bull,Yutan boğa,dönüş formasyonu,686,-0.821,-0.7,0.121
+4h,5,t_engulf_bear,Yutan ayı,dönüş formasyonu,457,-0.821,-0.916,-0.095
+4h,5,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,1044,-0.821,-0.833,-0.012
+4h,5,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,1027,-0.821,-0.784,0.038
+4h,5,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,598,-0.821,-0.758,0.064
+4h,5,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,958,-0.821,-1.248,-0.427
+4h,5,t_star_morning,Sabah yıldızı,dönüş formasyonu,312,-0.821,-0.59,0.231
+4h,5,t_star_evening,Akşam yıldızı,dönüş formasyonu,339,-0.821,-1.381,-0.56
+4h,5,t_doji,Doji (kararsızlık),kararsızlık,1112,-0.821,-0.781,0.04
+4h,5,t_inside,İç bar,sıkışma,1365,-0.821,-1.133,-0.312
+4h,5,t_outside,Dış bar,genişleme,849,-0.821,-0.585,0.236
+4h,5,t_double_top,İkili tepe,dönüş formasyonu,734,-0.821,-1.644,-0.823
+4h,5,t_double_bottom,İkili dip,dönüş formasyonu,690,-0.821,-0.442,0.38
+4h,20,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,829,-4.523,-5.039,-0.516
+4h,20,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,1797,-4.523,-4.314,0.209
+4h,20,t_three_soldiers,Üç beyaz asker,devam formasyonu,357,-4.523,-3.876,0.647
+4h,20,t_three_crows,Üç siyah karga,devam formasyonu,773,-4.523,-4.369,0.154
+4h,20,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,138,-4.523,-5.288,-0.765
+4h,20,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,187,-4.523,-3.811,0.712
+4h,20,t_engulf_bull,Yutan boğa,dönüş formasyonu,686,-4.523,-4.838,-0.315
+4h,20,t_engulf_bear,Yutan ayı,dönüş formasyonu,457,-4.523,-5.048,-0.525
+4h,20,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,1044,-4.523,-4.385,0.138
+4h,20,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,1027,-4.523,-3.98,0.543
+4h,20,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,598,-4.523,-5.118,-0.595
+4h,20,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,958,-4.523,-4.698,-0.175
+4h,20,t_star_morning,Sabah yıldızı,dönüş formasyonu,312,-4.523,-4.137,0.386
+4h,20,t_star_evening,Akşam yıldızı,dönüş formasyonu,339,-4.523,-4.798,-0.275
+4h,20,t_doji,Doji (kararsızlık),kararsızlık,1112,-4.523,-4.275,0.248
+4h,20,t_inside,İç bar,sıkışma,1365,-4.523,-4.148,0.375
+4h,20,t_outside,Dış bar,genişleme,849,-4.523,-4.581,-0.058
+4h,20,t_double_top,İkili tepe,dönüş formasyonu,734,-4.523,-4.74,-0.217
+4h,20,t_double_bottom,İkili dip,dönüş formasyonu,690,-4.523,-4.243,0.28
+4h,40,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,799,-8.231,-8.101,0.129
+4h,40,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,1774,-8.231,-8.359,-0.128
+4h,40,t_three_soldiers,Üç beyaz asker,devam formasyonu,350,-8.231,-7.059,1.172
+4h,40,t_three_crows,Üç siyah karga,devam formasyonu,762,-8.231,-8.137,0.094
+4h,40,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,138,-8.231,-8.661,-0.43
+4h,40,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,184,-8.231,-9.343,-1.113
+4h,40,t_engulf_bull,Yutan boğa,dönüş formasyonu,674,-8.231,-8.872,-0.641
+4h,40,t_engulf_bear,Yutan ayı,dönüş formasyonu,442,-8.231,-8.574,-0.343
+4h,40,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,1011,-8.231,-7.95,0.281
+4h,40,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,975,-8.231,-7.458,0.772
+4h,40,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,534,-8.231,-6.873,1.357
+4h,40,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,952,-8.231,-8.645,-0.414
+4h,40,t_star_morning,Sabah yıldızı,dönüş formasyonu,306,-8.231,-7.428,0.803
+4h,40,t_star_evening,Akşam yıldızı,dönüş formasyonu,322,-8.231,-9.478,-1.247
+4h,40,t_doji,Doji (kararsızlık),kararsızlık,1082,-8.231,-7.744,0.487
+4h,40,t_inside,İç bar,sıkışma,1287,-8.231,-7.653,0.578
+4h,40,t_outside,Dış bar,genişleme,830,-8.231,-8.483,-0.252
+4h,40,t_double_top,İkili tepe,dönüş formasyonu,709,-8.231,-7.968,0.263
+4h,40,t_double_bottom,İkili dip,dönüş formasyonu,685,-8.231,-7.977,0.254
+4h,60,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,601,-12.101,-11.293,0.808
+4h,60,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,1386,-12.101,-12.567,-0.466
+4h,60,t_three_soldiers,Üç beyaz asker,devam formasyonu,270,-12.101,-9.793,2.308
+4h,60,t_three_crows,Üç siyah karga,devam formasyonu,603,-12.101,-12.443,-0.342
+4h,60,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,119,-12.101,-13.659,-1.558
+4h,60,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,152,-12.101,-13.694,-1.593
+4h,60,t_engulf_bull,Yutan boğa,dönüş formasyonu,530,-12.101,-13.005,-0.904
+4h,60,t_engulf_bear,Yutan ayı,dönüş formasyonu,331,-12.101,-12.728,-0.627
+4h,60,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,796,-12.101,-10.958,1.143
+4h,60,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,783,-12.101,-11.009,1.092
+4h,60,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,409,-12.101,-11.033,1.068
+4h,60,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,726,-12.101,-12.479,-0.378
+4h,60,t_star_morning,Sabah yıldızı,dönüş formasyonu,228,-12.101,-11.422,0.679
+4h,60,t_star_evening,Akşam yıldızı,dönüş formasyonu,257,-12.101,-13.275,-1.174
+4h,60,t_doji,Doji (kararsızlık),kararsızlık,833,-12.101,-11.461,0.64
+4h,60,t_inside,İç bar,sıkışma,1009,-12.101,-11.818,0.283
+4h,60,t_outside,Dış bar,genişleme,609,-12.101,-11.411,0.69
+4h,60,t_double_top,İkili tepe,dönüş formasyonu,547,-12.101,-12.348,-0.247
+4h,60,t_double_bottom,İkili dip,dönüş formasyonu,497,-12.101,-11.204,0.897
+1d,5,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,307,-0.725,-1.434,-0.709
+1d,5,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,761,-0.725,-0.371,0.354
+1d,5,t_three_soldiers,Üç beyaz asker,devam formasyonu,129,-0.725,-0.78,-0.056
+1d,5,t_three_crows,Üç siyah karga,devam formasyonu,327,-0.725,0.32,1.045
+1d,5,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,101,-0.725,-1.366,-0.641
+1d,5,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,189,-0.725,-0.992,-0.268
+1d,5,t_engulf_bull,Yutan boğa,dönüş formasyonu,242,-0.725,-0.694,0.031
+1d,5,t_engulf_bear,Yutan ayı,dönüş formasyonu,286,-0.725,-0.685,0.04
+1d,5,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,570,-0.725,-0.568,0.157
+1d,5,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,558,-0.725,-1.185,-0.461
+1d,5,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,286,-0.725,-0.351,0.374
+1d,5,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,394,-0.725,-2.341,-1.617
+1d,5,t_star_morning,Sabah yıldızı,dönüş formasyonu,138,-0.725,-1.737,-1.013
+1d,5,t_star_evening,Akşam yıldızı,dönüş formasyonu,190,-0.725,-0.281,0.443
+1d,5,t_doji,Doji (kararsızlık),kararsızlık,460,-0.725,-1.241,-0.516
+1d,5,t_inside,İç bar,sıkışma,595,-0.725,-0.507,0.218
+1d,5,t_outside,Dış bar,genişleme,360,-0.725,-0.209,0.516
+1d,5,t_double_top,İkili tepe,dönüş formasyonu,348,-0.725,0.884,1.609
+1d,5,t_double_bottom,İkili dip,dönüş formasyonu,354,-0.725,-2.369,-1.645
+1d,20,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,307,-6.4,-4.959,1.44
+1d,20,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,761,-6.4,-7.238,-0.838
+1d,20,t_three_soldiers,Üç beyaz asker,devam formasyonu,129,-6.4,-4.59,1.809
+1d,20,t_three_crows,Üç siyah karga,devam formasyonu,327,-6.4,-6.214,0.185
+1d,20,t_marubozu_bull,Boğa marubozu (gövdesiz yeşil),güç göstergesi,101,-6.4,-7.984,-1.584
+1d,20,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,189,-6.4,-6.442,-0.042
+1d,20,t_engulf_bull,Yutan boğa,dönüş formasyonu,242,-6.4,-5.392,1.008
+1d,20,t_engulf_bear,Yutan ayı,dönüş formasyonu,286,-6.4,-5.982,0.418
+1d,20,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,570,-6.4,-6.492,-0.092
+1d,20,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,558,-6.4,-6.313,0.086
+1d,20,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,286,-6.4,-6.447,-0.047
+1d,20,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,394,-6.4,-8.506,-2.106
+1d,20,t_star_morning,Sabah yıldızı,dönüş formasyonu,138,-6.4,-7.722,-1.322
+1d,20,t_star_evening,Akşam yıldızı,dönüş formasyonu,190,-6.4,-6.594,-0.194
+1d,20,t_doji,Doji (kararsızlık),kararsızlık,460,-6.4,-7.296,-0.897
+1d,20,t_inside,İç bar,sıkışma,595,-6.4,-6.215,0.185
+1d,20,t_outside,Dış bar,genişleme,360,-6.4,-5.606,0.794
+1d,20,t_double_top,İkili tepe,dönüş formasyonu,348,-6.4,-6.049,0.351
+1d,20,t_double_bottom,İkili dip,dönüş formasyonu,354,-6.4,-6.555,-0.155
+1d,40,t_bull_continuation,3 ardışık yeşil mum,momentum / devam,250,-13.82,-12.646,1.175
+1d,40,t_bear_continuation,3 ardışık kırmızı mum,momentum / devam,555,-13.82,-14.871,-1.051
+1d,40,t_three_soldiers,Üç beyaz asker,devam formasyonu,115,-13.82,-11.21,2.61
+1d,40,t_three_crows,Üç siyah karga,devam formasyonu,255,-13.82,-14.099,-0.279
+1d,40,t_marubozu_bear,Ayı marubozu (gövdesiz kırmızı),güç göstergesi,151,-13.82,-14.804,-0.984
+1d,40,t_engulf_bull,Yutan boğa,dönüş formasyonu,190,-13.82,-12.825,0.995
+1d,40,t_engulf_bear,Yutan ayı,dönüş formasyonu,239,-13.82,-13.335,0.485
+1d,40,t_harami_bull,Boğa harami (iç mum),dönüş formasyonu,433,-13.82,-13.375,0.445
+1d,40,t_harami_bear,Ayı harami (iç mum),dönüş formasyonu,403,-13.82,-14.179,-0.358
+1d,40,t_pin_lower,Alt iğne / çekiç,dönüş formasyonu,199,-13.82,-12.363,1.458
+1d,40,t_pin_upper,Üst iğne / kayan yıldız,dönüş formasyonu,293,-13.82,-16.725,-2.904
+1d,40,t_star_morning,Sabah yıldızı,dönüş formasyonu,113,-13.82,-16.779,-2.959
+1d,40,t_star_evening,Akşam yıldızı,dönüş formasyonu,143,-13.82,-14.092,-0.271
+1d,40,t_doji,Doji (kararsızlık),kararsızlık,337,-13.82,-14.382,-0.562
+1d,40,t_inside,İç bar,sıkışma,412,-13.82,-13.207,0.613
+1d,40,t_outside,Dış bar,genişleme,291,-13.82,-13.629,0.191
+1d,40,t_double_top,İkili tepe,dönüş formasyonu,270,-13.82,-13.285,0.535
+1d,40,t_double_bottom,İkili dip,dönüş formasyonu,266,-13.82,-13.603,0.218

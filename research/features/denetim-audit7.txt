@@ -1,0 +1,14 @@
+==============================================================================================
+DENETIM 7: KALAN SACMA SENARYOLAR
+==============================================================================================
+1) RSI bant toplami 19360 vs rsi dolu 19360 -> OK
+2) RSI araligi disi (<0 veya >100): 0
+3) atr_pct<=0: 0  atr_pct NaN: 520
+4) bb_width medyan/p99/p999: {0.5: 0.109, 0.99: 0.482, 0.999: 2.565}
+   >5 (asiri): 0
+5) rvol >50: 0  rvol NaN: 760
+6) hv_percentile araligi: 0.004 .. 1.000  -> OK
+7) teknik kolonlarinda NaN: 0  OK
+8) ayni barda hem engulf_bull hem engulf_bear: 0  OK
+9) ayni barda uc asker + uc karga: 0  OK
+10) squeeze=1 ve compress_break_up=1 ayni barda: 0

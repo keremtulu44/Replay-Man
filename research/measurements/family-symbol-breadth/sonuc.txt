@@ -1,0 +1,55 @@
+==================================================================================
+TEST 1: 'Sadece pozitif olanlari secelim' -- secim yanliligi var mi?
+==================================================================================
+
+EN KOTU 10 (sembollerin cogunda NEGATIF):
+  drawing     1h  regression_upper_break               pozitif=% 18.0 medyan=% -1.09
+  volatility  1h  bb_break_up                          pozitif=% 18.0 medyan=% -1.00
+  vwap        1h  rvol_high_up                         pozitif=% 21.0 medyan=% -0.75
+  trend       1h  adx_trend_up                         pozitif=% 22.0 medyan=% -0.94
+  level-tools 2h  confirmed_resistance_break           pozitif=% 24.0 medyan=% -1.63
+  MA          1h  price_above_sma200                   pozitif=% 24.0 medyan=% -0.91
+  level-tools 1h  confirmed_resistance_break           pozitif=% 24.0 medyan=% -0.74
+  trend       1d  ichimoku_bull                        pozitif=% 24.2 medyan=% -6.49
+  trend       1h  ichimoku_bull                        pozitif=% 25.0 medyan=% -1.03
+  drawing     1d  regression_upper_break               pozitif=% 25.7 medyan=% -8.36
+
+EN IYI 10 (sembollerin cogunda POZITIF):
+  momentum    2h  rsi_cross_70_down                    pozitif=% 71.0 medyan=% +2.61
+  momentum    2h  rsi_above_70                         pozitif=% 72.0 medyan=% +3.49
+  momentum    2h  stoch_cross_down_80                  pozitif=% 73.0 medyan=% +1.88
+  momentum    4h  rsi_above_70                         pozitif=% 73.5 medyan=% +4.36
+  momentum    1h  stoch_cross_down_80                  pozitif=% 74.0 medyan=% +0.79
+  momentum    1h  rsi_cross_70_down                    pozitif=% 75.0 medyan=% +1.31
+  momentum    1h  rsi_above_70                         pozitif=% 75.0 medyan=% +1.67
+  momentum    1d  rsi_above_70                         pozitif=% 75.9 medyan=%+10.35
+  volatility  2h  bb_reentry_down                      pozitif=% 76.0 medyan=% +2.18
+  volatility  1h  bb_reentry_down                      pozitif=% 79.0 medyan=% +0.96
+
+  Toplam test edilebilir olay: 196
+  Sembollerin >=%60'inda pozitif: 61 (%31)
+  Sembollerin >=%60'inda NEGATIF: 94 (%48)
+  Karisik (~%50): 41
+
+==================================================================================
+TEST 2: 'Hangi kosulda en iyi calisiyor' -- PERIYOT kosulu
+==================================================================================
+Ayni olay farkli periyotlarda ne yapiyor? (RSI>70 ornegi)
+
+  rsi_above_70:
+    1h  sembol=100 pozitif=% 75.0 medyan=% +1.67
+    2h  sembol=100 pozitif=% 72.0 medyan=% +3.49
+    4h  sembol= 98 pozitif=% 73.5 medyan=% +4.36
+    1d  sembol= 87 pozitif=% 75.9 medyan=%+10.35
+
+  bb_reentry_down:
+    1h  sembol=100 pozitif=% 79.0 medyan=% +0.96
+    2h  sembol=100 pozitif=% 76.0 medyan=% +2.18
+    4h  sembol=100 pozitif=% 68.0 medyan=% +2.95
+    1d  sembol= 91 pozitif=% 67.0 medyan=% +5.00
+
+  stoch_cross_down_80:
+    1h  sembol=100 pozitif=% 74.0 medyan=% +0.79
+    2h  sembol=100 pozitif=% 73.0 medyan=% +1.88
+    4h  sembol=100 pozitif=% 68.0 medyan=% +3.14
+    1d  sembol= 91 pozitif=% 68.1 medyan=% +5.69
