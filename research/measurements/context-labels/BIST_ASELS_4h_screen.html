@@ -1,0 +1,76 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8">
+<title>Bağlam ekranı</title><style>
+body{font-family:system-ui,sans-serif;margin:2rem;color:#1a1a1a;max-width:900px}
+h1{font-size:1.4rem}h2{font-size:1.05rem;margin-top:2rem}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+td,th{border-bottom:1px solid #ddd;padding:.35rem .5rem;text-align:left}
+th{background:#f4f4f4}.note{color:#666;font-size:.85rem}
+.warn{background:#fff4e5;padding:.75rem;border-left:4px solid #e08a00}
+</style></head><body>
+<h1>Bağlam ekranı — BIST_ASELS · 4h</h1>
+<p class='note'>Bar: 498 · veri: 2025-11-14 06:30:00+00:00 → 2026-11-13 10:30:00+00:00 · veri yaşı: 30 gün · kaynak: data/ohlcv/bist_equities/BIST_ASELS/47a2bc5b76da7faa1038b01c99e89abe5d2bcea2d653f1f4414623956ab0a543/bars/4h.csv</p>
+<div class='warn'>Bu ekran <b>tarihsel bağlam</b> gösterir; al/sat sinyali, emir veya fiyat yürütme iddiası değildir. n küçük olduğunda 'örnek yetersiz' sayılır.</div>
+<h2>Bağlam dağılımları</h2><table><tr><th>Kategori</th><th>Bağlam</th><th>Bant</th><th>Bar</th><th>Pay</th></tr>
+<tr><td>volatility</td><td>vol_regime</td><td>high</td><td>213</td><td>50.8%</td></tr>
+<tr><td>volatility</td><td>vol_regime</td><td>normal</td><td>126</td><td>30.1%</td></tr>
+<tr><td>volatility</td><td>vol_regime</td><td>low</td><td>80</td><td>19.1%</td></tr>
+<tr><td>market</td><td>market_dir</td><td>up</td><td>194</td><td>40.6%</td></tr>
+<tr><td>market</td><td>market_dir</td><td>down</td><td>159</td><td>33.3%</td></tr>
+<tr><td>market</td><td>market_dir</td><td>flat</td><td>125</td><td>26.2%</td></tr>
+<tr><td>trend</td><td>trend_strength</td><td>medium</td><td>197</td><td>41.7%</td></tr>
+<tr><td>trend</td><td>trend_strength</td><td>weak</td><td>171</td><td>36.2%</td></tr>
+<tr><td>trend</td><td>trend_strength</td><td>strong</td><td>104</td><td>22.0%</td></tr>
+<tr><td>position</td><td>location</td><td>mid</td><td>234</td><td>48.9%</td></tr>
+<tr><td>position</td><td>location</td><td>high</td><td>149</td><td>31.1%</td></tr>
+<tr><td>position</td><td>location</td><td>low</td><td>96</td><td>20.0%</td></tr>
+<tr><td>momentum</td><td>momentum</td><td>neutral</td><td>414</td><td>85.5%</td></tr>
+<tr><td>momentum</td><td>momentum</td><td>overbought</td><td>69</td><td>14.3%</td></tr>
+<tr><td>momentum</td><td>momentum</td><td>oversold</td><td>1</td><td>0.2%</td></tr>
+<tr><td>trend</td><td>ma_regime</td><td>near</td><td>189</td><td>38.0%</td></tr>
+<tr><td>trend</td><td>ma_regime</td><td>above</td><td>185</td><td>37.1%</td></tr>
+<tr><td>trend</td><td>ma_regime</td><td>below</td><td>124</td><td>24.9%</td></tr>
+<tr><td>volatility</td><td>squeeze</td><td>no</td><td>385</td><td>77.3%</td></tr>
+<tr><td>volatility</td><td>squeeze</td><td>yes</td><td>113</td><td>22.7%</td></tr>
+<tr><td>volume</td><td>volume_regime</td><td>normal</td><td>182</td><td>38.0%</td></tr>
+<tr><td>volume</td><td>volume_regime</td><td>high</td><td>158</td><td>33.0%</td></tr>
+<tr><td>volume</td><td>volume_regime</td><td>low</td><td>139</td><td>29.0%</td></tr>
+</table>
+<h2>Koşullu ölçüm ledger özeti</h2><table><tr><th>Disposition</th><th>Hücre</th></tr>
+<tr><td>chance_like</td><td>2618</td></tr>
+<tr><td>insufficient_sample</td><td>1308</td></tr>
+<tr><td>context_required</td><td>143</td></tr>
+<tr><td>negative</td><td>101</td></tr>
+</table>
+<p class='note'>Ledger, bu sembolü de içeren genel ölçümdür; semböl özel bir disposition değildir.</p>
+<h2>Veri sözleşmesi denetimi (E03–E12)</h2><table><tr><th>Madde</th><th>Başlık</th><th>Durum</th></tr>
+<tr><td>E03</td><td>BIST seans takvimi</td><td>pass</td></tr>
+<tr><td>E04</td><td>Yarım gün / vadeli işlem günü</td><td>pass</td></tr>
+<tr><td>E05</td><td>Açık bar / refresh</td><td>pass</td></tr>
+<tr><td>E06</td><td>Günlük karşılaştırma kapsamı</td><td>pass</td></tr>
+<tr><td>E07</td><td>Seçili kuyruk izolasyonu</td><td>pass</td></tr>
+<tr><td>E08</td><td>Kalıcı erişim engeli</td><td>pass</td></tr>
+<tr><td>E09</td><td>Veri günceliği</td><td>warn</td></tr>
+<tr><td>E10</td><td>Vadeli kontrat rollover</td><td>pass</td></tr>
+<tr><td>E11</td><td>POINTS birimi</td><td>pass</td></tr>
+<tr><td>E12</td><td>Kesinti/rapor garantisi</td><td>pass</td></tr>
+</table>
+<p class='note'>Kanıtlar: research/specs/data-contract.md. E09 veri günceliği açık sınırdır.</p>
+<h2>Son olaylar (same vs post_open)</h2><table><tr><th>Olay</th><th>Tez</th><th>Zaman</th><th>same (kapanış)</th><th>post_open (sonraki açılış)</th></tr>
+<tr><td>strong_bull_close</td><td>up</td><td>2026-10-21 06:30:00+00:00</td><td>351.7500</td><td>351.5000</td></tr>
+<tr><td>strong_bear_close</td><td>down</td><td>2026-10-21 10:30:00+00:00</td><td>345.7500</td><td>345.7500</td></tr>
+<tr><td>pullback_confirmed</td><td>down</td><td>2026-10-22 10:30:00+00:00</td><td>336.5000</td><td>339.2500</td></tr>
+<tr><td>strong_bear_close</td><td>down</td><td>2026-10-23 06:30:00+00:00</td><td>326.2500</td><td>326.2500</td></tr>
+<tr><td>pullback_confirmed</td><td>up</td><td>2026-10-26 06:30:00+00:00</td><td>335.5000</td><td>335.5000</td></tr>
+<tr><td>pullback_confirmed</td><td>down</td><td>2026-10-27 06:30:00+00:00</td><td>338.5000</td><td>338.5000</td></tr>
+<tr><td>strong_bull_close</td><td>up</td><td>2026-10-28 06:30:00+00:00</td><td>358.5000</td><td>357.7500</td></tr>
+<tr><td>bullish_engulfing</td><td>up</td><td>2026-11-03 06:30:00+00:00</td><td>346.7500</td><td>346.7500</td></tr>
+<tr><td>strong_bull_close</td><td>up</td><td>2026-11-04 06:30:00+00:00</td><td>354.5000</td><td>354.5000</td></tr>
+<tr><td>strong_bear_close</td><td>down</td><td>2026-11-05 06:30:00+00:00</td><td>346.5000</td><td>346.2500</td></tr>
+<tr><td>strong_bear_close</td><td>down</td><td>2026-11-05 10:30:00+00:00</td><td>339.0000</td><td>329.5000</td></tr>
+<tr><td>pullback_confirmed</td><td>up</td><td>2026-11-09 06:30:00+00:00</td><td>330.0000</td><td>330.2500</td></tr>
+<tr><td>strong_bull_close</td><td>up</td><td>2026-11-09 10:30:00+00:00</td><td>337.5000</td><td>339.2500</td></tr>
+<tr><td>pullback_confirmed</td><td>down</td><td>2026-11-13 06:30:00+00:00</td><td>346.0000</td><td>346.0000</td></tr>
+<tr><td>bullish_engulfing</td><td>up</td><td>2026-11-13 06:30:00+00:00</td><td>346.0000</td><td>346.0000</td></tr>
+</table>
+<p class='note'>same = olay barının kapanışı; post_open = bir sonraki barın açılışı. Araç fiyat yürütmez; iki zamanın ayrımı rapor amaçlıdır.</p>
+</body></html>

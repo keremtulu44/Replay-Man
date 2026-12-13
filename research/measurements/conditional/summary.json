@@ -1,0 +1,61 @@
+{
+  "events_input": "research/measurements/book-batch1/events.csv.gz",
+  "events_rows": 309467,
+  "merged_rows": 151824,
+  "series": 200,
+  "bars_per_day": {
+    "1h": 6.15934065934066,
+    "4h": 2.0494505494505493
+  },
+  "contexts": [
+    "vol_regime",
+    "market_dir",
+    "trend_strength",
+    "location",
+    "momentum",
+    "ma_regime",
+    "squeeze",
+    "volume_regime"
+  ],
+  "intervals": [
+    "1h",
+    "4h"
+  ],
+  "horizons": {
+    "1h": [
+      5,
+      20,
+      40,
+      60
+    ],
+    "4h": [
+      5,
+      20,
+      40,
+      60
+    ]
+  },
+  "cells": 4170,
+  "cells_n_ge_100": 3476,
+  "findings_q05": 54,
+  "findings_cluster_q05": 853,
+  "cluster_cells": 3075,
+  "null": {
+    "observed_q05": 54,
+    "null_q05_median": 2780.0,
+    "null_q05_max": 2828,
+    "iterations": 20,
+    "observed_cluster_q05": 853,
+    "null_cluster_q05_median": 1633.5,
+    "null_cluster_q05_max": 1716
+  },
+  "min_n": 100,
+  "hint_n": 30,
+  "costs": [
+    0.0,
+    0.001,
+    0.0025,
+    0.005
+  ],
+  "preregistration": "research/specs/conditional-measurement-plan.json"
+}

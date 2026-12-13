@@ -133,17 +133,36 @@ def save_derived(path: str | Path, frame: pd.DataFrame) -> None:
 
 
 def daily_comparison(native: pd.DataFrame, derived: pd.DataFrame) -> pd.DataFrame:
+    """Native günlük ile 1s->1günlük karşılaştırması.
+
+    Kapsam (E06): ortak günlerde close+hacim eşliği (geri dönük uyum) ve
+    **OHLC tam eşliği**; ayrıca yalnız native'de / yalnız türetilmişte kalan
+    günler `native_only` / `derived_only` bayrağıyla görünür. Eksik gün artık
+    sessizce düşmez.
+    """
     if native.empty or derived.empty:
         return pd.DataFrame()
-    left = native[["session_date", "close", "volume"]].rename(columns={"close": "native_close", "volume": "native_volume"})
-    right = derived[["session_date", "close", "volume"]].rename(columns={"close": "derived_close", "volume": "derived_volume"})
-    merged = left.merge(right, on="session_date", how="inner")
+    left = native[["session_date", "open", "high", "low", "close", "volume"]].rename(
+        columns={"open": "native_open", "high": "native_high", "low": "native_low",
+                 "close": "native_close", "volume": "native_volume"})
+    right = derived[["session_date", "open", "high", "low", "close", "volume"]].rename(
+        columns={"open": "derived_open", "high": "derived_high", "low": "derived_low",
+                 "close": "derived_close", "volume": "derived_volume"})
+    merged = left.merge(right, on="session_date", how="outer", indicator=True)
     if merged.empty:
         return merged
+    merged["native_only"] = merged["_merge"] == "left_only"
+    merged["derived_only"] = merged["_merge"] == "right_only"
+    merged = merged.drop(columns=["_merge"])
     denom = merged["native_close"].abs().replace(0, float("nan"))
     merged["close_rel_diff"] = (merged["derived_close"] - merged["native_close"]).abs() / denom
     merged["volume_diff"] = merged["derived_volume"] - merged["native_volume"]
+    for part in ("open", "high", "low", "close"):
+        d = (merged[f"derived_{part}"] - merged[f"native_{part}"]).abs()
+        merged[f"{part}_abs_diff"] = d
+    ohlc_ok = merged[[f"{p}_abs_diff" for p in ("open", "high", "low", "close")]].le(1e-9).all(axis=1)
+    merged["ohlc_match"] = ohlc_ok & ~(merged["native_only"] | merged["derived_only"])
     merged["match"] = (merged["close_rel_diff"] <= 0.001) & (
         merged["volume_diff"].isna() | (merged["volume_diff"].abs() < 1e-9)
-    )
+    ) & ~(merged["native_only"] | merged["derived_only"])
     return merged

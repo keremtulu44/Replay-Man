@@ -4,7 +4,7 @@ import pytest
 from replayman.catalog import Asset
 from replayman.errors import InvalidData
 from replayman.normalize import merge_save_prices, normalize_prices
-from replayman.resample import derive_timeframes
+from replayman.resample import daily_comparison, derive_timeframes
 
 
 def asset(category="bist100_equity", symbol="ASELS.IS"):
@@ -92,3 +92,29 @@ def test_non_bist_derive_uses_utc(settings):
     derived = derive_timeframes(df, asset("metals", "GC=F"), series_id="series-test")
     assert "2h" in derived
     assert derived["2h"].iloc[0]["derived_from"] == "1h"
+
+
+def test_daily_comparison_reports_missing_days_and_ohlc():
+    native = pd.DataFrame({
+        "session_date": ["2026-01-05", "2026-01-06", "2026-01-07"],
+        "open": [10.0, 11.0, 12.0], "high": [11.0, 12.0, 13.0],
+        "low": [9.0, 10.0, 11.0], "close": [10.5, 11.5, 12.5], "volume": [100.0, 200.0, 300.0],
+    })
+    derived = pd.DataFrame({
+        "session_date": ["2026-01-05", "2026-01-06", "2026-01-08"],
+        "open": [10.0, 11.0, 20.0], "high": [11.0, 12.0, 21.0],
+        "low": [9.0, 10.0, 19.0], "close": [10.5, 11.5, 20.5], "volume": [100.0, 200.0, 400.0],
+    })
+    out = daily_comparison(native, derived)
+    assert len(out) == 4
+    assert int(out["native_only"].sum()) == 1
+    assert int(out["derived_only"].sum()) == 1
+    both = out[~(out["native_only"] | out["derived_only"])]
+    assert both["match"].all()
+    assert both["ohlc_match"].all()
+    # OHLC farkı olan gün match=false
+    bad = derived.copy()
+    bad.loc[0, "high"] = 99.0
+    out2 = daily_comparison(native, bad)
+    row = out2[out2["session_date"] == "2026-01-05"].iloc[0]
+    assert not row["ohlc_match"]

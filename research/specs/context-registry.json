@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "freeze_date": "2026-12-12",
+  "title": "Replay-Man bağlam kayıt defteri",
+  "notes": "Bağlam-öncelikli ATK sistemi S1. Her bağlam önceden dondurulmuş bir tanım; sonradan seçim yanlılığını kapatır. Her 'implementation' anahtarı replayman/context_labels.py içindeki bir fonksiyona karşılık gelir ve testle doğrulanır. Bantlar kaynağa göre ozaimdir; NaN kaynak NaN etiket üretir.",
+  "known_at_allowed": ["bar_close", "confirmed_pivot", "completed_higher_timeframe"],
+  "contexts": [
+    {
+      "id": "vol_regime",
+      "category": "volatility",
+      "priority": 1,
+      "description": "Geçmiş volatilite yüzdeliği rejimi. Birinci eksen: üç bağımsız ölçümde en tutarlı ayrıştırıcı.",
+      "source": ["hv_percentile"],
+      "implementation": "band_hv_percentile",
+      "known_at": "bar_close",
+      "status": "active",
+      "data_requirements": ["close"],
+      "bands": [
+        {"label": "low", "condition": "hv_percentile < 0.33"},
+        {"label": "normal", "condition": "0.33 <= hv_percentile <= 0.66"},
+        {"label": "high", "condition": "hv_percentile > 0.66"}
+      ],
+      "notes": "hv20 (20 bar) üzerinde 250 bar rolling yüzdelik, min_periods=60. Tamamlanmamış bar kullanılmaz."
+    },
+    {
+      "id": "market_dir",
+      "category": "market",
+      "priority": 2,
+      "description": "XU100 piyasa yönü (20 bar getirisi). BIST hisseleri için piyasa bağlamı.",
+      "source": ["bm_xu100_ret20"],
+      "implementation": "band_market_dir",
+      "known_at": "bar_close",
+      "status": "active",
+      "data_requirements": ["cross_market"],
+      "bands": [
+        {"label": "down", "condition": "bm_xu100_ret20 < -0.02"},
+        {"label": "flat", "condition": "-0.02 <= bm_xu100_ret20 <= 0.02"},
+        {"label": "up", "condition": "bm_xu100_ret20 > 0.02"}
+      ],
+      "notes": "Benchmark her bar için o anki son kapanışa as-of hizalanır; ileri veri girmez. BIST dışı varlıkta uygulanmaz (NaN)."
+    },
+    {
+      "id": "trend_strength",
+      "category": "trend",
+      "priority": 3,
+      "description": "ADX ile trend gücü.",
+      "source": ["adx"],
+      "implementation": "band_adx",
+      "known_at": "bar_close",
+      "status": "active",
+      "data_requirements": ["high", "low", "close"],
+      "bands": [
+        {"label": "weak", "condition": "adx < 20"},
+        {"label": "medium", "condition": "20 <= adx <= 40"},
+        {"label": "strong", "condition": "adx > 40"}
+      ],
+      "notes": "Wilder ADX(14)."
+    },
+    {
+      "id": "location",
+      "category": "position",
+      "priority": 4,
+      "description": "Fiyatın Bollinger bantları içindeki konumu.",
+      "source": ["bb_pos"],
+      "implementation": "band_bb_pos",
+      "known_at": "bar_close",
+      "status": "active",
+      "data_requirements": ["close"],
+      "bands": [
+        {"label": "low", "condition": "bb_pos < 0.25"},
+        {"label": "mid", "condition": "0.25 <= bb_pos <= 0.75"},
+        {"label": "high", "condition": "bb_pos > 0.75"}
+      ],
+      "notes": "20 bar, 2 standart sapma."
+    },
+    {
+      "id": "momentum",
+      "category": "momentum",
+      "priority": 5,
+      "description": "RSI aşırılık bantları.",
+      "source": ["rsi"],
+      "implementation": "band_rsi",
+      "known_at": "bar_close",
+      "status": "active",
+      "data_requirements": ["close"],
+      "bands": [
+        {"label": "oversold", "condition": "rsi < 30"},
+        {"label": "neutral", "condition": "30 <= rsi <= 70"},
+        {"label": "overbought", "condition": "rsi > 70"}
+      ],
+      "notes": "Wilder RSI(14)."
+    },
+    {
+      "id": "ma_regime",
+      "category": "trend",
+      "priority": 6,
+      "description": "Fiyatın 50 bar ortalamasına göre konumu.",
+      "source": ["regime_ma"],
+      "implementation": "band_ma_regime",
+      "known_at": "bar_close",
+      "status": "active",
+      "data_requirements": ["close"],
+      "bands": [
+        {"label": "below", "condition": "dist_ma50 < -0.03"},
+        {"label": "near", "condition": "-0.03 <= dist_ma50 <= 0.03"},
+        {"label": "above", "condition": "dist_ma50 > 0.03"}
+      ],
+      "notes": "kaynak regime_ma zaten -1/0/+1 kodlu."
+    },
+    {
+      "id": "squeeze",
+      "category": "volatility",
+      "priority": 7,
+      "description": "Bollinger bantların Keltner kanallarının içinde kalması (sıkışma).",
+      "source": ["squeeze"],
+      "implementation": "band_squeeze",
+      "known_at": "bar_close",
+      "status": "active",
+      "data_requirements": ["high", "low", "close"],
+      "bands": [
+        {"label": "no", "condition": "squeeze == 0"},
+        {"label": "yes", "condition": "squeeze == 1"}
+      ],
+      "notes": "İkili."
+    },
+    {
+      "id": "volume_regime",
+      "category": "volume",
+      "priority": 8,
+      "description": "Göreli hacim (20 bar medyanına oran). Yalnız hacimli varlıklarda.",
+      "source": ["rvol"],
+      "implementation": "band_rvol",
+      "known_at": "bar_close",
+      "status": "active",
+      "data_requirements": ["volume"],
+      "bands": [
+        {"label": "low", "condition": "rvol < 0.8"},
+        {"label": "normal", "condition": "0.8 <= rvol <= 1.2"},
+        {"label": "high", "condition": "rvol > 1.2"}
+      ],
+      "notes": "Hacimsiz serilerde NaN; volume_required grup kısıtı strategy_schema içinde."
+    },
+    {
+      "id": "session",
+      "category": "time",
+      "priority": 9,
+      "description": "Haftanın günü ve gün içi blok.",
+      "source": ["dow", "hour"],
+      "implementation": "band_session",
+      "known_at": "bar_close",
+      "status": "deferred",
+      "deferred_reason": "E03/E04: seans takvimi ve öğle arası doğrulanmadı; hour UTC ve takvim günü onaysız.",
+      "data_requirements": [],
+      "bands": [
+        {"label": "weekend", "condition": "dow >= 5"},
+        {"label": "weekday_open", "condition": "weekday ve hour < 10"},
+        {"label": "weekday_session", "condition": "weekday ve 10 <= hour < 16"},
+        {"label": "weekday_close", "condition": "weekday ve hour >= 16"}
+      ],
+      "notes": "E03/E04 kapatılmadan aktif bağlam olarak kullanılmaz."
+    },
+    {
+      "id": "htf_trend",
+      "category": "multi_timeframe",
+      "priority": 10,
+      "description": "Üst zaman diliminin trend rejimi (tamamlanmış son bar, as-of).",
+      "source": ["htf_regime_trend"],
+      "implementation": "band_htf_trend",
+      "known_at": "completed_higher_timeframe",
+      "status": "deferred",
+      "deferred_reason": "P7: üst zaman dilimi as-of birleştirmesi ayrı aşama.",
+      "data_requirements": ["completed_higher_timeframe"],
+      "bands": [
+        {"label": "down", "condition": "üst zaman rejim -1"},
+        {"label": "flat", "condition": "üst zaman rejim 0"},
+        {"label": "up", "condition": "üst zaman rejim +1"}
+      ],
+      "notes": "Olay anında tamamlanmış son üst zaman barı kullanılır; tamamlanmamış bar asla kullanılmaz."
+    }
+  ]
+}

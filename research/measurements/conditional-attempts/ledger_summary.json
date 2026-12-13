@@ -1,0 +1,24 @@
+{
+  "label": "attempts",
+  "cells": 5192,
+  "dispositions": {
+    "insufficient_sample": 2932,
+    "chance_like": 1670,
+    "negative": 299,
+    "context_required": 291
+  },
+  "validated": 0,
+  "context_required": 291,
+  "chance_like": 1670,
+  "negative": 299,
+  "insufficient_sample": 2932,
+  "gates": {
+    "min_n": 100,
+    "min_clusters": 10,
+    "cluster_fdr_q": 0.05,
+    "cost": 0.0025,
+    "direction_symmetry": true,
+    "horizon_neighbourhood": true,
+    "split_consistency": "validated için zorunlu"
+  }
+}

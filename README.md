@@ -65,7 +65,7 @@ Bu test canlı ağ erişimi gerektirir ve **henüz yapılmadı**. Tam havuzdan a
 python run.py --check --symbols 'ASELS,THYAO,XU100,TRY=X,^GSPC,DX-Y.NYB,GC=F,BZ=F' --interval 1d
 ```
 
-E03–E06 veri sözleşmesi bulguları ve canlı uygunluk kontrolleri tamamlanmadan tam havuzu araştırma için onaylanmış kabul etmeyin. `python run.py` tüm etkin varlıkların indirmesini başlatır; yukarıdaki kurulum örneği bir veri kalitesi onayı değildir.
+E03–E12 veri sözleşmesi denetimi (`tools/audit_data_contract`) kapatıldı; ancak E09 (veri günceliği) açık sınırı ve canlı uygunluk kontrolleri tamamlanmadan tam havuzu "canlıya yakın" veya onaylanmış kabul etmeyin. `python run.py` tüm etkin varlıkların indirmesini başlatır; yukarıdaki kurulum örneği bir veri kalitesi onayı değildir.
 
 ---
 
@@ -143,7 +143,7 @@ Varsayılan olarak `auto_adjust=false`: ham OHLC korunur, sağlayıcının verdi
 
 `--symbols`, `--limit`, `--interval` ve `--retry-failed` yalnızca seçili varlık/seri/periyot görevlerini etkiler. `task_counts` seçili koşuyu, `queue_task_counts` tüm veritabanını gösterir. `coverage.csv` yalnızca seçili kapsamı içerir; `task_rows` görev satırları toplamıdır, benzersiz fiziksel CSV satır sayısı değildir.
 
-**Henüz açık olan veri sözleşmesi riskleri:** Seans takvimi ve öğle arası varsayımı doğrulanmadı; `session_date` şimdilik takvim günü etiketidir. 2s/4s `complete` alanı yalnızca mevcut saat sayısı varsayımını kontrol eder; seans takvimiyle doğrulanmış kabul edilmemeli. Açık bar/refresh (E05), vadeli işlem günü (E04), günlük karşılaştırma kapsamı (E06), kalıcı erişim engeli (E08) ve kesinti/rapor garantileri (E12) henüz tamamlanmadı. Bu nedenle tam havuz araştırma verisi olarak onaylanmış değildir.
+**Veri sözleşmesi denetimi (E03–E12):** `python -m tools.audit_data_contract` çalıştırılabilir; sonuçlar `data/ohlcv/data_contract_audit.json` ve `research/specs/data-contract.md`. E03–E08, E10–E12 denetim kapatıldı: seans penceresi (09:30–17:30 damgalı 9 saat, öğle arası yok), yarım günler (4 bar: 19 Mar / 26 May / 28 Eki 2026; 7 bar: 20 Nis), 2s/4s son barın `partial=true` bilinçli korunması, günlük karşılaştırmada OHLC + eksik gün + split uyarlaması, scope bazlı kuyruk yalıtımı, `access_denied` için kalıcı `access_blocked_until` kaydı ve atomik rapor yazımı. **E09 (veri günceliği) açık sınır:** son bar 13 Kasım 2026; bu sandbox canlı Yahoo indirmesi yapamaz, bu yüzden veri yaşı sabittir. E09/E10 önceki oturumda tanımı korunmayan maddeler olduğu için veri günceliğine ve vadeli rollover'a atandı.
 
 ---
 
@@ -227,9 +227,10 @@ Tüm 125 varlığın 500 ana OHLCV dosyasını; şema, zaman sırası, tekrar, O
 
 ```bash
 python -m tools.audit_ohlcv
+python -m tools.audit_data_contract   # E03–E12 veri sözleşmesi denetimi
 ```
 
-Sonuçlar `data/ohlcv/audit_summary.json` ve `audit_findings.csv` dosyalarına yazılır. Yazılım testleri:
+Sonuçlar `data/ohlcv/audit_summary.json` ve `audit_findings.csv` dosyalarına yazılır. Sözleşme denetimi `data/ohlcv/data_contract_audit.json` ve `research/specs/data-contract.md` üretir. Yazılım testleri:
 
 ```bash
 python -m pip install -r requirements-dev.txt
@@ -283,4 +284,4 @@ python run.py --retry-failed
 - Otomatik strateji keşfi/backtest.
 - CAPTCHA çözme, proxy rotasyonu veya cihaz kimliği taklidi.
 
-Sonraki veri katmanı adımı: E03–E12 arasında kalan sözleşme/dayanıklılık düzeltmeleri ve küçük canlı uygunluk testi. Replay/strateji motoru bu paketin kapsamında değildir ve ayrıca kullanıcı onayı gerektirir.
+Sonraki veri katmanı adımı: E09 kapsamında canlı uygunluk testi (bu sandbox'ta yapılamadı) ve veri güncellemesi. Sözleşme denetimi: `python -m tools.audit_data_contract`. Replay/strateji motoru bu paketin kapsamında değildir ve ayrıca kullanıcı onayı gerektirir.

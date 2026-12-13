@@ -1,0 +1,76 @@
+{
+  "events_input": "research/measurements/attempts/attempt_events.csv",
+  "events_rows": 112790,
+  "merged_rows": 79715,
+  "series": 400,
+  "bars_per_day": {
+    "1h": 6.15934065934066,
+    "2h": 3.42032967032967,
+    "4h": 2.0494505494505493,
+    "1d": 0.6895604395604396
+  },
+  "contexts": [
+    "vol_regime",
+    "market_dir",
+    "trend_strength",
+    "location",
+    "momentum",
+    "ma_regime",
+    "squeeze",
+    "volume_regime"
+  ],
+  "intervals": [
+    "1h",
+    "2h",
+    "4h",
+    "1d"
+  ],
+  "horizons": {
+    "1h": [
+      5,
+      20,
+      40,
+      60
+    ],
+    "2h": [
+      5,
+      20,
+      40,
+      60
+    ],
+    "4h": [
+      5,
+      20,
+      40,
+      60
+    ],
+    "1d": [
+      5,
+      20,
+      40
+    ]
+  },
+  "cells": 5192,
+  "cells_n_ge_100": 3394,
+  "findings_q05": 0,
+  "findings_cluster_q05": 680,
+  "cluster_cells": 2498,
+  "null": {
+    "observed_q05": 0,
+    "null_q05_median": 2471.0,
+    "null_q05_max": 2526,
+    "iterations": 20,
+    "observed_cluster_q05": 680,
+    "null_cluster_q05_median": 1061.0,
+    "null_cluster_q05_max": 1144
+  },
+  "min_n": 100,
+  "hint_n": 30,
+  "costs": [
+    0.0,
+    0.001,
+    0.0025,
+    0.005
+  ],
+  "preregistration": "research/specs/conditional-measurement-plan.json"
+}

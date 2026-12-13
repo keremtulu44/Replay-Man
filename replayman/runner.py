@@ -136,9 +136,16 @@ class Downloader:
         try:
             for sweep in range(settings.max_sweeps):
                 cooldown_until = state.get_float("cooldown_until", 0.0)
-                if self.clock() < cooldown_until:
+                access_until = state.get_float("access_blocked_until", 0.0)
+                wait_until = max(cooldown_until, access_until)
+                if self.clock() < wait_until:
                     status = "blocked"
-                    stop_reason = f"Yahoo hız sınırı bekleme süresi devam ediyor: {cooldown_until - self.clock():.0f} sn"
+                    if access_until >= cooldown_until:
+                        status = "blocked"
+                        stop_reason = (f"Kalıcı erişim engeli kaydı: {access_until - self.clock():.0f} sn sonra tekrar deneyin "
+                                       f"(state meta: access_blocked_until)")
+                    else:
+                        stop_reason = f"Yahoo hız sınırı bekleme süresi devam ediyor: {cooldown_until - self.clock():.0f} sn"
                     break
                 due = state.due_tasks(self.clock(), settings.max_attempts_per_task, scope=scope)
                 if not due:
@@ -186,7 +193,17 @@ class Downloader:
                         logger.warning("HATA %s | %s | %s", label, failure.kind, failure.message)
                         if failure.kind == "access_denied":
                             state.mark_failed(task, failure.kind, failure.message)
-                            status, stop_reason, stop = "blocked", failure.message, True
+                            # Kalıcı erişim engeli: yeni çalıştırmalar bu kaydı
+                            # görüp saygı gösterir (E08). Süre dolunca kayıt
+                            # eskiye dönmez; --retry-failed ile bile beklenir.
+                            state.set_float("access_blocked_until",
+                                            self.clock() + settings.rate_limit_cooldown_seconds)
+                            state.set_meta("access_denied_message", failure.message)
+                            status, stop_reason, stop = (
+                                "blocked",
+                                f"{failure.message}; {settings.rate_limit_cooldown_seconds:.0f} sn sonra tekrar deneyin",
+                                True,
+                            )
                             break
                         if failure.kind == "rate_limit":
                             cooldown = max(failure.retry_after or 0.0, settings.rate_limit_cooldown_seconds)
@@ -248,6 +265,7 @@ class Downloader:
 
     def _derive_all(self, assets: list[Asset], settings: Settings, series_by_asset: Mapping[str, Series]) -> dict:
         derived_assets = comparisons = mismatches = errors = 0
+        native_only_days = derived_only_days = 0
         for asset in assets:
             series = series_by_asset[asset.id]
             try:
@@ -270,7 +288,11 @@ class Downloader:
                         save_derived(quality_directory / "daily_comparison.csv", comparison)
                         comparisons += int(len(comparison))
                         mismatches += int((~comparison["match"].astype(bool)).sum())
+                        native_only_days += int(comparison["native_only"].astype(bool).sum())
+                        derived_only_days += int(comparison["derived_only"].astype(bool).sum())
             except Exception as exc:
                 errors += 1
                 logger.warning("Türetim/okuma hatası %s: %s", asset.local_symbol, exc)
-        return {"assets": derived_assets, "daily_comparisons": comparisons, "daily_mismatches": mismatches, "errors": errors}
+        return {"assets": derived_assets, "daily_comparisons": comparisons,
+                "daily_mismatches": mismatches, "native_only_days": native_only_days,
+                "derived_only_days": derived_only_days, "errors": errors}

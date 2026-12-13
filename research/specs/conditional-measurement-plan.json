@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "freeze_date": "2026-12-13",
+  "title": "Koşullu ölçüm ön kaydı (S2)",
+  "status": "frozen",
+  "notes": "Bu dosya ölçümden önce donduruldu. Sonuçlara bakılarak bağlam/olay/ufuk değiştirilmez; değişiklik istenirse yeni sürüm açılır. Birim: (bağlam, bant, olay, tez yönü, ufuk). Ölçüm sinyal üretmez; disposition üretir.",
+  "unit": "context_band x event x thesis_direction x horizon x (asset, interval)",
+  "inputs": {
+    "event_tables": [
+      "research/measurements/book-batch1/events.csv.gz",
+      "research/measurements/attempts/attempt_events.csv"
+    ],
+    "outcome": "directional_excess_h (XU100-aşırı, tez yönüne göre işaretli)",
+    "excluded": [
+      "volume_required for fx/indices"
+    ]
+  },
+  "contexts": [
+    "vol_regime",
+    "market_dir",
+    "trend_strength",
+    "location",
+    "momentum",
+    "ma_regime",
+    "squeeze",
+    "volume_regime"
+  ],
+  "context_registry": "research/specs/context-registry.json",
+  "horizons": {
+    "1h": [
+      5,
+      20,
+      40,
+      60
+    ],
+    "2h": [
+      5,
+      20,
+      40,
+      60
+    ],
+    "4h": [
+      5,
+      20,
+      40,
+      60
+    ],
+    "1d": [
+      5,
+      20,
+      40
+    ]
+  },
+  "horizon_rule": "K1: 1d'de 60 bar raporlanmaz",
+  "split": {
+    "method": "calendar",
+    "bounds": [
+      0.6,
+      0.8
+    ],
+    "horizon_shift": true,
+    "tail": "unlabeled",
+    "module": "replayman.time_split.calendar_time_split"
+  },
+  "gates": {
+    "min_n": 100,
+    "min_clusters": 10,
+    "fdr_q": 0.05,
+    "cluster_min_symbols": 10,
+    "nulls": 20,
+    "costs": [
+      0.0,
+      0.001,
+      0.0025,
+      0.005
+    ],
+    "horizon_neighbourhood": true,
+    "split_consistency": "required_for_validated"
+  },
+  "outputs": [
+    "cells.csv.gz",
+    "findings.csv",
+    "findings_cluster.csv",
+    "cluster_stats.csv",
+    "direction_symmetry.csv",
+    "decision-ledger.csv",
+    "OZET.md",
+    "summary.json"
+  ],
+  "interpretation_limits": [
+    "Tek test dönemi (düşen piyasa); yükseliş rejimi test edilmedi.",
+    "Bir yıllık arşiv; 4h/1d'de tespit edilebilir en küçük etki yüksek.",
+    "Maliyet/slippage yaklaşıktır; gerçek yürütme fiyatı değil.",
+    "Bağlam seçimi bu ön kayıtla sınırlıdır; seçilmeyen bağlamlar test edilmedi."
+  ],
+  "tests": {
+    "cluster_fdr": "asset-level paired lift (cell positive rate - same-band per-asset base rate) per asset; t-test across assets; BH-FDR over cluster cells",
+    "bar_fdr": "bar-level two-sided binomial vs band base rate (reported, not gating)",
+    "horizon_neighbourhood": "same cell at adjacent horizons keeps sign (validated requirement)",
+    "split_consistency": "train/validation/test same sign (validated requirement)"
+  },
+  "execution": "research_only"
+}

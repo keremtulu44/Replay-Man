@@ -1,0 +1,24 @@
+{
+  "label": "book-batch1",
+  "cells": 4170,
+  "dispositions": {
+    "chance_like": 2618,
+    "insufficient_sample": 1308,
+    "context_required": 143,
+    "negative": 101
+  },
+  "validated": 0,
+  "context_required": 143,
+  "chance_like": 2618,
+  "negative": 101,
+  "insufficient_sample": 1308,
+  "gates": {
+    "min_n": 100,
+    "min_clusters": 10,
+    "cluster_fdr_q": 0.05,
+    "cost": 0.0025,
+    "direction_symmetry": true,
+    "horizon_neighbourhood": true,
+    "split_consistency": "validated için zorunlu"
+  }
+}

@@ -95,6 +95,25 @@ def test_runner_access_denied_stops(settings, catalog_path):
     assert provider.calls == 1
 
 
+def test_runner_access_denied_persists_across_runs(settings, catalog_path):
+    """E08: access_denied kalıcı kayıt; yeni çalıştırma saygı gösterir."""
+    clock, sleep = make_clock()
+    provider = BlockingProvider(AccessDenied(403))
+    downloader = Downloader(settings, catalog_path, provider=provider, sleep=sleep, clock=clock)
+    first = downloader.run(limit=2, intervals=("1d",))
+    assert first["status"] == "blocked"
+    assert provider.calls == 1
+    second = downloader.run(limit=2, intervals=("1d",))
+    assert second["status"] == "blocked"
+    assert provider.calls == 1
+    # cooldown sonrası deneme yapılır
+    for _ in range(60):
+        sleep(60)
+    third = downloader.run(limit=2, intervals=("1d",))
+    assert provider.calls == 2
+    assert third["status"] == "blocked"
+
+
 def test_runner_stops_on_rate_limit_without_sleep_and_respects_cooldown(settings, catalog_path):
     now = [1_000_000.0]
     sleeps = []

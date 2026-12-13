@@ -49,11 +49,15 @@ def main() -> None:
     steps: list[tuple[str, bool, float]] = []
 
     if not args.skip_tests:
-        ok, dt = run("0/5 · Birim testleri (108 test)", ["-m", "pytest", "tests/", "-q"])
+        ok, dt = run("0/5 · Birim testleri (143 test)", ["-m", "pytest", "tests/", "-q"])
         steps.append(("Birim testleri", ok, dt))
         if not ok:
             print("\nBirim testleri geçmedi — devam edilmiyor.", flush=True)
             sys.exit(1)
+
+    ok, dt = run("0.5/5 · Veri sözleşmesi denetimi (E03–E12)",
+                 ["-m", "tools.audit_data_contract"])
+    steps.append(("Veri sözleşmesi", ok, dt))
 
     ok, dt = run(
         f"1/5 · Ölçüm motoru — Y1/Y2/Y3/Y5/Y6 × {','.join(intervals)}",

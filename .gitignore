@@ -16,3 +16,6 @@ logs/
 # --- Replay-Man feature matrisi (yeniden üretilebilir; ~460 MB) ---
 research/features/**/*.parquet
 research/features/**/*.csv.gz
+
+# --- Bağlam etiket önbelleği (yeniden üretilebilir) ---
+research/measurements/context-labels/cache/
