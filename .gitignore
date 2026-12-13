@@ -19,3 +19,8 @@ research/features/**/*.csv.gz
 
 # --- Bağlam etiket önbelleği (yeniden üretilebilir) ---
 research/measurements/context-labels/cache/
+
+# --- Ham olay tabloları (yeniden üretilebilir; ~0,5 GB) ---
+# Özet dosyaları (event_study.csv, inventory.csv, summary.json) tutulur;
+# yalnızca satır düzeyi events.csv çıktısı dışlanır.
+research/measurements/**/events.csv
