@@ -1,0 +1,1688 @@
+{
+  "schema_version": 1,
+  "uretim_zamani": "2026-12-17T18:26:05.005547+00:00",
+  "kural": "Bu dosya mevcut çıktıları tarif eder; hiçbir sonucu yeniden hesaplamaz.",
+  "calisma_sayisi": 32,
+  "calismalar": [
+    {
+      "id": "ohlcv-baseline",
+      "baslik": "OHLCV replay temel ölçümleri (mum, örtüşme, volatilite, yapı, ileri sonuç)",
+      "aile": "A1/A4/A6",
+      "betik": "tools.measure_ohlcv_replay",
+      "cikti_dizini": "research/measurements/ohlcv-baseline",
+      "cikti_var": true,
+      "dosya_sayisi": 9,
+      "one_cikan_dosyalar": [
+        {
+          "path": "structure_symbol_results.csv",
+          "bytes": 2214438
+        },
+        {
+          "path": "book_context_rule_study.csv",
+          "bytes": 962017
+        },
+        {
+          "path": "structure_time_split_study.csv",
+          "bytes": 206277
+        },
+        {
+          "path": "structure_event_study.csv",
+          "bytes": 107748
+        },
+        {
+          "path": "series_inventory.csv",
+          "bytes": 80901
+        },
+        {
+          "path": "LONG_HORIZON_RESULTS.md",
+          "bytes": 7528
+        },
+        {
+          "path": "FINANCIAL_RESULTS.md",
+          "bytes": 4361
+        },
+        {
+          "path": "README.md",
+          "bytes": 1324
+        },
+        {
+          "path": "summary.json",
+          "bytes": 1111
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "--symbols/--start/--end doğrudan argparse ile; kendi --output'u var.",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "bars",
+        "causality",
+        "intervals",
+        "measurement_families",
+        "schema_version",
+        "series",
+        "structure_events",
+        "swing_events"
+      ],
+      "olay_sayilari": {},
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "book-batch1",
+      "baslik": "Pullback, güçlü kapanış/engulfing, rejim ve çoklu zaman",
+      "aile": "A2/A6/A9",
+      "betik": "tools.measure_book_batch1",
+      "cikti_dizini": "research/measurements/book-batch1",
+      "cikti_var": true,
+      "dosya_sayisi": 6,
+      "one_cikan_dosyalar": [
+        {
+          "path": "events.csv.gz",
+          "bytes": 49787738
+        },
+        {
+          "path": "pullback_depth_study.csv",
+          "bytes": 524715
+        },
+        {
+          "path": "time_regime_mtf_study.csv",
+          "bytes": 509875
+        },
+        {
+          "path": "inventory.csv",
+          "bytes": 35265
+        },
+        {
+          "path": "README.md",
+          "bytes": 1905
+        },
+        {
+          "path": "summary.json",
+          "bytes": 106
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "candle_events",
+        "events",
+        "pullbacks",
+        "series"
+      ],
+      "olay_sayilari": {
+        "events": 309467
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "book-batch2",
+      "baslik": "RSI/MACD/Bollinger olayları, ikili tepe/dip, seans, 1 ATR risk",
+      "aile": "A10/A12/A14",
+      "betik": "tools.measure_book_batch2",
+      "cikti_dizini": "research/measurements/book-batch2",
+      "cikti_var": true,
+      "dosya_sayisi": 6,
+      "one_cikan_dosyalar": [
+        {
+          "path": "events.csv.gz",
+          "bytes": 28838831
+        },
+        {
+          "path": "cross_market_study.csv",
+          "bytes": 560230
+        },
+        {
+          "path": "event_study.csv",
+          "bytes": 395508
+        },
+        {
+          "path": "risk_study.csv",
+          "bytes": 33615
+        },
+        {
+          "path": "README.md",
+          "bytes": 2528
+        },
+        {
+          "path": "summary.json",
+          "bytes": 452
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "event_counts",
+        "events",
+        "risk_counts"
+      ],
+      "olay_sayilari": {
+        "events": 156386,
+        "event_counts": {
+          "double_top": 23136,
+          "double_bottom": 22435,
+          "macd_bull_cross": 21754,
+          "macd_bear_cross": 21724,
+          "rsi_oversold_exit": 18666,
+          "rsi_overbought_exit": 18354,
+          "bollinger_upper_reentry": 15650,
+          "bollinger_lower_reentry": 14667
+        }
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "attempts",
+      "baslik": "İkinci deneme ve yeni uç başarı/başarısızlığı",
+      "aile": "A5",
+      "betik": "tools.measure_attempts",
+      "cikti_dizini": "research/measurements/attempts",
+      "cikti_var": true,
+      "dosya_sayisi": 6,
+      "one_cikan_dosyalar": [
+        {
+          "path": "attempt_events.csv",
+          "bytes": 72352874
+        },
+        {
+          "path": "attempt_context_study.csv",
+          "bytes": 970353
+        },
+        {
+          "path": "attempt_symbol_results.csv",
+          "bytes": 723104
+        },
+        {
+          "path": "attempt_time_split_study.csv",
+          "bytes": 82240
+        },
+        {
+          "path": "README.md",
+          "bytes": 2497
+        },
+        {
+          "path": "summary.json",
+          "bytes": 248
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "event_counts",
+        "events",
+        "schema_version",
+        "series",
+        "source_rule"
+      ],
+      "olay_sayilari": {
+        "events": 112790,
+        "event_counts": {
+          "new_extreme_failure": 60400,
+          "new_extreme_success": 52390
+        }
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt2-single-candles",
+      "baslik": "Tek mum geometrisi: pin, marubozu, fitil reddi (12 varyant)",
+      "aile": "A1",
+      "betik": "tools.measure_cilt2_single_candles",
+      "cikti_dizini": "research/measurements/cilt2-single-candles",
+      "cikti_var": true,
+      "dosya_sayisi": 4,
+      "one_cikan_dosyalar": [
+        {
+          "path": "event_study.csv",
+          "bytes": 861502
+        },
+        {
+          "path": "inventory.csv",
+          "bytes": 47325
+        },
+        {
+          "path": "README.md",
+          "bytes": 1766
+        },
+        {
+          "path": "summary.json",
+          "bytes": 753
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "event_counts",
+        "events",
+        "note"
+      ],
+      "olay_sayilari": {
+        "events": 912810,
+        "event_counts": {
+          "lower_wick_rejection": 77670,
+          "upper_wick_rejection": 74697,
+          "bull_pin_w0.4_b0.3": 69679,
+          "bear_pin_w0.4_b0.3": 66687,
+          "bull_pin_w0.5_b0.3": 63937,
+          "bear_pin_w0.5_b0.3": 60576,
+          "bull_pin_w0.6_b0.3": 54089,
+          "bull_pin_w0.4_b0.2": 51254,
+          "bear_pin_w0.6_b0.3": 49461,
+          "bull_pin_w0.5_b0.2": 49330,
+          "bear_pin_w0.4_b0.2": 46928,
+          "bear_pin_w0.5_b0.2": 44964,
+          "long_bear_close": 44247,
+          "bull_pin_w0.6_b0.2": 43849,
+          "long_bull_close": 42537,
+          "bear_pin_w0.6_b0.2": 38933,
+          "bear_marubozu": 18947,
+          "bull_marubozu": 15025
+        }
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt2-multi-candles",
+      "baslik": "İki/üç mum dizileri: engulfing, harami, star, üç asker/karga",
+      "aile": "A2",
+      "betik": "tools.measure_cilt2_multi_candles",
+      "cikti_dizini": "research/measurements/cilt2-multi-candles",
+      "cikti_var": true,
+      "dosya_sayisi": 4,
+      "one_cikan_dosyalar": [
+        {
+          "path": "event_study.csv",
+          "bytes": 111620
+        },
+        {
+          "path": "inventory.csv",
+          "bytes": 36004
+        },
+        {
+          "path": "README.md",
+          "bytes": 1662
+        },
+        {
+          "path": "summary.json",
+          "bytes": 486
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "event_counts",
+        "events"
+      ],
+      "olay_sayilari": {
+        "events": 343617,
+        "event_counts": {
+          "bear_two_bar_reclaim": 51466,
+          "bull_two_bar_reclaim": 48548,
+          "bull_harami": 42595,
+          "bear_harami": 42382,
+          "bear_engulf_strict": 39963,
+          "bull_engulf_strict": 38254,
+          "inside_break_down": 19250,
+          "inside_break_up": 18004,
+          "morning_star": 10493,
+          "evening_star": 8472,
+          "three_crows": 7530,
+          "bear_continuation_3": 6523,
+          "bull_continuation_3": 5661,
+          "three_soldiers": 4476
+        }
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt2-compression",
+      "baslik": "Sıkışma (6/10/15 bar) ve ilk taşma",
+      "aile": "A7",
+      "betik": "tools.measure_cilt2_compression",
+      "cikti_dizini": "research/measurements/cilt2-compression",
+      "cikti_var": true,
+      "dosya_sayisi": 4,
+      "one_cikan_dosyalar": [
+        {
+          "path": "event_study.csv",
+          "bytes": 425256
+        },
+        {
+          "path": "inventory.csv",
+          "bytes": 45133
+        },
+        {
+          "path": "README.md",
+          "bytes": 1580
+        },
+        {
+          "path": "summary.json",
+          "bytes": 849
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "event_counts",
+        "events"
+      ],
+      "olay_sayilari": {
+        "events": 245802,
+        "event_counts": {
+          "compression_probe_reject_down_w6": 38547,
+          "compression_break_down_w6": 38406,
+          "compression_probe_reject_up_w6": 36294,
+          "compression_break_up_w6": 33732,
+          "compression_probe_reject_down_w10": 18096,
+          "compression_probe_reject_up_w10": 17751,
+          "compression_break_down_w10": 17571,
+          "compression_break_up_w10": 15824,
+          "compression_probe_reject_up_w15": 6607,
+          "compression_probe_reject_down_w15": 5642,
+          "compression_break_up_w15": 5146,
+          "compression_break_down_w15": 4722,
+          "opposite_expansion_after_down_w6": 3177,
+          "opposite_expansion_after_up_w6": 2277,
+          "opposite_expansion_after_down_w10": 1007,
+          "opposite_expansion_after_up_w10": 656,
+          "opposite_expansion_after_down_w15": 205,
+          "opposite_expansion_after_up_w15": 142
+        }
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt2-pressure-quality",
+      "baslik": "Baskı kaybı: gövde/ilerleme küçülmesi, örtüşme artışı",
+      "aile": "A6",
+      "betik": "tools.measure_cilt2_pressure_quality",
+      "cikti_dizini": "research/measurements/cilt2-pressure-quality",
+      "cikti_var": true,
+      "dosya_sayisi": 5,
+      "one_cikan_dosyalar": [
+        {
+          "path": "event_study.csv",
+          "bytes": 554713
+        },
+        {
+          "path": "event_overall_study.csv",
+          "bytes": 186708
+        },
+        {
+          "path": "inventory.csv",
+          "bytes": 34950
+        },
+        {
+          "path": "README.md",
+          "bytes": 1996
+        },
+        {
+          "path": "summary.json",
+          "bytes": 436
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "event_counts",
+        "events"
+      ],
+      "olay_sayilari": {
+        "events": 1350145,
+        "event_counts": {
+          "progress_decay_0.8": 217819,
+          "body_decay_0.8": 216311,
+          "body_progress_decay_0.8": 181432,
+          "overlap_rise_0.10": 165591,
+          "progress_decay_0.6": 150917,
+          "body_decay_0.6": 147931,
+          "body_progress_decay_0.6": 118256,
+          "triple_decay_0.8": 80573,
+          "triple_decay_0.6": 55979,
+          "confirmed_counter_0.8": 9440,
+          "confirmed_counter_0.6": 5896
+        }
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt1-moving-averages",
+      "baslik": "SMA/EMA kesişimleri, SMA200 konumu, ortalama dizilimi",
+      "aile": "A10",
+      "betik": "tools.measure_cilt1_p2_p6",
+      "cikti_dizini": "research/measurements/cilt1-moving-averages",
+      "cikti_var": true,
+      "dosya_sayisi": 4,
+      "one_cikan_dosyalar": [
+        {
+          "path": "symbol_results.csv",
+          "bytes": 247710
+        },
+        {
+          "path": "event_study.csv",
+          "bytes": 114481
+        },
+        {
+          "path": "summary.json",
+          "bytes": 366
+        },
+        {
+          "path": "README.md",
+          "bytes": 345
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "Betik beş paketi birlikte üretir; kapsam verildiğinde çıktı kökü değişir.",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "event_types",
+        "events",
+        "raw_events_not_versioned"
+      ],
+      "olay_sayilari": {
+        "events": 698098
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt1-momentum",
+      "baslik": "RSI, Stochastic, MACD olayları",
+      "aile": "A10",
+      "betik": "tools.measure_cilt1_p2_p6",
+      "cikti_dizini": "research/measurements/cilt1-momentum",
+      "cikti_var": true,
+      "dosya_sayisi": 4,
+      "one_cikan_dosyalar": [
+        {
+          "path": "symbol_results.csv",
+          "bytes": 343436
+        },
+        {
+          "path": "event_study.csv",
+          "bytes": 155148
+        },
+        {
+          "path": "summary.json",
+          "bytes": 416
+        },
+        {
+          "path": "README.md",
+          "bytes": 269
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "event_types",
+        "events",
+        "raw_events_not_versioned"
+      ],
+      "olay_sayilari": {
+        "events": 226723
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt1-volatility",
+      "baslik": "Bollinger, Keltner, ATR sıkışma/genişleme",
+      "aile": "A10",
+      "betik": "tools.measure_cilt1_p2_p6",
+      "cikti_dizini": "research/measurements/cilt1-volatility",
+      "cikti_var": true,
+      "dosya_sayisi": 4,
+      "one_cikan_dosyalar": [
+        {
+          "path": "symbol_results.csv",
+          "bytes": 302613
+        },
+        {
+          "path": "event_study.csv",
+          "bytes": 141621
+        },
+        {
+          "path": "summary.json",
+          "bytes": 377
+        },
+        {
+          "path": "README.md",
+          "bytes": 250
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "event_types",
+        "events",
+        "raw_events_not_versioned"
+      ],
+      "olay_sayilari": {
+        "events": 475850
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt1-volume-vwap",
+      "baslik": "RVOL, rolling VWAP, AVWAP",
+      "aile": "A8",
+      "betik": "tools.measure_cilt1_p2_p6",
+      "cikti_dizini": "research/measurements/cilt1-volume-vwap",
+      "cikti_var": true,
+      "dosya_sayisi": 5,
+      "one_cikan_dosyalar": [
+        {
+          "path": "symbol_results.csv",
+          "bytes": 223360
+        },
+        {
+          "path": "event_study.csv",
+          "bytes": 61897
+        },
+        {
+          "path": "volume_gate.csv",
+          "bytes": 416
+        },
+        {
+          "path": "summary.json",
+          "bytes": 352
+        },
+        {
+          "path": "README.md",
+          "bytes": 283
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "Hacim ailesi; hacim uygunluğu grup kapısıyla sınırlı.",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "event_types",
+        "events",
+        "raw_events_not_versioned"
+      ],
+      "olay_sayilari": {
+        "events": 356969
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt1-volume-profile",
+      "baslik": "Rolling POC ve %70 value area (OHLCV yaklaşımı)",
+      "aile": "A8",
+      "betik": "tools.measure_cilt1_p2_p6",
+      "cikti_dizini": "research/measurements/cilt1-volume-profile",
+      "cikti_var": true,
+      "dosya_sayisi": 4,
+      "one_cikan_dosyalar": [
+        {
+          "path": "symbol_results.csv",
+          "bytes": 162028
+        },
+        {
+          "path": "event_study.csv",
+          "bytes": 43985
+        },
+        {
+          "path": "README.md",
+          "bytes": 324
+        },
+        {
+          "path": "summary.json",
+          "bytes": 313
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "event_types",
+        "events",
+        "raw_events_not_versioned"
+      ],
+      "olay_sayilari": {
+        "events": 314439
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt1-trend-systems",
+      "baslik": "ADX/DMI, Supertrend, Ichimoku",
+      "aile": "A10",
+      "betik": "tools.measure_cilt1_p7_p9",
+      "cikti_dizini": "research/measurements/cilt1-trend-systems",
+      "cikti_var": true,
+      "dosya_sayisi": 4,
+      "one_cikan_dosyalar": [
+        {
+          "path": "symbol_results.csv",
+          "bytes": 281720
+        },
+        {
+          "path": "event_study.csv",
+          "bytes": 127638
+        },
+        {
+          "path": "summary.json",
+          "bytes": 252
+        },
+        {
+          "path": "README.md",
+          "bytes": 224
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "events",
+        "events_by_type"
+      ],
+      "olay_sayilari": {
+        "events": 603297,
+        "events_by_type": [
+          "adx_trend_up",
+          "adx_trend_down",
+          "supertrend_flip_up",
+          "supertrend_flip_down",
+          "ichimoku_bull",
+          "ichimoku_bear",
+          "tenkan_kijun_up",
+          "tenkan_kijun_down"
+        ]
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt1-level-tools",
+      "baslik": "Önceki gün pivotu, teyitli S/R, Fibonacci",
+      "aile": "A4/A5",
+      "betik": "tools.measure_cilt1_p7_p9",
+      "cikti_dizini": "research/measurements/cilt1-level-tools",
+      "cikti_var": true,
+      "dosya_sayisi": 4,
+      "one_cikan_dosyalar": [
+        {
+          "path": "symbol_results.csv",
+          "bytes": 223990
+        },
+        {
+          "path": "event_study.csv",
+          "bytes": 100416
+        },
+        {
+          "path": "README.md",
+          "bytes": 237
+        },
+        {
+          "path": "summary.json",
+          "bytes": 229
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "events",
+        "events_by_type"
+      ],
+      "olay_sayilari": {
+        "events": 306925,
+        "events_by_type": [
+          "daily_pivot_break_up",
+          "daily_pivot_break_down",
+          "confirmed_resistance_break",
+          "confirmed_support_break",
+          "fib_382_hold",
+          "fib_618_hold"
+        ]
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt1-drawing-tools",
+      "baslik": "OLS kanal, Pitchfork vekili, Gann eğimi",
+      "aile": "A11",
+      "betik": "tools.measure_cilt1_p7_p9",
+      "cikti_dizini": "research/measurements/cilt1-drawing-tools",
+      "cikti_var": true,
+      "dosya_sayisi": 4,
+      "one_cikan_dosyalar": [
+        {
+          "path": "symbol_results.csv",
+          "bytes": 161642
+        },
+        {
+          "path": "event_study.csv",
+          "bytes": 71115
+        },
+        {
+          "path": "summary.json",
+          "bytes": 248
+        },
+        {
+          "path": "README.md",
+          "bytes": 213
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "events",
+        "events_by_type"
+      ],
+      "olay_sayilari": {
+        "events": 158003,
+        "events_by_type": [
+          "regression_upper_break",
+          "regression_lower_break",
+          "pitchfork_median_cross_up",
+          "pitchfork_median_cross_down",
+          "gann_normalized_up",
+          "gann_normalized_down"
+        ]
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt1-information-families",
+      "baslik": "Altı bilgi ailesinin Jaccard örtüşmesi",
+      "aile": "A10",
+      "betik": "tools.complete_cilt1_p10_p12",
+      "cikti_dizini": "research/measurements/cilt1-information-families",
+      "cikti_var": true,
+      "dosya_sayisi": 3,
+      "one_cikan_dosyalar": [
+        {
+          "path": "family_overlap.csv",
+          "bytes": 1761
+        },
+        {
+          "path": "README.md",
+          "bytes": 207
+        },
+        {
+          "path": "summary.json",
+          "bytes": 196
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "none",
+      "kapsam_notu": "cilt1-* agregatlarını girdi olarak okur; tek sembol kapsamı anlamlı değil.",
+      "baska_olcumleri_girdi_olarak_okur": true,
+      "ozet_anahtarlari": [
+        "decision",
+        "families"
+      ],
+      "olay_sayilari": {},
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt1-decision-robustness",
+      "baslik": "Karar zinciri ve maliyet stresi",
+      "aile": "A10",
+      "betik": "tools.complete_cilt1_p10_p12",
+      "cikti_dizini": "research/measurements/cilt1-decision-robustness",
+      "cikti_var": true,
+      "dosya_sayisi": 5,
+      "one_cikan_dosyalar": [
+        {
+          "path": "all_symbol_results.csv",
+          "bytes": 2446863
+        },
+        {
+          "path": "cost_stress.csv",
+          "bytes": 997945
+        },
+        {
+          "path": "decision_chain.csv",
+          "bytes": 25307
+        },
+        {
+          "path": "summary.json",
+          "bytes": 280
+        },
+        {
+          "path": "README.md",
+          "bytes": 273
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "none",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": true,
+      "ozet_anahtarlari": [
+        "costs",
+        "decision",
+        "multiple_testing",
+        "same_bar_target_stop"
+      ],
+      "olay_sayilari": {},
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt1-final-acceptance",
+      "baslik": "106 parametre varyantı, ablation, ortak takvim sınırları",
+      "aile": "A10",
+      "betik": "tools.complete_cilt1_acceptance",
+      "cikti_dizini": "research/measurements/cilt1-final-acceptance",
+      "cikti_var": true,
+      "dosya_sayisi": 7,
+      "one_cikan_dosyalar": [
+        {
+          "path": "parameter_study.csv",
+          "bytes": 10869225
+        },
+        {
+          "path": "mfe_mae_common_calendar.csv",
+          "bytes": 1568870
+        },
+        {
+          "path": "family_signal_correlation.csv",
+          "bytes": 38854
+        },
+        {
+          "path": "decision_chain_excess.csv",
+          "bytes": 18225
+        },
+        {
+          "path": "family_ablation.csv",
+          "bytes": 5151
+        },
+        {
+          "path": "README.md",
+          "bytes": 1238
+        },
+        {
+          "path": "summary.json",
+          "bytes": 217
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "none",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "common_calendar_boundaries",
+        "parameter_variants",
+        "status",
+        "volume_gate_in_overlap"
+      ],
+      "olay_sayilari": {},
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt2-swing-geometry",
+      "baslik": "Minor/major pivot komşuluğu ve eşit-uç toleransı",
+      "aile": "A5",
+      "betik": "tools.complete_cilt2_p7_p12",
+      "cikti_dizini": "research/measurements/cilt2-swing-geometry",
+      "cikti_var": true,
+      "dosya_sayisi": 4,
+      "one_cikan_dosyalar": [
+        {
+          "path": "symbol_results.csv",
+          "bytes": 1875619
+        },
+        {
+          "path": "parameter_study.csv",
+          "bytes": 102644
+        },
+        {
+          "path": "README.md",
+          "bytes": 419
+        },
+        {
+          "path": "inventory.csv",
+          "bytes": 51
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "none",
+      "kapsam_notu": "Betik 6 paketi birlikte üretir ve diğer ölçümleri girdi olarak okur.",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [],
+      "olay_sayilari": {},
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt2-second-attempt-pullback",
+      "baslik": "Deneme ve pullback bantları",
+      "aile": "A5/A6",
+      "betik": "tools.complete_cilt2_p7_p12",
+      "cikti_dizini": "research/measurements/cilt2-second-attempt-pullback",
+      "cikti_var": true,
+      "dosya_sayisi": 4,
+      "one_cikan_dosyalar": [
+        {
+          "path": "attempt_study.csv",
+          "bytes": 224415
+        },
+        {
+          "path": "pullback_study.csv",
+          "bytes": 57479
+        },
+        {
+          "path": "README.md",
+          "bytes": 296
+        },
+        {
+          "path": "summary.json",
+          "bytes": 136
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "none",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": true,
+      "ozet_anahtarlari": [
+        "attempt_events",
+        "decision",
+        "pullback_events"
+      ],
+      "olay_sayilari": {},
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt2-location-context",
+      "baslik": "Rejim/konum/ATR uzamışlığı bağlamı",
+      "aile": "A9",
+      "betik": "tools.complete_cilt2_p7_p12",
+      "cikti_dizini": "research/measurements/cilt2-location-context",
+      "cikti_var": true,
+      "dosya_sayisi": 3,
+      "one_cikan_dosyalar": [
+        {
+          "path": "location_study.csv",
+          "bytes": 421201
+        },
+        {
+          "path": "README.md",
+          "bytes": 271
+        },
+        {
+          "path": "summary.json",
+          "bytes": 104
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "none",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": true,
+      "ozet_anahtarlari": [
+        "decision",
+        "events"
+      ],
+      "olay_sayilari": {
+        "events": 309467
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt2-volume-mtf",
+      "baslik": "Göreceli hacim + üst zaman bağlamı",
+      "aile": "A8",
+      "betik": "tools.complete_cilt2_p7_p12",
+      "cikti_dizini": "research/measurements/cilt2-volume-mtf",
+      "cikti_var": true,
+      "dosya_sayisi": 4,
+      "one_cikan_dosyalar": [
+        {
+          "path": "volume_mtf_study.csv",
+          "bytes": 171379
+        },
+        {
+          "path": "README.md",
+          "bytes": 358
+        },
+        {
+          "path": "volume_gate.csv",
+          "bytes": 146
+        },
+        {
+          "path": "summary.json",
+          "bytes": 123
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "none",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": true,
+      "ozet_anahtarlari": [
+        "all_events",
+        "causality",
+        "usable_events"
+      ],
+      "olay_sayilari": {},
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt2-decision-chain",
+      "baslik": "Bağlam→kalite→pullback→MTF zinciri",
+      "aile": "A9",
+      "betik": "tools.complete_cilt2_p7_p12",
+      "cikti_dizini": "research/measurements/cilt2-decision-chain",
+      "cikti_var": true,
+      "dosya_sayisi": 3,
+      "one_cikan_dosyalar": [
+        {
+          "path": "decision_chain.csv",
+          "bytes": 450
+        },
+        {
+          "path": "README.md",
+          "bytes": 324
+        },
+        {
+          "path": "summary.json",
+          "bytes": 95
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "none",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": true,
+      "ozet_anahtarlari": [
+        "decision"
+      ],
+      "olay_sayilari": {},
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt2-robustness",
+      "baslik": "Maliyet stresi ve olay örtüşme matrisi",
+      "aile": "A6",
+      "betik": "tools.complete_cilt2_p7_p12",
+      "cikti_dizini": "research/measurements/cilt2-robustness",
+      "cikti_var": true,
+      "dosya_sayisi": 4,
+      "one_cikan_dosyalar": [
+        {
+          "path": "cost_stress.csv",
+          "bytes": 923
+        },
+        {
+          "path": "rule_overlap_matrix.csv",
+          "bytes": 743
+        },
+        {
+          "path": "README.md",
+          "bytes": 418
+        },
+        {
+          "path": "summary.json",
+          "bytes": 278
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "none",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": true,
+      "ozet_anahtarlari": [
+        "corporate_action_filter",
+        "costs",
+        "multiple_testing",
+        "same_bar_target_stop"
+      ],
+      "olay_sayilari": {},
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "cilt2-lifecycle",
+      "baslik": "Kırılım yaşam döngüsü ve karşı genişleme",
+      "aile": "A4",
+      "betik": "tools.measure_cilt2_lifecycle",
+      "cikti_dizini": "research/measurements/cilt2-lifecycle",
+      "cikti_var": true,
+      "dosya_sayisi": 4,
+      "one_cikan_dosyalar": [
+        {
+          "path": "detailed_event_study.csv",
+          "bytes": 7118983
+        },
+        {
+          "path": "parameter_study.csv",
+          "bytes": 10795
+        },
+        {
+          "path": "README.md",
+          "bytes": 1787
+        },
+        {
+          "path": "summary.json",
+          "bytes": 265
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "full",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "counter_expansions",
+        "events",
+        "parameter_variants"
+      ],
+      "olay_sayilari": {
+        "events": 556255
+      },
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "atk-p2-p7",
+      "baslik": "Önceki gün/hafta bölge olayları",
+      "aile": "A4",
+      "betik": "tools.measure_atk_p2_p7",
+      "cikti_dizini": "research/measurements/atk-p2-p7",
+      "cikti_var": true,
+      "dosya_sayisi": 5,
+      "one_cikan_dosyalar": [
+        {
+          "path": "zone_symbol_results.csv",
+          "bytes": 310794
+        },
+        {
+          "path": "zone_event_study.csv",
+          "bytes": 146310
+        },
+        {
+          "path": "cross_book_measurement_inventory.csv",
+          "bytes": 2927
+        },
+        {
+          "path": "README.md",
+          "bytes": 527
+        },
+        {
+          "path": "summary.json",
+          "bytes": 154
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "none",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "assets",
+        "cross_book_files",
+        "mtf_source",
+        "new_zone_events"
+      ],
+      "olay_sayilari": {},
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "atk-final",
+      "baslik": "71 kuralın çapraz kanıt matrisi",
+      "aile": "matris",
+      "betik": "tools.complete_atk_p13_p16",
+      "cikti_dizini": "research/measurements/atk-final",
+      "cikti_var": true,
+      "dosya_sayisi": 6,
+      "one_cikan_dosyalar": [
+        {
+          "path": "cross_book_evidence_matrix.csv",
+          "bytes": 15680
+        },
+        {
+          "path": "README.md",
+          "bytes": 583
+        },
+        {
+          "path": "evidence_inventory.csv",
+          "bytes": 556
+        },
+        {
+          "path": "summary.json",
+          "bytes": 297
+        },
+        {
+          "path": "external-data-dispositions.csv",
+          "bytes": 232
+        },
+        {
+          "path": "p13-dispositions.csv",
+          "bytes": 139
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "none",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": true,
+      "ozet_anahtarlari": [
+        "cross_book_rules",
+        "evidence_files",
+        "evidence_rows",
+        "negative_results_preserved",
+        "p13",
+        "p14",
+        "p15",
+        "p16"
+      ],
+      "olay_sayilari": {},
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "market-context",
+      "baslik": "Endeks ve kur hareketlerinde hisse bağlamı",
+      "aile": "A13",
+      "betik": "tools.measure_market_context",
+      "cikti_dizini": "research/measurements/market-context",
+      "cikti_var": true,
+      "dosya_sayisi": 29,
+      "one_cikan_dosyalar": [
+        {
+          "path": "hisse-ozet.csv",
+          "bytes": 13088662
+        },
+        {
+          "path": "risk-table.csv.gz",
+          "bytes": 5752149
+        },
+        {
+          "path": "source-windows.csv.gz",
+          "bytes": 1668685
+        },
+        {
+          "path": "kaynak-arsivi/bist-endeksleri/IDX_XULAS.csv",
+          "bytes": 819631
+        },
+        {
+          "path": "kaynak-arsivi/bist-endeksleri/IDX_XBANK.csv",
+          "bytes": 816569
+        },
+        {
+          "path": "kaynak-arsivi/kuresel-gostergeler/IDX_VIX.csv",
+          "bytes": 814525
+        },
+        {
+          "path": "kaynak-arsivi/bist-endeksleri/IDX_XUMAL.csv",
+          "bytes": 800991
+        },
+        {
+          "path": "kaynak-arsivi/bist-endeksleri/IDX_XUTEK.csv",
+          "bytes": 800025
+        },
+        {
+          "path": "kaynak-arsivi/bist-endeksleri/IDX_XHOLD.csv",
+          "bytes": 787444
+        },
+        {
+          "path": "kaynak-arsivi/bist-endeksleri/IDX_XUHIZ.csv",
+          "bytes": 786422
+        },
+        {
+          "path": "kaynak-arsivi/bist-endeksleri/IDX_XUSIN.csv",
+          "bytes": 785386
+        },
+        {
+          "path": "kaynak-arsivi/bist-endeksleri/IDX_XU030.csv",
+          "bytes": 783175
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "none",
+      "kapsam_notu": "Hedef evren ve kaynak eşleştirmesi birlikte kurulur; hacim kapsam dışı.",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "excluded",
+        "frames",
+        "input_files",
+        "overview_rows",
+        "rows",
+        "source_categories",
+        "sources",
+        "unit"
+      ],
+      "olay_sayilari": {},
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "macro-risk-screen",
+      "baslik": "Emtia hareketlerinde hisse risk bağlamı",
+      "aile": "A13",
+      "betik": "tools.measure_macro_risk",
+      "cikti_dizini": "research/measurements/macro-risk-screen",
+      "cikti_var": true,
+      "dosya_sayisi": 31,
+      "one_cikan_dosyalar": [
+        {
+          "path": "risk-ozet-hisseler.csv",
+          "bytes": 8638763
+        },
+        {
+          "path": "risk-table.csv.gz",
+          "bytes": 4691462
+        },
+        {
+          "path": "source-windows.csv.gz",
+          "bytes": 2066227
+        },
+        {
+          "path": "emtia-arsivi/petrol/brent/ozet-hisseler.csv",
+          "bytes": 1281318
+        },
+        {
+          "path": "emtia-arsivi/madenler/paladyum/ozet-hisseler.csv",
+          "bytes": 1273973
+        },
+        {
+          "path": "emtia-arsivi/madenler/gumus/ozet-hisseler.csv",
+          "bytes": 1250520
+        },
+        {
+          "path": "emtia-arsivi/madenler/platin/ozet-hisseler.csv",
+          "bytes": 1241235
+        },
+        {
+          "path": "emtia-arsivi/petrol/wti/ozet-hisseler.csv",
+          "bytes": 1228638
+        },
+        {
+          "path": "emtia-arsivi/madenler/altin/ozet-hisseler.csv",
+          "bytes": 1219384
+        },
+        {
+          "path": "emtia-arsivi/madenler/bakir/ozet-hisseler.csv",
+          "bytes": 1179810
+        },
+        {
+          "path": "emtia-arsivi/petrol/wti/tum-sonuclar.csv.gz",
+          "bytes": 867880
+        },
+        {
+          "path": "emtia-arsivi/petrol/brent/tum-sonuclar.csv.gz",
+          "bytes": 791395
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "none",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "bar_count",
+        "conditions",
+        "frames",
+        "input_files",
+        "sources",
+        "train_end",
+        "validation_end"
+      ],
+      "olay_sayilari": {},
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {
+        "train_end": "2026-07-01T00:00:00Z",
+        "validation_end": "2026-09-01T00:00:00Z"
+      }
+    },
+    {
+      "id": "metal-filter-backtest",
+      "baslik": "Altın/gümüş uyarısıyla sanal işlem karşılaştırması",
+      "aile": "A13/risk",
+      "betik": "tools.measure_metal_filter",
+      "cikti_dizini": "research/measurements/metal-filter-backtest",
+      "cikti_var": true,
+      "dosya_sayisi": 9,
+      "one_cikan_dosyalar": [
+        {
+          "path": "hisse-karsilastirma.csv.gz",
+          "bytes": 26780100
+        },
+        {
+          "path": "islem-adaylari.csv.gz",
+          "bytes": 3639410
+        },
+        {
+          "path": "karsilastirma.csv.gz",
+          "bytes": 890333
+        },
+        {
+          "path": "ornek-gorunum.csv",
+          "bytes": 71883
+        },
+        {
+          "path": "girdi-manifest.csv",
+          "bytes": 38335
+        },
+        {
+          "path": "README.md",
+          "bytes": 9480
+        },
+        {
+          "path": "kapsam.csv",
+          "bytes": 6217
+        },
+        {
+          "path": "PLAN.md",
+          "bytes": 4091
+        },
+        {
+          "path": "summary.json",
+          "bytes": 209
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "none",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "ambiguities",
+        "candidate_variant_rows",
+        "input_files",
+        "missing_outcome",
+        "signals",
+        "splits",
+        "targets"
+      ],
+      "olay_sayilari": {},
+      "sinirlamalar": [],
+      "ornek_veri_donemi": {}
+    },
+    {
+      "id": "10bar-commodity-reactions",
+      "baslik": "Emtia 10-mum tepkileri (Brent–TUPRS örnekleri)",
+      "aile": "A13",
+      "betik": "tools.measure_tenbar_reactions",
+      "cikti_dizini": "research/measurements/10bar-commodity-reactions",
+      "cikti_var": true,
+      "dosya_sayisi": 10,
+      "one_cikan_dosyalar": [
+        {
+          "path": "conditional-statistics.csv.gz",
+          "bytes": 13856614
+        },
+        {
+          "path": "source-windows.csv.gz",
+          "bytes": 2040786
+        },
+        {
+          "path": "brent-tuprs-windows.csv.gz",
+          "bytes": 523987
+        },
+        {
+          "path": "brent-tuprs-ozet.csv",
+          "bytes": 81069
+        },
+        {
+          "path": "input-manifest.csv",
+          "bytes": 42798
+        },
+        {
+          "path": "brent-tuprs-matches.csv",
+          "bytes": 14254
+        },
+        {
+          "path": "README.md",
+          "bytes": 7052
+        },
+        {
+          "path": "target-availability.csv",
+          "bytes": 7040
+        },
+        {
+          "path": "PLAN.md",
+          "bytes": 6021
+        },
+        {
+          "path": "summary.json",
+          "bytes": 931
+        }
+      ],
+      "kod_surumu": "unknown",
+      "veri_surumu": "unknown",
+      "surum_notu": "Eski çalıştırmada commit/veri indeksi kaydedilmemişti; 'bilinmiyor' bırakıldı.",
+      "kapsam_destegi": "none",
+      "kapsam_notu": "",
+      "baska_olcumleri_girdi_olarak_okur": false,
+      "ozet_anahtarlari": [
+        "bar_count",
+        "conditions",
+        "example",
+        "example_matches_overlapping",
+        "frames",
+        "input_files",
+        "jump_filters",
+        "limitations",
+        "responses",
+        "samples",
+        "sources",
+        "train_end",
+        "validation_end"
+      ],
+      "olay_sayilari": {},
+      "sinirlamalar": "observational; observed splits; overlapping windows; nominal closes; no execution or causal claims",
+      "ornek_veri_donemi": {
+        "train_end": "2026-07-01T00:00:00Z",
+        "validation_end": "2026-09-01T00:00:00Z"
+      }
+    }
+  ]
+}

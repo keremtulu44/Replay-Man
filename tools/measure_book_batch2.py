@@ -1,19 +1,20 @@
 """Göreceli/çapraz piyasa, Cilt 1, formasyon, seans ve risk paketi."""
 from pathlib import Path
+from replayman import scope as _scope
 import json,pandas as pd
 from replayman.replay import load_bars,causal_features
 from replayman.advanced_features import indicators,formation_events,risk_outcomes,session_features
 from replayman.book_features import attach_forward
 from replayman.swings import multi_level_swings
-ROOT=Path('data/ohlcv');OUT=Path('research/measurements/book-batch2');H=(5,20,40,60)
+ROOT=Path('data/ohlcv');OUT=_scope.output_dir('research/measurements/book-batch2');H=(5,20,40,60)
 def rate(x):x=x.dropna();return float((x>0).mean()) if len(x) else float('nan')
 def main():
- paths=sorted(ROOT.glob('*/*/*/bars/*.csv'));OUT.mkdir(parents=True,exist_ok=True);parts=[];refs={}
- for p in paths:
+ paths=_scope.bar_paths(ROOT);OUT.mkdir(parents=True,exist_ok=True);parts=[];refs={}
+ for p in _scope.context_paths(ROOT):
   if p.parts[-4] in {'IDX_XU100','IDX_GSPC','FX_USDTRY','METAL_GOLD','OIL_BRENT'}:
-   b=load_bars(p);refs[(p.parts[-4],p.stem)]=pd.DataFrame({'event_ts':b.ts_utc,'ref_return5':b.close.pct_change(5)})
+   b=_scope.load(p);refs[(p.parts[-4],p.stem)]=pd.DataFrame({'event_ts':b.ts_utc,'ref_return5':b.close.pct_change(5)})
  for p in paths:
-  b=load_bars(p);f=indicators(b,causal_features(b));events=[]
+  b=_scope.load(p);f=indicators(b,causal_features(b));events=[]
   specs=[('rsi_oversold_exit',(f.rsi14.shift(1)<=30)&(f.rsi14>30),'up'),('rsi_overbought_exit',(f.rsi14.shift(1)>=70)&(f.rsi14<70),'down'),('macd_bull_cross',(f.macd_hist.shift(1)<=0)&(f.macd_hist>0),'up'),('macd_bear_cross',(f.macd_hist.shift(1)>=0)&(f.macd_hist<0),'down'),('bollinger_lower_reentry',(f.bollinger_position.shift(1)<-1)&(f.bollinger_position>=-1),'up'),('bollinger_upper_reentry',(f.bollinger_position.shift(1)>1)&(f.bollinger_position<=1),'down')]
   for name,mask,d in specs:
    ix=f.index[mask.fillna(False)];
@@ -27,9 +28,9 @@ def main():
  ev=pd.concat(parts,ignore_index=True);ev.event_ts=pd.to_datetime(ev.event_ts,utc=True)
  # XU100 göreceli sonuç
  bench=[]
- for p in paths:
+ for p in _scope.context_paths(ROOT):
   if p.parts[-4]!='IDX_XU100':continue
-  b=load_bars(p);x=pd.DataFrame({'interval':p.stem,'event_ts':b.ts_utc})
+  b=_scope.load(p);x=pd.DataFrame({'interval':p.stem,'event_ts':b.ts_utc})
   for h in H:x[f'bench_{h}']=b.close.shift(-h).div(b.close).sub(1)
   bench.append(x)
  ev=ev.merge(pd.concat(bench),on=['interval','event_ts'],how='left');sg=ev.thesis_direction.map({'up':1,'down':-1})

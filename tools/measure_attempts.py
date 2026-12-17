@@ -2,24 +2,25 @@
 from __future__ import annotations
 import json
 from pathlib import Path
+from replayman import scope as _scope
 import pandas as pd
 
 from replayman.attempts import attach_attempt_outcomes, compare_directional_legs
 from replayman.replay import causal_features, load_bars
 from replayman.swings import multi_level_swings, swing_legs
 
-ROOT=Path("data/ohlcv"); OUT=Path("research/measurements/attempts")
+ROOT=Path("data/ohlcv"); OUT=_scope.output_dir("research/measurements/attempts")
 HORIZONS=(5,20,40,60)
 
 def positive_rate(x):
     x=x.dropna(); return float((x>0).mean()) if len(x) else float("nan")
 
-def discover(): return sorted(ROOT.glob("*/*/*/bars/*.csv"))
+def discover(): return _scope.bar_paths(ROOT)
 
 def main():
     OUT.mkdir(parents=True,exist_ok=True); parts=[]
     for path in discover():
-        bars=load_bars(path); features=causal_features(bars)
+        bars=_scope.load(path); features=causal_features(bars)
         events=compare_directional_legs(swing_legs(multi_level_swings(bars,features),bars),bars,features)
         results=attach_attempt_outcomes(events,bars,HORIZONS)
         if results.empty: continue
@@ -29,9 +30,9 @@ def main():
     all_events.event_ts=pd.to_datetime(all_events.event_ts,utc=True)
     # XU100 benchmark
     benchmarks=[]
-    for path in discover():
+    for path in _scope.context_paths(ROOT):
         if path.parts[-4]!="IDX_XU100": continue
-        bars=load_bars(path); part=pd.DataFrame({"interval":path.stem,"event_ts":bars.ts_utc})
+        bars=_scope.load(path); part=pd.DataFrame({"interval":path.stem,"event_ts":bars.ts_utc})
         for h in HORIZONS: part[f"benchmark_return_{h}"]=bars.close.shift(-h).div(bars.close).sub(1)
         benchmarks.append(part)
     all_events=all_events.merge(pd.concat(benchmarks,ignore_index=True),on=["interval","event_ts"],how="left")

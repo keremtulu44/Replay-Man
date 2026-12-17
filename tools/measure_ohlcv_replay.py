@@ -7,6 +7,7 @@ from pathlib import Path
 
 import pandas as pd
 
+from replayman import scope as _scope
 from replayman.replay import causal_features, forward_outcomes, load_bars
 from replayman.swings import multi_level_swings, swing_legs
 from replayman.structure import attach_event_outcomes, structure_events
@@ -18,7 +19,8 @@ def positive_rate(series: pd.Series) -> float:
 
 
 def discover(root: Path, intervals: set[str]) -> list[Path]:
-    return sorted(path for path in root.glob("*/*/*/bars/*.csv") if path.stem in intervals)
+    """Kapsam (varsa) + periyot filtresiyle bar dosyalarını listeler."""
+    return sorted(path for path in _scope.bar_paths(root) if path.stem in intervals)
 
 
 def main() -> int:
@@ -26,13 +28,24 @@ def main() -> int:
     parser.add_argument("--root", type=Path, default=Path("data/ohlcv"))
     parser.add_argument("--output", type=Path, default=Path("research/measurements/ohlcv-baseline"))
     parser.add_argument("--intervals", default="1h,2h,4h,1d")
+    parser.add_argument("--symbols", default=None, help="ASELS,THYAO gibi virgüllü liste (isteğe bağlı)")
+    parser.add_argument("--start", default=None, help="ISO tarih, ts_utc alt sınırı")
+    parser.add_argument("--end", default=None, help="ISO tarih, ts_utc üst sınırı")
     args = parser.parse_args()
+    if args.symbols or args.start or args.end:
+        _scope.Scope(
+            symbols=tuple(s.strip() for s in (args.symbols or "").split(",") if s.strip()) or None,
+            intervals=tuple(i.strip() for i in args.intervals.split(",") if i.strip()),
+            start=args.start, end=args.end,
+            output_dir=args.output.as_posix(),
+            label="symbols" if args.symbols else "window",
+        ).install()
     paths = discover(args.root, set(args.intervals.split(",")))
     rows: list[dict] = []
     event_samples: list[pd.DataFrame] = []
     args.output.mkdir(parents=True, exist_ok=True)
     for path in paths:
-        bars = load_bars(path)
+        bars = _scope.load(path)
         if not len(bars):
             continue
         features = causal_features(bars)

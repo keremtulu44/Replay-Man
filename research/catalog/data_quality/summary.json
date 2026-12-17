@@ -1,0 +1,311 @@
+{
+  "scope": {
+    "root": "data/ohlcv",
+    "bar_files": 500
+  },
+  "volume": {
+    "by_group_interval": [
+      {
+        "group": "bist_equities",
+        "interval": "1d",
+        "files": 100,
+        "zero_share_mean": 0.0055825478573510836,
+        "positive_files": 100,
+        "interpretations": [
+          "partial_zeros_unknown_cause",
+          "supplied"
+        ]
+      },
+      {
+        "group": "bist_equities",
+        "interval": "1h",
+        "files": 100,
+        "zero_share_mean": 0.11053900809382938,
+        "positive_files": 100,
+        "interpretations": [
+          "partial_zeros_unknown_cause"
+        ]
+      },
+      {
+        "group": "bist_equities",
+        "interval": "2h",
+        "files": 100,
+        "zero_share_mean": 7.228915662650602e-05,
+        "positive_files": 100,
+        "interpretations": [
+          "partial_zeros_unknown_cause",
+          "supplied"
+        ]
+      },
+      {
+        "group": "bist_equities",
+        "interval": "4h",
+        "files": 100,
+        "zero_share_mean": 0.00012064343163538873,
+        "positive_files": 100,
+        "interpretations": [
+          "partial_zeros_unknown_cause",
+          "supplied"
+        ]
+      },
+      {
+        "group": "bist_indices",
+        "interval": "1d",
+        "files": 10,
+        "zero_share_mean": 0.6,
+        "positive_files": 4,
+        "interpretations": [
+          "all_zero_unknown_cause",
+          "supplied"
+        ]
+      },
+      {
+        "group": "bist_indices",
+        "interval": "1h",
+        "files": 10,
+        "zero_share_mean": 1.0,
+        "positive_files": 0,
+        "interpretations": [
+          "all_zero_unknown_cause"
+        ]
+      },
+      {
+        "group": "bist_indices",
+        "interval": "2h",
+        "files": 10,
+        "zero_share_mean": 1.0,
+        "positive_files": 0,
+        "interpretations": [
+          "all_zero_unknown_cause"
+        ]
+      },
+      {
+        "group": "bist_indices",
+        "interval": "4h",
+        "files": 10,
+        "zero_share_mean": 1.0,
+        "positive_files": 0,
+        "interpretations": [
+          "all_zero_unknown_cause"
+        ]
+      },
+      {
+        "group": "energy",
+        "interval": "1d",
+        "files": 2,
+        "zero_share_mean": 0.00597609561752988,
+        "positive_files": 2,
+        "interpretations": [
+          "partial_zeros_unknown_cause"
+        ]
+      },
+      {
+        "group": "energy",
+        "interval": "1h",
+        "files": 2,
+        "zero_share_mean": 0.04109795115651051,
+        "positive_files": 2,
+        "interpretations": [
+          "partial_zeros_unknown_cause"
+        ]
+      },
+      {
+        "group": "energy",
+        "interval": "2h",
+        "files": 2,
+        "zero_share_mean": 0.024874293476136938,
+        "positive_files": 2,
+        "interpretations": [
+          "partial_zeros_unknown_cause"
+        ]
+      },
+      {
+        "group": "energy",
+        "interval": "4h",
+        "files": 2,
+        "zero_share_mean": 0.0012978634522999386,
+        "positive_files": 2,
+        "interpretations": [
+          "partial_zeros_unknown_cause"
+        ]
+      },
+      {
+        "group": "fx",
+        "interval": "1d",
+        "files": 2,
+        "zero_share_mean": 1.0,
+        "positive_files": 0,
+        "interpretations": [
+          "all_zero_unknown_cause"
+        ]
+      },
+      {
+        "group": "fx",
+        "interval": "1h",
+        "files": 2,
+        "zero_share_mean": 1.0,
+        "positive_files": 0,
+        "interpretations": [
+          "all_zero_unknown_cause"
+        ]
+      },
+      {
+        "group": "fx",
+        "interval": "2h",
+        "files": 2,
+        "zero_share_mean": 1.0,
+        "positive_files": 0,
+        "interpretations": [
+          "all_zero_unknown_cause"
+        ]
+      },
+      {
+        "group": "fx",
+        "interval": "4h",
+        "files": 2,
+        "zero_share_mean": 1.0,
+        "positive_files": 0,
+        "interpretations": [
+          "all_zero_unknown_cause"
+        ]
+      },
+      {
+        "group": "global_indices",
+        "interval": "1d",
+        "files": 6,
+        "zero_share_mean": 0.3333333333333333,
+        "positive_files": 4,
+        "interpretations": [
+          "all_zero_unknown_cause",
+          "supplied"
+        ]
+      },
+      {
+        "group": "global_indices",
+        "interval": "1h",
+        "files": 6,
+        "zero_share_mean": 0.5676964149504196,
+        "positive_files": 3,
+        "interpretations": [
+          "all_zero_unknown_cause",
+          "partial_zeros_unknown_cause"
+        ]
+      },
+      {
+        "group": "global_indices",
+        "interval": "2h",
+        "files": 6,
+        "zero_share_mean": 0.577,
+        "positive_files": 3,
+        "interpretations": [
+          "all_zero_unknown_cause",
+          "partial_zeros_unknown_cause"
+        ]
+      },
+      {
+        "group": "global_indices",
+        "interval": "4h",
+        "files": 6,
+        "zero_share_mean": 0.5002844141069397,
+        "positive_files": 3,
+        "interpretations": [
+          "all_zero_unknown_cause",
+          "partial_zeros_unknown_cause",
+          "supplied"
+        ]
+      },
+      {
+        "group": "metals",
+        "interval": "1d",
+        "files": 5,
+        "zero_share_mean": 0.21513944223107567,
+        "positive_files": 5,
+        "interpretations": [
+          "partial_zeros_unknown_cause"
+        ]
+      },
+      {
+        "group": "metals",
+        "interval": "1h",
+        "files": 5,
+        "zero_share_mean": 0.036651355166641864,
+        "positive_files": 5,
+        "interpretations": [
+          "partial_zeros_unknown_cause"
+        ]
+      },
+      {
+        "group": "metals",
+        "interval": "2h",
+        "files": 5,
+        "zero_share_mean": 0.025443721414327658,
+        "positive_files": 5,
+        "interpretations": [
+          "partial_zeros_unknown_cause"
+        ]
+      },
+      {
+        "group": "metals",
+        "interval": "4h",
+        "files": 5,
+        "zero_share_mean": 0.0012921584235366381,
+        "positive_files": 5,
+        "interpretations": [
+          "partial_zeros_unknown_cause"
+        ]
+      }
+    ],
+    "note": "supplied_zero 'işlem yok' demek değildir; yalnız alanın 0 geldiğini söyler."
+  },
+  "first_bar_of_session": {
+    "equities_sessions": 25077,
+    "equities_first_bar_zero": 24703,
+    "equities_first_bar_positive": 374,
+    "equities_rest_zero": 57,
+    "utc_hours": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      13,
+      14,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  "daily_reconciliation": {
+    "assets": 125,
+    "median_close_ratio": 1.0,
+    "median_volume_ratio": 1.2107850297876754,
+    "share_days_close_within_0_5pct": 0.8438233125544607,
+    "note": "Saatlik toplam ile sağlayıcı günlüğü karşılaştırılır; hangisinin 'doğru' olduğu bu veriden bilinemez."
+  },
+  "adjustment": {
+    "labels": {
+      "split_adjustment_break": 6,
+      "unexplained_price_jump": 2,
+      "ambiguous_adjustment_break": 1
+    },
+    "assets": [
+      "BIST_AKFYE",
+      "BIST_ALTNY",
+      "BIST_BIMAS",
+      "BIST_CVKMD",
+      "BIST_ENTRA",
+      "BIST_FENER",
+      "BIST_KORDS",
+      "BIST_OBAMS",
+      "BIST_TURSG"
+    ]
+  },
+  "price_jumps": {
+    "count": 9
+  }
+}

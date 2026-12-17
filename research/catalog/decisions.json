@@ -1,0 +1,379 @@
+{
+  "schema_version": 1,
+  "uretim_zamani": "2026-12-17T18:26:05.008878+00:00",
+  "kural": "Eski etiketler aynen korunur; öneriler ayrı alandadır; zorla birleştirme yok.",
+  "standart_terimler": {
+    "validated_context": "Bağlam/alt grup içinde eğitim, doğrulama ve testte aynı yönde XU100-aşırı sonuç.",
+    "context_required": "Çıplak olay kararlı değil; yalnız belirli bağlamda anlamlı.",
+    "regime_dependent": "İşaret rejime/döneme göre değişiyor.",
+    "inconclusive": "Yazı-tura çevresi; ayrıştırma yok.",
+    "insufficient_sample": "Örnek sayısı yorum için yetersiz.",
+    "duplicate_information": "Başka bir kural/olayla aynı bilgiyi taşıyor.",
+    "infrastructure": "Ölçüm/altyapı kuralı; yön iddiası değil.",
+    "process": "Süreç/iş akışı kuralı; piyasa iddiası değil.",
+    "external_data_required": "Karar için depoda olmayan veri (kurumsal işlem, resmî takvim vb.) gerekiyor.",
+    "not_measured": "Ölçülmedi / kapsam dışı bırakıldı."
+  },
+  "etiketler": [
+    {
+      "eski_etiket": "regime_dependent",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 11,
+      "standart_oneri": "regime_dependent",
+      "guven": "exact",
+      "not": ""
+    },
+    {
+      "eski_etiket": "rejime_bagli",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 4,
+      "standart_oneri": "regime_dependent",
+      "guven": "exact",
+      "not": ""
+    },
+    {
+      "eski_etiket": "olumlu_baglam",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 3,
+      "standart_oneri": "validated_context",
+      "guven": "close",
+      "not": ""
+    },
+    {
+      "eski_etiket": "baglam_gerekli",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 3,
+      "standart_oneri": "context_required",
+      "guven": "exact",
+      "not": ""
+    },
+    {
+      "eski_etiket": "tek_basina_kararsiz",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 3,
+      "standart_oneri": "inconclusive",
+      "guven": "close",
+      "not": ""
+    },
+    {
+      "eski_etiket": "context_dependent",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 3,
+      "standart_oneri": "context_required",
+      "guven": "review",
+      "not": ""
+    },
+    {
+      "eski_etiket": "crossbook_validated",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 3,
+      "standart_oneri": "validated_context",
+      "guven": "close",
+      "not": ""
+    },
+    {
+      "eski_etiket": "devam_et",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 2,
+      "standart_oneri": null,
+      "guven": "incelenecek",
+      "not": "Standart sözlükte anlamca karşılığı yok; incelenecek."
+    },
+    {
+      "eski_etiket": "olay_bazinda_gerekli",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 2,
+      "standart_oneri": "context_required",
+      "guven": "close",
+      "not": ""
+    },
+    {
+      "eski_etiket": "completed",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 2,
+      "standart_oneri": "process",
+      "guven": "review",
+      "not": ""
+    },
+    {
+      "eski_etiket": "implemented",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 2,
+      "standart_oneri": "infrastructure",
+      "guven": "review",
+      "not": ""
+    },
+    {
+      "eski_etiket": "external_data_required",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 2,
+      "standart_oneri": "external_data_required",
+      "guven": "exact",
+      "not": ""
+    },
+    {
+      "eski_etiket": "altyapi_kurali",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "infrastructure",
+      "guven": "exact",
+      "not": ""
+    },
+    {
+      "eski_etiket": "baglam_filtresi_gerekli",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "context_required",
+      "guven": "close",
+      "not": ""
+    },
+    {
+      "eski_etiket": "bilgi_tekrari",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "duplicate_information",
+      "guven": "exact",
+      "not": ""
+    },
+    {
+      "eski_etiket": "yazi_turaya_yakin",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "inconclusive",
+      "guven": "close",
+      "not": ""
+    },
+    {
+      "eski_etiket": "kararsiz",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "inconclusive",
+      "guven": "exact",
+      "not": ""
+    },
+    {
+      "eski_etiket": "ornek_yetersiz_bant_var",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "insufficient_sample",
+      "guven": "close",
+      "not": ""
+    },
+    {
+      "eski_etiket": "altyapi_tamam",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "infrastructure",
+      "guven": "close",
+      "not": ""
+    },
+    {
+      "eski_etiket": "yazi_tura",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "inconclusive",
+      "guven": "exact",
+      "not": ""
+    },
+    {
+      "eski_etiket": "cogu_rejime_bagli",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "regime_dependent",
+      "guven": "close",
+      "not": ""
+    },
+    {
+      "eski_etiket": "context_only_negative_as_reversal",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": null,
+      "guven": "incelenecek",
+      "not": "Standart sözlükte anlamca karşılığı yok; incelenecek."
+    },
+    {
+      "eski_etiket": "counter_expansion_continue",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": null,
+      "guven": "incelenecek",
+      "not": "Standart sözlükte anlamca karşılığı yok; incelenecek."
+    },
+    {
+      "eski_etiket": "parameter_neighbourhood_context",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": null,
+      "guven": "incelenecek",
+      "not": "Standart sözlükte anlamca karşılığı yok; incelenecek."
+    },
+    {
+      "eski_etiket": "context_required",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "context_required",
+      "guven": "exact",
+      "not": ""
+    },
+    {
+      "eski_etiket": "mixed_data_suitability",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "inconclusive",
+      "guven": "review",
+      "not": ""
+    },
+    {
+      "eski_etiket": "redundant_filters_detected",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "duplicate_information",
+      "guven": "close",
+      "not": ""
+    },
+    {
+      "eski_etiket": "reference_framework",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "process",
+      "guven": "review",
+      "not": ""
+    },
+    {
+      "eski_etiket": "mostly_regime_dependent",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "regime_dependent",
+      "guven": "close",
+      "not": ""
+    },
+    {
+      "eski_etiket": "negative_or_regime_dependent",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "regime_dependent",
+      "guven": "review",
+      "not": ""
+    },
+    {
+      "eski_etiket": "context_only",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "context_required",
+      "guven": "review",
+      "not": ""
+    },
+    {
+      "eski_etiket": "data_gated_context",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "context_required",
+      "guven": "review",
+      "not": ""
+    },
+    {
+      "eski_etiket": "approximation_context",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": null,
+      "guven": "incelenecek",
+      "not": "Standart sözlükte anlamca karşılığı yok; incelenecek."
+    },
+    {
+      "eski_etiket": "direction_asymmetric",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "inconclusive",
+      "guven": "review",
+      "not": ""
+    },
+    {
+      "eski_etiket": "continue_candidate",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": null,
+      "guven": "incelenecek",
+      "not": "Standart sözlükte anlamca karşılığı yok; incelenecek."
+    },
+    {
+      "eski_etiket": "mixed",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "inconclusive",
+      "guven": "review",
+      "not": ""
+    },
+    {
+      "eski_etiket": "duplicate_information",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "duplicate_information",
+      "guven": "exact",
+      "not": ""
+    },
+    {
+      "eski_etiket": "duplicate_or_context",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "duplicate_information",
+      "guven": "review",
+      "not": ""
+    },
+    {
+      "eski_etiket": "process_rule_implemented",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "process",
+      "guven": "close",
+      "not": ""
+    },
+    {
+      "eski_etiket": "measured_and_deferred_boundary",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": null,
+      "guven": "incelenecek",
+      "not": "Standart sözlükte anlamca karşılığı yok; incelenecek."
+    },
+    {
+      "eski_etiket": "process_rule",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "process",
+      "guven": "exact",
+      "not": ""
+    },
+    {
+      "eski_etiket": "mixed_measured_external",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "inconclusive",
+      "guven": "review",
+      "not": ""
+    },
+    {
+      "eski_etiket": "process_complete_external_execution",
+      "kaynak": "research/measurements/atk-final/cross_book_evidence_matrix.csv",
+      "kullanim_sayisi": 1,
+      "standart_oneri": "process",
+      "guven": "close",
+      "not": ""
+    }
+  ],
+  "ozet": {
+    "eski_etiket_sayisi": 43,
+    "standart_terim_sayisi": 10,
+    "birebir_eslesen": 11,
+    "yaklasik": 13,
+    "incelenecek": 19,
+    "onerisi_olmayan": [
+      "devam_et",
+      "context_only_negative_as_reversal",
+      "counter_expansion_continue",
+      "parameter_neighbourhood_context",
+      "approximation_context",
+      "continue_candidate",
+      "measured_and_deferred_boundary"
+    ]
+  }
+}

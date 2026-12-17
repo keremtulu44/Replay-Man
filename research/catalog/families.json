@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "uretim_zamani": "2026-12-17T18:26:05.006902+00:00",
+  "aileler": [
+    {
+      "aile": "mum_anatomisi",
+      "gercek_durum": "var",
+      "kanit": [
+        "cilt2-single-candles",
+        "cilt2-multi-candles",
+        "ohlcv-baseline"
+      ],
+      "olay_tanimi": "Gövde/fitil oranı, pin, marubozu, engulfing, harami, star, üç asker/karga.",
+      "not": "Sadece kapanmış mum üzerinden; mum içi sıra yok."
+    },
+    {
+      "aile": "tepe_dip_ve_yapi",
+      "gercek_durum": "var",
+      "kanit": [
+        "cilt2-swing-geometry",
+        "attempts",
+        "cilt2-lifecycle",
+        "ohlcv-baseline"
+      ],
+      "olay_tanimi": "Teyitli pivot, eşit uç, ikinci deneme, kırılım yaşam döngüsü.",
+      "not": "Pivot yalnız teyit barında yayımlanır (confirmed_position)."
+    },
+    {
+      "aile": "hacim_fiyat",
+      "gercek_durum": "var_ama_veri_kapili",
+      "kanit": [
+        "cilt1-volume-vwap",
+        "cilt1-volume-profile",
+        "cilt2-volume-mtf"
+      ],
+      "olay_tanimi": "RVOL, rolling/anchored VWAP, POC/value area, göreceli hacim.",
+      "not": "İlk saatlik bar hacmi çoğu seansta 0 yazılı; bu aile grup kapısıyla sınırlandırılmalı."
+    },
+    {
+      "aile": "daralma_genisleme",
+      "gercek_durum": "var",
+      "kanit": [
+        "cilt2-compression",
+        "cilt1-volatility",
+        "cilt2-pressure-quality"
+      ],
+      "olay_tanimi": "6/10/15 bar sıkışma, Bollinger/ATR sıkışması, ilk taşma.",
+      "not": ""
+    },
+    {
+      "aile": "gecmis_fiyat_konumu",
+      "gercek_durum": "var",
+      "kanit": [
+        "cilt1-level-tools",
+        "atk-p2-p7",
+        "cilt2-location-context"
+      ],
+      "olay_tanimi": "Önceki gün/hafta seviyeleri, teyitli S/R, Fibonacci, rejim konumu.",
+      "not": "Seviyeler \"aday\" olarak kurulur; tepki ayrı ölçülür."
+    },
+    {
+      "aile": "harmonik_ve_formasyon",
+      "gercek_durum": "yok",
+      "kanit": [],
+      "olay_tanimi": "AB=CD, Gartley, Bat, kelebek, OBO.",
+      "not": "Kodda harmonik/AB=CD/Gartley/Bat ve OBO dedektörü YOK; isim benzerliği olan formation_events yalnız ikili tepe/dip (double top/bottom) üretir. Katalogda var sayılmaz."
+    },
+    {
+      "aile": "hisse_grup_evren",
+      "gercek_durum": "kismi",
+      "kanit": [
+        "market-context",
+        "macro-risk-screen"
+      ],
+      "olay_tanimi": "Endeks/kur/emtia bağlamı, evren dağılımı.",
+      "not": "Evren yüzdesi tek hissenin olasılığı değildir; sonuçlar sembol bazında ayrıştırılmalı."
+    }
+  ]
+}

@@ -1,10 +1,11 @@
 """Cilt 1 P2-P6: MA, momentum, volatilite, hacim/VWAP ve profil ölçümleri."""
 from __future__ import annotations
 from pathlib import Path
+from replayman import scope as _scope
 import json, numpy as np, pandas as pd
 from replayman.replay import load_bars,causal_features
 from replayman.swings import confirmed_swings,SwingConfig
-DATA=Path('data/ohlcv');ROOT=Path('research/measurements');H=(5,20,40,60)
+DATA=Path('data/ohlcv');ROOT=_scope.output_root('research/measurements');H=(5,20,40,60)
 PACKS={
 'cilt1-moving-averages':['sma_cross_up','sma_cross_down','ema_cross_up','ema_cross_down','price_above_sma200','price_below_sma200','ma_bull_stack','ma_bear_stack'],
 'cilt1-momentum':['rsi_cross_30_up','rsi_cross_70_down','rsi_above_70','rsi_below_30','stoch_cross_up_20','stoch_cross_down_80','macd_signal_up','macd_signal_down','macd_zero_up','macd_zero_down'],
@@ -12,7 +13,7 @@ PACKS={
 'cilt1-volume-vwap':['rvol_high_up','rvol_high_down','vwap_cross_up','vwap_cross_down','avwap_cross_up','avwap_cross_down','low_volume_progress_loss'],
 'cilt1-volume-profile':['poc_cross_up','poc_cross_down','value_area_accept','value_area_reject_up','value_area_reject_down'],}
 
-def paths():return sorted(DATA.glob('*/*/*/bars/*.csv'))
+def paths():return _scope.bar_paths(DATA)
 def rate(x):x=x.dropna();return float((x>0).mean()) if len(x) else np.nan
 def cross_up(a,b):return (a>b)&(a.shift(1)<=b.shift(1))
 def cross_down(a,b):return (a<b)&(a.shift(1)>=b.shift(1))
@@ -52,9 +53,9 @@ def indicators(b,f):
 def main():
  rows=[];inventory={k:0 for k in PACKS};bench={}
  for p in DATA.glob('bist_indices/IDX_XU100/*/bars/*.csv'):
-  b=load_bars(p);bench[p.stem]=b.set_index('ts_utc').close
+  b=_scope.load(p);bench[p.stem]=b.set_index('ts_utc').close
  for p in paths():
-  b=load_bars(p);f=causal_features(b);x=indicators(b,f);pct=np.arange(len(b))/max(len(b),1);split=np.where(pct<.6,'train',np.where(pct<.8,'validation','test'))
+  b=_scope.load(p);f=causal_features(b);x=indicators(b,f);pct=np.arange(len(b))/max(len(b),1);split=np.where(pct<.6,'train',np.where(pct<.8,'validation','test'))
   for pack,events in PACKS.items():
    out=[]
    if pack in {'cilt1-volume-vwap','cilt1-volume-profile'} and p.parts[-5] not in {'bist_equities','metals','energy'}:

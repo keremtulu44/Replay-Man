@@ -12,3 +12,6 @@ data/reports/
 logs/
 *.log
 .env
+
+# Yeni kapsamlı çalıştırma çıktıları (yeniden üretilebilir; run.json kaydı ile)
+research/runs/

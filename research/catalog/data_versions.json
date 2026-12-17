@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "uretim_zamani": "2026-12-17T18:26:05.009297+00:00",
+  "mevcut_veri": {
+    "index_sha256": "21ae60f8fec978daf90949e435e26ee0d1bade0a6d616223964b60518fc4f020",
+    "label": "dv-21ae60f8fec9",
+    "index_path": "data/ohlcv/index.csv"
+  },
+  "indeks_dosyasi": {
+    "path": "data/ohlcv/index.csv",
+    "sha256": "21ae60f8fec978daf90949e435e26ee0d1bade0a6d616223964b60518fc4f020",
+    "satir_sayisi": 500
+  },
+  "eski_calistirmalar": {
+    "kod_surumu": "unknown",
+    "veri_surumu": "unknown",
+    "neden": "Çalıştırma kaydı (run.json) yok; o günkü commit ve veri indeksi bilinmiyor.",
+    "kural": "Bugünkü commit geçmiş bir çalıştırmaya atfedilmez."
+  },
+  "ayar_dosyasi": {
+    "path": "config/settings.json",
+    "sha256": "304e876117a28681ea13d379bb9467ab89f3539dfb1f214c1d1d0482b260a2c9"
+  }
+}

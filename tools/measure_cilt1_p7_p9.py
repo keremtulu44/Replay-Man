@@ -1,11 +1,12 @@
 """Cilt 1 P7-P9: trend sistemleri, seviye araçları ve nedensel çizim geometrisi."""
 from pathlib import Path
+from replayman import scope as _scope
 import json,numpy as np,pandas as pd
 from replayman.replay import load_bars,causal_features
 from replayman.swings import confirmed_swings,SwingConfig
-DATA=Path('data/ohlcv');ROOT=Path('research/measurements');H=(5,20,40,60)
+DATA=Path('data/ohlcv');ROOT=_scope.output_root('research/measurements');H=(5,20,40,60)
 PACKS={'cilt1-trend-systems':['adx_trend_up','adx_trend_down','supertrend_flip_up','supertrend_flip_down','ichimoku_bull','ichimoku_bear','tenkan_kijun_up','tenkan_kijun_down'],'cilt1-level-tools':['daily_pivot_break_up','daily_pivot_break_down','confirmed_resistance_break','confirmed_support_break','fib_382_hold','fib_618_hold'],'cilt1-drawing-tools':['regression_upper_break','regression_lower_break','pitchfork_median_cross_up','pitchfork_median_cross_down','gann_normalized_up','gann_normalized_down']}
-def paths():return sorted(DATA.glob('*/*/*/bars/*.csv'))
+def paths():return _scope.bar_paths(DATA)
 def cross_up(a,b):return (a>b)&(a.shift(1)<=b.shift(1))
 def cross_down(a,b):return (a<b)&(a.shift(1)>=b.shift(1))
 def rate(x):x=x.dropna();return float((x>0).mean()) if len(x) else np.nan
@@ -53,10 +54,10 @@ def features(b,f):
 def main():
  bench={}
  for p in DATA.glob('bist_indices/IDX_XU100/*/bars/*.csv'):
-  b=load_bars(p);bench[p.stem]=b.set_index('ts_utc').close
+  b=_scope.load(p);bench[p.stem]=b.set_index('ts_utc').close
  parts={k:[] for k in PACKS};counts={k:0 for k in PACKS};bear={e for e in sum(PACKS.values(),[]) if any(z in e for z in ['down','bear','support_break','lower_break'])}
  for p in paths():
-  b=load_bars(p);f=causal_features(b);x=features(b,f);split=np.where(np.arange(len(b))/max(len(b),1)<.6,'train',np.where(np.arange(len(b))/max(len(b),1)<.8,'validation','test'))
+  b=_scope.load(p);f=causal_features(b);x=features(b,f);split=np.where(np.arange(len(b))/max(len(b),1)<.6,'train',np.where(np.arange(len(b))/max(len(b),1)<.8,'validation','test'))
   for pack,events in PACKS.items():
    for event in events:
     pos=np.flatnonzero(x[event].fillna(False));counts[pack]+=len(pos)

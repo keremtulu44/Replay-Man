@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "klavuz": "Eski karar etiketi ASLA değiştirilmez. 'eski_etiket' alanı olduğu gibi korunur; 'standart_oneri' yalnız bir öneridir. 'guven'=exact yalnız anlam aynıysa; close ≈ yakın ama birebir değil; review = incelenecek (zorla birleştirilmedi).",
+  "standart_terimler": {
+    "validated_context": "Bağlam/alt grup içinde eğitim, doğrulama ve testte aynı yönde XU100-aşırı sonuç.",
+    "context_required": "Çıplak olay kararlı değil; yalnız belirli bağlamda anlamlı.",
+    "regime_dependent": "İşaret rejime/döneme göre değişiyor.",
+    "inconclusive": "Yazı-tura çevresi; ayrıştırma yok.",
+    "insufficient_sample": "Örnek sayısı yorum için yetersiz.",
+    "duplicate_information": "Başka bir kural/olayla aynı bilgiyi taşıyor.",
+    "infrastructure": "Ölçüm/altyapı kuralı; yön iddiası değil.",
+    "process": "Süreç/iş akışı kuralı; piyasa iddiası değil.",
+    "external_data_required": "Karar için depoda olmayan veri (kurumsal işlem, resmî takvim vb.) gerekiyor.",
+    "not_measured": "Ölçülmedi / kapsam dışı bırakıldı."
+  },
+  "eslesme": {
+    "regime_dependent": [
+      "regime_dependent",
+      "exact"
+    ],
+    "rejime_bagli": [
+      "regime_dependent",
+      "exact"
+    ],
+    "cogu_rejime_bagli": [
+      "regime_dependent",
+      "close"
+    ],
+    "mostly_regime_dependent": [
+      "regime_dependent",
+      "close"
+    ],
+    "negative_or_regime_dependent": [
+      "regime_dependent",
+      "review"
+    ],
+    "olumlu_baglam": [
+      "validated_context",
+      "close"
+    ],
+    "crossbook_validated": [
+      "validated_context",
+      "close"
+    ],
+    "baglam_gerekli": [
+      "context_required",
+      "exact"
+    ],
+    "baglam_filtresi_gerekli": [
+      "context_required",
+      "close"
+    ],
+    "context_required": [
+      "context_required",
+      "exact"
+    ],
+    "context_dependent": [
+      "context_required",
+      "review"
+    ],
+    "olay_bazinda_gerekli": [
+      "context_required",
+      "close"
+    ],
+    "context_only": [
+      "context_required",
+      "review"
+    ],
+    "data_gated_context": [
+      "context_required",
+      "review"
+    ],
+    "tek_basina_kararsiz": [
+      "inconclusive",
+      "close"
+    ],
+    "kararsiz": [
+      "inconclusive",
+      "exact"
+    ],
+    "yazi_turaya_yakin": [
+      "inconclusive",
+      "close"
+    ],
+    "yazi_tura": [
+      "inconclusive",
+      "exact"
+    ],
+    "mixed": [
+      "inconclusive",
+      "review"
+    ],
+    "mixed_data_suitability": [
+      "inconclusive",
+      "review"
+    ],
+    "mixed_measured_external": [
+      "inconclusive",
+      "review"
+    ],
+    "direction_asymmetric": [
+      "inconclusive",
+      "review"
+    ],
+    "ornek_yetersiz_bant_var": [
+      "insufficient_sample",
+      "close"
+    ],
+    "bilgi_tekrari": [
+      "duplicate_information",
+      "exact"
+    ],
+    "duplicate_information": [
+      "duplicate_information",
+      "exact"
+    ],
+    "duplicate_or_context": [
+      "duplicate_information",
+      "review"
+    ],
+    "redundant_filters_detected": [
+      "duplicate_information",
+      "close"
+    ],
+    "altyapi_kurali": [
+      "infrastructure",
+      "exact"
+    ],
+    "altyapi_tamam": [
+      "infrastructure",
+      "close"
+    ],
+    "implemented": [
+      "infrastructure",
+      "review"
+    ],
+    "process_rule": [
+      "process",
+      "exact"
+    ],
+    "process_rule_implemented": [
+      "process",
+      "close"
+    ],
+    "process_complete_external_execution": [
+      "process",
+      "close"
+    ],
+    "completed": [
+      "process",
+      "review"
+    ],
+    "reference_framework": [
+      "process",
+      "review"
+    ],
+    "external_data_required": [
+      "external_data_required",
+      "exact"
+    ]
+  }
+}

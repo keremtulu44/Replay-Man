@@ -1,14 +1,15 @@
 """Cilt 2 P4: baskı kaybı ve hareket kalitesi bileşenlerini tekil/birleşik ölçer."""
 from pathlib import Path
+from replayman import scope as _scope
 import json,pandas as pd,numpy as np
 from replayman.replay import load_bars,causal_features
 from replayman.book_features import attach_forward
-ROOT=Path('data/ohlcv');OUT=Path('research/measurements/cilt2-pressure-quality');H=(5,20,40,60)
+ROOT=Path('data/ohlcv');OUT=_scope.output_dir('research/measurements/cilt2-pressure-quality');H=(5,20,40,60)
 def rate(x):x=x.dropna();return float((x>0).mean()) if len(x) else float('nan')
 def main():
  OUT.mkdir(parents=True,exist_ok=True);parts=[];inventory=[]
- for p in sorted(ROOT.glob('*/*/*/bars/*.csv')):
-  b=load_bars(p);f=causal_features(b);direction=np.sign(b.close-b.close.shift(5));overlap_recent=f.overlap_ratio.rolling(3,min_periods=3).mean();overlap_prior=f.overlap_ratio.shift(3).rolling(3,min_periods=3).mean();overlap_rise=overlap_recent-overlap_prior
+ for p in _scope.bar_paths(ROOT):
+  b=_scope.load(p);f=causal_features(b);direction=np.sign(b.close-b.close.shift(5));overlap_recent=f.overlap_ratio.rolling(3,min_periods=3).mean();overlap_prior=f.overlap_ratio.shift(3).rolling(3,min_periods=3).mean();overlap_rise=overlap_recent-overlap_prior
   signed=np.sign(b.close-b.open);counter=(signed==-direction)&(f.body_ratio>=.5);base=pd.DataFrame({'known_at_position':f.index,'event_ts':b.ts_utc,'prior_direction':direction,'body_decay_ratio':f.body_decay_ratio,'progress_decay_ratio':f.progress_decay_ratio,'overlap_change':overlap_rise,'path_efficiency':f.path_efficiency})
   specs=[]
   for threshold in (.6,.8):
@@ -25,7 +26,7 @@ def main():
  ev=pd.concat(parts,ignore_index=True);ev.event_ts=pd.to_datetime(ev.event_ts,utc=True)
  bench=[]
  for p in ROOT.glob('bist_indices/IDX_XU100/*/bars/*.csv'):
-  b=load_bars(p);x=pd.DataFrame({'interval':p.stem,'event_ts':b.ts_utc})
+  b=_scope.load(p);x=pd.DataFrame({'interval':p.stem,'event_ts':b.ts_utc})
   for q in H:x[f'bench_{q}']=b.close.shift(-q).div(b.close).sub(1)
   bench.append(x)
  ev=ev.merge(pd.concat(bench),on=['interval','event_ts'],how='left');sg=ev.thesis_direction.map({'up':1,'down':-1})

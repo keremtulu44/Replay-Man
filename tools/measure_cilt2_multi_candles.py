@@ -1,14 +1,15 @@
 """Cilt 2 P3: iki, üç ve çok mumlu dizileri nedensel olarak ölçer."""
 from pathlib import Path
+from replayman import scope as _scope
 import json,pandas as pd
 from replayman.replay import load_bars,causal_features
 from replayman.book_features import attach_forward
-ROOT=Path('data/ohlcv');OUT=Path('research/measurements/cilt2-multi-candles');H=(5,20,40,60)
+ROOT=Path('data/ohlcv');OUT=_scope.output_dir('research/measurements/cilt2-multi-candles');H=(5,20,40,60)
 def rate(x):x=x.dropna();return float((x>0).mean()) if len(x) else float('nan')
 def main():
  OUT.mkdir(parents=True,exist_ok=True);parts=[];inventory=[]
- for p in sorted(ROOT.glob('*/*/*/bars/*.csv')):
-  b=load_bars(p);f=causal_features(b);o,h,l,c=(b[x].astype(float) for x in ('open','high','low','close'));body=(c-o).abs();bull=c>o;bear=c<o
+ for p in _scope.bar_paths(ROOT):
+  b=_scope.load(p);f=causal_features(b);o,h,l,c=(b[x].astype(float) for x in ('open','high','low','close'));body=(c-o).abs();bull=c>o;bear=c<o
   prev_hi=pd.concat([o.shift(1),c.shift(1)],axis=1).max(axis=1);prev_lo=pd.concat([o.shift(1),c.shift(1)],axis=1).min(axis=1);cur_hi=pd.concat([o,c],axis=1).max(axis=1);cur_lo=pd.concat([o,c],axis=1).min(axis=1)
   inside_body=(cur_hi<=prev_hi)&(cur_lo>=prev_lo)
   specs=[
@@ -29,7 +30,7 @@ def main():
  ev=pd.concat(parts,ignore_index=True);ev.event_ts=pd.to_datetime(ev.event_ts,utc=True)
  bench=[]
  for p in ROOT.glob('bist_indices/IDX_XU100/*/bars/*.csv'):
-  b=load_bars(p);x=pd.DataFrame({'interval':p.stem,'event_ts':b.ts_utc})
+  b=_scope.load(p);x=pd.DataFrame({'interval':p.stem,'event_ts':b.ts_utc})
   for q in H:x[f'bench_{q}']=b.close.shift(-q).div(b.close).sub(1)
   bench.append(x)
  ev=ev.merge(pd.concat(bench),on=['interval','event_ts'],how='left');sg=ev.thesis_direction.map({'up':1,'down':-1})

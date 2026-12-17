@@ -1,13 +1,14 @@
 """Pullback, mum, rejim ve tamamlanmış üst-zaman bağlamını birlikte ölçer."""
 from pathlib import Path
+from replayman import scope as _scope
 import json
 import pandas as pd
 from replayman.replay import load_bars,causal_features
 from replayman.swings import multi_level_swings,swing_legs
 from replayman.book_features import candle_and_regime_features,pullback_events,attach_forward
-ROOT=Path('data/ohlcv');OUT=Path('research/measurements/book-batch1');H=(5,20,40,60)
+ROOT=Path('data/ohlcv');OUT=_scope.output_dir('research/measurements/book-batch1');H=(5,20,40,60)
 def rate(x): x=x.dropna();return float((x>0).mean()) if len(x) else float('nan')
-def paths():return sorted(ROOT.glob('*/*/*/bars/*.csv'))
+def paths():return _scope.bar_paths(ROOT)
 def main():
  OUT.mkdir(parents=True,exist_ok=True); allparts=[]; inventory=[]
  byasset={}
@@ -15,7 +16,7 @@ def main():
  for asset,series in byasset.items():
   loaded={};feat={}
   for interval,p in series.items():
-   b=load_bars(p);f=candle_and_regime_features(b,causal_features(b));loaded[interval]=b;feat[interval]=f
+   b=_scope.load(p);f=candle_and_regime_features(b,causal_features(b));loaded[interval]=b;feat[interval]=f
   for interval,b in loaded.items():
    f=feat[interval]; group=series[interval].parts[-5]; parts=[]
    pb=pullback_events(swing_legs(multi_level_swings(b,f),b),b,f)
@@ -38,9 +39,9 @@ def main():
  events=pd.concat(allparts,ignore_index=True);events.event_ts=pd.to_datetime(events.event_ts,utc=True)
  # Benchmark
  bench=[]
- for p in paths():
+ for p in _scope.context_paths(ROOT):
   if p.parts[-4]!='IDX_XU100':continue
-  b=load_bars(p);x=pd.DataFrame({'interval':p.stem,'event_ts':b.ts_utc})
+  b=_scope.load(p);x=pd.DataFrame({'interval':p.stem,'event_ts':b.ts_utc})
   for h in H:x[f'benchmark_return_{h}']=b.close.shift(-h).div(b.close).sub(1)
   bench.append(x)
  events=events.merge(pd.concat(bench),on=['interval','event_ts'],how='left');sign=events.thesis_direction.map({'up':1,'down':-1})

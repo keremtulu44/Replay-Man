@@ -21,12 +21,26 @@ def formation_events(swings,bars,features,tolerance_atr=.5):
     rows.append({'event':name,'direction':kind,'thesis_direction':thesis,'known_at_position':known,'event_ts':bars.iloc[known].ts_utc,'separation_bars':b['pivot_position']-a['pivot_position'],'price_difference_atr':abs(b['price']-a['price'])/atr if atr else np.nan})
  return pd.DataFrame(rows)
 
-def risk_outcomes(events,bars,features,horizon=20,target_atr=1.0,stop_atr=1.0):
+def risk_outcomes(events,bars,features,horizon=20,target_atr=1.0,stop_atr=1.0,entry_model='signal_close'):
+ """20 bar içinde 1 ATR hedef/stop ilk erişimini sınıflandırır.
+
+ `entry_model='signal_close'` eski (varsayılan) davranıştır: giriş sinyal barının
+ kapanışındadır ve betimleyici sayılmalıdır. `entry_model='next_open'` girişi
+ sonraki barın açılışına taşır; hedef/stop o fiyattan yeniden hesaplanır.
+ ATR her iki modelde de sinyal barında bilinen ATR'dir. Aynı barda hem hedef hem
+ stop görülürse `ambiguous` korunur. Maliyet/spread varsayımı yoktur.
+ """
+ from .outcomes import validate_entry_model
+ validate_entry_model(entry_model)
  out=events.copy();states=[]
  for e in events.to_dict('records'):
-  p=int(e['known_at_position']);sign=1 if e['thesis_direction']=='up' else -1;entry=float(bars.iloc[p].close);atr=float(features.iloc[p].atr) if pd.notna(features.iloc[p].atr) else np.nan
+  p=int(e['known_at_position']);sign=1 if e['thesis_direction']=='up' else -1;atr=float(features.iloc[p].atr) if pd.notna(features.iloc[p].atr) else np.nan
+  if entry_model=='signal_close' or p+1>=len(bars):
+   entry=float(bars.iloc[p].close) if p<len(bars) else np.nan
+  else:
+   entry=float(bars.iloc[p+1].open)
   state='insufficient'
-  if atr and p+horizon<len(bars):
+  if atr and np.isfinite(entry) and entry>0 and p+horizon<len(bars):
    target=entry+sign*target_atr*atr;stop=entry-sign*stop_atr*atr;state='timeout'
    for i in range(p+1,p+horizon+1):
     hit_t=bars.iloc[i].high>=target if sign==1 else bars.iloc[i].low<=target;hit_s=bars.iloc[i].low<=stop if sign==1 else bars.iloc[i].high>=stop
